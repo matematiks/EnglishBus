@@ -1,0 +1,1608 @@
+﻿global_id,course,course_id,unit_no,unit_order,word,turkish,pos,cefr_oxford,ngsl_rank,ngsl_spoken_rank
+1,DEPS_PRE_A1,1,1,1,hello,merhaba,"exclamation, noun",A1,2796,
+2,DEPS_PRE_A1,2,1,2,hi,selam,exclamation,A1,1824,
+3,DEPS_PRE_A1,3,1,3,I,ben,pronoun,A1,20,25
+4,DEPS_PRE_A1,4,1,4,you,sen,pronoun,A1,10,3
+5,DEPS_PRE_A1,5,1,5,want,istemek,verb,A1,76,59
+6,DEPS_PRE_A1,6,1,6,water,su,"noun, verb",A1,322,346
+7,DEPS_PRE_A1,7,1,7,food,yiyecek,noun,A1,367,500
+8,DEPS_PRE_A1,8,1,8,have,sahip olmak,"verb, auxiliary verb",A1,8,8
+9,DEPS_PRE_A1,9,1,9,yes,evet,exclamation,A1,228,56
+10,DEPS_PRE_A1,10,1,10,no,hayır,"determiner, exclamation",A1,60,50
+11,DEPS_PRE_A1,11,1,11,give,vermek,verb,A1,77,93
+12,DEPS_PRE_A1,12,1,12,take,almak (götürmek),verb,A1,59,72
+13,DEPS_PRE_A1,13,1,13,do,yapmak,"verb, auxiliary verb",A1,21,10
+14,DEPS_PRE_A1,14,1,14,not,değil,adverb,A1,14,11
+15,DEPS_PRE_A1,15,1,15,me,bana,pronoun,A1,,
+16,DEPS_PRE_A1,16,1,16,this,bu,"adverb, determiner, pronoun",A1,19,21
+17,DEPS_PRE_A1,17,1,17,what,ne,"determiner, pronoun",A1,51,34
+18,DEPS_PRE_A1,18,1,18,I am,ben ...-im / ...-ım,verb (be),,,
+19,DEPS_PRE_A1,19,1,19,good,iyi,"adjective, noun",A1,56,63
+20,DEPS_PRE_A1,20,1,20,bad,kötü,adjective,A1,268,206
+21,DEPS_PRE_A1,21,1,21,go,gitmek,"noun, verb",A1,31,19
+22,DEPS_PRE_A1,22,1,22,home,ev (yuva),"adjective, adverb, noun",A1,161,173
+23,DEPS_PRE_A1,23,1,23,come,gelmek,verb,A1,65,60
+24,DEPS_PRE_A1,24,1,24,here,burada,adverb,A1,98,73
+25,DEPS_PRE_A1,25,1,25,where,nerede,"adverb, conjunction",A1,86,81
+26,DEPS_PRE_A1,26,1,26,there,orada,adverb,A1,40,30
+27,DEPS_PRE_A1,27,1,27,stay,kalmak,"noun, verb",A1,345,304
+28,DEPS_PRE_A1,28,1,28,sleep,uyumak,"noun, verb",A1,826,597
+29,DEPS_PRE_A1,29,1,29,to,ye/ya (yönelme),"infinitive marker, preposition",A1,5,6
+30,DEPS_PRE_A1,30,1,30,bed,yatak,noun,A1,694,478
+31,DEPS_PRE_A1,31,1,31,you are,sen ...-sin / ...-sın,verb (be),,,
+32,DEPS_PRE_A1,32,1,32,tired,yorgun,adjective,A1,,
+33,DEPS_PRE_A1,33,1,33,house,ev (bina),"noun, verb",A1,165,176
+34,DEPS_PRE_A1,34,1,34,my,benim,determiner,A1,,
+35,DEPS_PRE_A1,35,1,35,bag,çanta,noun,A1,1250,670
+36,DEPS_PRE_A1,36,1,36,write,yazmak,verb,A1,121,183
+37,DEPS_PRE_A1,37,1,37,pen,tükenmez kalem,noun,A1,2318,
+38,DEPS_PRE_A1,38,1,38,pencil,kurşun kalem,noun,A1,,
+39,DEPS_PRE_A1,39,1,39,notebook,defter,noun,B2,,
+40,DEPS_PRE_A1,40,1,40,paper,kağıt,noun,A1,425,333
+41,DEPS_PRE_A1,41,1,41,open,açmak,"adjective, verb",A1,214,288
+42,DEPS_PRE_A1,42,1,42,the,bilinen (tanımlık),definite article,A1,1,2
+43,DEPS_PRE_A1,43,1,43,door,kapı,noun,A1,490,353
+44,DEPS_PRE_A1,44,1,44,close,kapatmak,"adjective, adverb, noun, verb",A1,239,324
+45,DEPS_PRE_A1,45,1,45,window,pencere,noun,A1,734,673
+46,DEPS_PRE_A1,46,1,46,like,sevmek / hoşlanmak,"noun, preposition, verb",A1,45,29
+47,DEPS_PRE_A1,47,1,47,a,bir,indefinite article,A1,6,7
+48,DEPS_PRE_A1,48,1,48,read,okumak,verb,A1,207,153
+49,DEPS_PRE_A1,49,1,49,book,kitap,"noun, verb",A1,171,222
+50,DEPS_PRE_A1,50,1,50,please,lütfen,"exclamation, verb",A1,471,298
+51,DEPS_PRE_A1,51,2,1,thanks,teşekkürler,"exclamation, noun",A1,,
+52,DEPS_PRE_A1,52,2,2,thank you,teşekkür ederim,phrase,,,
+53,DEPS_PRE_A1,53,2,3,name,isim / ad,"noun, verb",A1,206,223
+54,DEPS_PRE_A1,54,2,4,man,adam,noun,A1,112,198
+55,DEPS_PRE_A1,55,2,5,woman,kadın,noun,A1,169,262
+56,DEPS_PRE_A1,56,2,6,who,kim,pronoun,A1,44,78
+57,DEPS_PRE_A1,57,2,7,boy,erkek çocuk,noun,A1,510,403
+58,DEPS_PRE_A1,58,2,8,girl,kız çocuk,noun,A1,463,362
+59,DEPS_PRE_A1,59,2,9,he,o (erkek),pronoun,A1,11,16
+60,DEPS_PRE_A1,60,2,10,he is,o ...-dir (erkek),verb (be),,,
+61,DEPS_PRE_A1,61,2,11,big,büyük,adjective,A1,184,138
+62,DEPS_PRE_A1,62,2,12,small,küçük,adjective,A1,186,322
+63,DEPS_PRE_A1,63,2,13,she,o (kadın),pronoun,A1,24,33
+64,DEPS_PRE_A1,64,2,14,she is,o ...-dir (kadın),verb (be),,,
+65,DEPS_PRE_A1,65,2,15,nice,hoş / güzel,adjective,A1,506,152
+66,DEPS_PRE_A1,66,2,16,it,o (cansız/hayvan),"noun, pronoun",A1,9,5
+67,DEPS_PRE_A1,67,2,17,it is,o ...-dir (nesne/hayvan),verb (be),,,
+68,DEPS_PRE_A1,68,2,18,mine,benimki,"noun, pronoun",A2,936,420
+69,DEPS_PRE_A1,69,2,19,is,...-dir / -dır (tekil isim / what / this ile),verb (be),,,
+70,DEPS_PRE_A1,70,2,20,red,kırmızı,"adjective, noun",A1,800,711
+71,DEPS_PRE_A1,71,2,21,blue,mavi,"adjective, noun",A1,857,
+72,DEPS_PRE_A1,72,2,22,very,çok,"adjective, adverb",A1,63,67
+73,DEPS_PRE_A1,73,2,23,look,bakmak,"noun, verb",A1,75,70
+74,DEPS_PRE_A1,74,2,24,see,görmek,verb,A1,50,54
+75,DEPS_PRE_A1,75,2,25,need,ihtiyaç duymak,"noun, verb, modal verb",A1,90,98
+76,DEPS_PRE_A1,76,2,26,help,yardım etmek,"noun, verb",A1,133,209
+77,DEPS_PRE_A1,77,2,27,stop,durmak / durdurmak,"noun, verb",A1,347,292
+78,DEPS_PRE_A1,78,2,28,one,bir,"determiner, number, pronoun",A1,35,37
+79,DEPS_PRE_A1,79,2,29,two,iki,number,A1,,71
+80,DEPS_PRE_A1,80,2,30,three,üç,number,A1,,95
+81,DEPS_PRE_A1,81,2,31,eat,yemek,verb,A1,476,311
+82,DEPS_PRE_A1,82,2,32,bread,ekmek,noun,A1,2260,
+83,DEPS_PRE_A1,83,2,33,and,ve,conjunction,A1,3,4
+84,DEPS_PRE_A1,84,2,34,apple,elma,noun,A1,,
+85,DEPS_PRE_A1,85,2,35,banana,muz,noun,A1,,
+86,DEPS_PRE_A1,86,2,36,hungry,aç,adjective,A1,,
+87,DEPS_PRE_A1,87,2,37,drink,içmek,"noun, verb",A1,655,473
+88,DEPS_PRE_A1,88,2,38,tea,çay,noun,A1,1597,656
+89,DEPS_PRE_A1,89,2,39,or,veya,conjunction,A1,29,43
+90,DEPS_PRE_A1,90,2,40,coffee,kahve,noun,A1,1393,
+91,DEPS_PRE_A1,91,2,41,milk,süt,noun,A1,1787,
+92,DEPS_PRE_A1,92,2,42,thirsty,susamış,adjective,A1,,
+93,DEPS_PRE_A1,93,2,43,hot,sıcak,adjective,A1,884,675
+94,DEPS_PRE_A1,94,2,44,cold,soğuk,"adjective, noun",A1,866,623
+95,DEPS_PRE_A1,95,2,45,ok,tamam,"adjective, adverb, exclamation",A1,924,111
+96,DEPS_PRE_A1,96,2,46,put,koymak,verb,A1,139,91
+97,DEPS_PRE_A1,97,2,47,on,üstünde,"adverb, preposition",A1,17,23
+98,DEPS_PRE_A1,98,2,48,table,masa,noun,A1,450,462
+99,DEPS_PRE_A1,99,2,49,chair,sandalye,"noun, verb",A1,1058,
+100,DEPS_PRE_A1,100,2,50,sit,oturmak,verb,A1,356,220
+101,DEPS_PRE_A1,101,3,1,stand,ayakta durmak,"noun, verb",A1,309,356
+102,DEPS_PRE_A1,102,3,2,make,yapmak,"noun, verb",A1,48,69
+103,DEPS_PRE_A1,103,3,3,kitchen,mutfak,noun,A1,1305,
+104,DEPS_PRE_A1,104,3,4,breakfast,kahvaltı,noun,A1,1817,
+105,DEPS_PRE_A1,105,3,5,lunch,öğle yemeği,noun,A1,1332,
+106,DEPS_PRE_A1,106,3,6,dinner,akşam yemeği,noun,A1,1115,643
+107,DEPS_PRE_A1,107,3,7,in,içinde,"adverb, preposition",A1,7,15
+108,DEPS_PRE_A1,108,3,8,your,senin,determiner,A1,,
+109,DEPS_PRE_A1,109,3,9,room,oda,noun,A1,254,301
+110,DEPS_PRE_A1,110,3,10,box,kutu,noun,A1,860,515
+111,DEPS_PRE_A1,111,3,11,now,şimdi,"adverb, conjunction",A1,70,61
+112,DEPS_PRE_A1,112,3,12,yours,seninki,pronoun,A2,,
+113,DEPS_PRE_A1,113,3,13,wait,bekle,"noun, verb",A1,403,285
+114,DEPS_PRE_A1,114,3,14,time,zaman,"noun, verb",A1,49,65
+115,DEPS_PRE_A1,115,3,15,that,şu / ki,"adverb, conjunction, determiner, pronoun",A1,15,12
+116,DEPS_PRE_A1,116,3,16,use,kullanmak,"noun, verb",A1,68,82
+117,DEPS_PRE_A1,117,3,17,plate,tabak,noun,A2,1703,
+118,DEPS_PRE_A1,118,3,18,spoon,kaşık,noun,A2,,
+119,DEPS_PRE_A1,119,3,19,fork,çatal,noun,A2,,
+120,DEPS_PRE_A1,120,3,20,cup,fincan,noun,A1,1489,
+121,DEPS_PRE_A1,121,3,21,of,-ın / -in,preposition,A1,4,9
+122,DEPS_PRE_A1,122,3,22,glass,bardak,noun,A1,1040,
+123,DEPS_PRE_A1,123,3,23,knife,bıçak,noun,A2,2654,
+124,DEPS_PRE_A1,124,3,24,sugar,şeker,noun,A1,2232,
+125,DEPS_PRE_A1,125,3,25,salt,tuz,noun,A1,2457,
+126,DEPS_PRE_A1,126,3,26,love,sevmek,"noun, verb",A1,229,267
+127,DEPS_PRE_A1,127,3,27,mother,anne,noun,A1,338,425
+128,DEPS_PRE_A1,128,3,28,father,baba,noun,A1,448,594
+129,DEPS_PRE_A1,129,3,29,son,oğul,noun,A1,687,
+130,DEPS_PRE_A1,130,3,30,daughter,kız evlat,noun,A1,926,
+131,DEPS_PRE_A1,131,3,31,sister,kız kardeş,noun,A1,963,645
+132,DEPS_PRE_A1,132,3,32,brother,erkek kardeş,noun,A1,820,640
+133,DEPS_PRE_A1,133,3,33,his,onun (erkek),"determiner, pronoun",A1,,
+134,DEPS_PRE_A1,134,3,34,her,onun (kadın),"determiner, pronoun",A1,,
+135,DEPS_PRE_A1,135,3,35,hers,onunki (kadın),pronoun,A2,,
+136,DEPS_PRE_A1,136,3,36,we,biz,pronoun,A1,16,14
+137,DEPS_PRE_A1,137,3,37,our,bizim,determiner,A1,,
+138,DEPS_PRE_A1,138,3,38,we are,biz ...-iz / ...-ız,verb (be),,,
+139,DEPS_PRE_A1,139,3,39,happy,mutlu,adjective,A1,513,434
+140,DEPS_PRE_A1,140,3,40,but,ama,"conjunction, preposition",A1,25,22
+141,DEPS_PRE_A1,141,3,41,sad,üzgün,adjective,A1,1708,
+142,DEPS_PRE_A1,142,3,42,family,aile,"adjective, noun",A1,172,274
+143,DEPS_PRE_A1,143,3,43,they,onlar,pronoun,A1,13,13
+144,DEPS_PRE_A1,144,3,44,their,onların,determiner,A1,,
+145,DEPS_PRE_A1,145,3,45,friend,arkadaş,noun,A1,208,272
+146,DEPS_PRE_A1,146,3,46,play,oynamak,"noun, verb",A1,158,194
+147,DEPS_PRE_A1,147,3,47,with,ile,preposition,A1,18,38
+148,DEPS_PRE_A1,148,3,48,they are,onlar ...-lar / ...-ler,verb (be),,,
+149,DEPS_PRE_A1,149,3,49,at,-de / -da (yer/saat),preposition,A1,23,40
+150,DEPS_PRE_A1,150,3,50,school,okul,noun,A1,146,147
+151,DEPS_PRE_A1,151,4,1,are,...-dirler / soru yardımcısı (çoğul / are you?),verb (be),,,
+152,DEPS_PRE_A1,152,4,2,class,sınıf / ders,noun,A1,362,372
+153,DEPS_PRE_A1,153,4,3,teacher,öğretmen,noun,A1,496,368
+154,DEPS_PRE_A1,154,4,4,student,öğrenci,noun,A1,248,216
+155,DEPS_PRE_A1,155,4,5,learn,öğrenmek,verb,A1,261,365
+156,DEPS_PRE_A1,156,4,6,study,ders çalışmak,"noun, verb",A1,187,526
+157,DEPS_PRE_A1,157,4,7,desk,sıra,noun,A1,1586,
+158,DEPS_PRE_A1,158,4,8,board,tahta,"noun, verb",A2,741,637
+159,DEPS_PRE_A1,159,4,9,eraser,silgi,noun,,,
+160,DEPS_PRE_A1,160,4,10,ruler,cetvel,noun,,,
+161,DEPS_PRE_A1,161,4,11,call,aramak,"noun, verb",A1,105,118
+162,DEPS_PRE_A1,162,4,12,phone,telefon,"noun, verb",A1,479,325
+163,DEPS_PRE_A1,163,4,13,computer,bilgisayar,noun,A1,429,521
+164,DEPS_PRE_A1,164,4,14,picture,resim,"noun, verb",A1,509,461
+165,DEPS_PRE_A1,165,4,15,work,iş,"noun, verb",A1,67,76
+166,DEPS_PRE_A1,166,4,16,busy,meşgul,adjective,A1,1231,
+167,DEPS_PRE_A1,167,4,17,for,için,preposition,A1,12,27
+168,DEPS_PRE_A1,168,4,18,live,yaşamak,"adjective, adverb, verb",A1,153,178
+169,DEPS_PRE_A1,169,4,19,can,yapabilmek,"noun, modal verb",A1,38,49
+170,DEPS_PRE_A1,170,4,20,how,nasıl,adverb,A1,93,84
+171,DEPS_PRE_A1,171,4,21,much,çok (miktar),"adverb, determiner, pronoun",A1,91,96
+172,DEPS_PRE_A1,172,4,22,without,-sız / -siz,preposition,A1,212,364
+173,DEPS_PRE_A1,173,4,23,money,para,noun,A1,201,167
+174,DEPS_PRE_A1,174,4,24,buy,satın almak,verb,A1,242,192
+175,DEPS_PRE_A1,175,4,25,pay,ödemek,"noun, verb",A1,220,166
+176,DEPS_PRE_A1,176,4,26,market,market,"noun, verb",A1,219,493
+177,DEPS_PRE_A1,177,4,27,shop,dükkan,"noun, verb",A1,437,388
+178,DEPS_PRE_A1,178,4,28,get,almak / elde etmek,verb,A1,43,18
+179,DEPS_PRE_A1,179,4,29,four,dört,number,A1,,119
+180,DEPS_PRE_A1,180,4,30,five,beş,number,A1,,116
+181,DEPS_PRE_A1,181,4,31,six,altı,number,A1,,165
+182,DEPS_PRE_A1,182,4,32,feel,hissetmek,"noun, verb",A1,117,139
+183,DEPS_PRE_A1,183,4,33,sick,hasta,adjective,A1,1714,
+184,DEPS_PRE_A1,184,4,34,doctor,doktor,noun,A1,763,574
+185,DEPS_PRE_A1,185,4,35,medicine,ilaç,noun,A2,1759,
+186,DEPS_PRE_A1,186,4,36,hospital,hastane,noun,A1,782,685
+187,DEPS_PRE_A1,187,4,37,hurt,acımak,"adjective, noun, verb",A2,1419,
+188,DEPS_PRE_A1,188,4,38,pain,ağrı,noun,A2,1148,
+189,DEPS_PRE_A1,189,4,39,well,iyi / sağlıklı,"adjective, adverb, exclamation, noun",A1,61,36
+190,DEPS_PRE_A1,190,4,40,wash,yıkamak,"noun, verb",A1,1366,
+191,DEPS_PRE_A1,191,4,41,clean,temiz,"adjective, verb",A1,841,608
+192,DEPS_PRE_A1,192,4,42,dirty,kirli,adjective,A1,2253,
+193,DEPS_PRE_A1,193,4,43,hand,el,"noun, verb",A1,198,293
+194,DEPS_PRE_A1,194,4,44,face,yüz,"noun, verb",A1,249,486
+195,DEPS_PRE_A1,195,4,45,soap,sabun,noun,A2,,
+196,DEPS_PRE_A1,196,4,46,towel,havlu,noun,A2,,
+197,DEPS_PRE_A1,197,4,47,bathroom,banyo,noun,A1,,
+198,DEPS_PRE_A1,198,4,48,toilet,tuvalet,noun,A1,,
+199,DEPS_PRE_A1,199,4,49,new,yeni,adjective,A1,79,177
+200,DEPS_PRE_A1,200,4,50,old,eski,adjective,A1,144,171
+201,DEPS_PRE_A1,201,5,1,green,yeşil,"adjective, noun",A1,939,
+202,DEPS_PRE_A1,202,5,2,yellow,sarı,"adjective, noun",A1,1825,
+203,DEPS_PRE_A1,203,5,3,walk,yürümek,"noun, verb",A1,339,283
+204,DEPS_PRE_A1,204,5,4,run,koşmak,"noun, verb",A1,192,224
+205,DEPS_PRE_A1,205,5,5,fast,hızlı,"adjective, adverb",A1,631,
+206,DEPS_PRE_A1,206,5,6,slow,yavaş,"adjective, verb",A1,1116,
+207,DEPS_PRE_A1,207,5,7,car,araba,noun,A1,260,219
+208,DEPS_PRE_A1,208,5,8,bus,otobüs,noun,A1,810,721
+209,DEPS_PRE_A1,209,5,9,road,yol,noun,A1,521,410
+210,DEPS_PRE_A1,210,5,10,street,cadde,noun,A1,598,708
+211,DEPS_PRE_A1,211,5,11,from,den/dan,preposition,A1,26,64
+212,DEPS_PRE_A1,212,5,12,city,şehir,noun,A1,269,540
+213,DEPS_PRE_A1,213,5,13,park,park,"noun, verb",A1,657,674
+214,DEPS_PRE_A1,214,5,14,near,yakın,"adjective, adverb, preposition",A1,427,559
+215,DEPS_PRE_A1,215,5,15,far,uzak,"adjective, adverb",A1,245,253
+216,DEPS_PRE_A1,216,5,16,find,bulmak,verb,A1,81,124
+217,DEPS_PRE_A1,217,5,17,lose,kaybetmek,verb,A1,305,344
+218,DEPS_PRE_A1,218,5,18,bring,getirmek,verb,A1,196,221
+219,DEPS_PRE_A1,219,5,19,hold,tutmak,"noun, verb",A2,222,359
+220,DEPS_PRE_A1,220,5,20,seven,yedi,number,A1,,234
+221,DEPS_PRE_A1,221,5,21,eight,sekiz,number,A1,,208
+222,DEPS_PRE_A1,222,5,22,nine,dokuz,number,A1,,251
+223,DEPS_PRE_A1,223,5,23,ten,on,number,A1,,210
+224,DEPS_PRE_A1,224,5,24,change,değiştirmek,"noun, verb",A1,113,174
+225,DEPS_PRE_A1,225,5,25,same,aynı,"adjective, adverb, pronoun",A1,122,137
+226,DEPS_PRE_A1,226,5,26,different,farklı,adjective,A1,149,143
+227,DEPS_PRE_A1,227,5,27,easy,kolay,adjective,A1,408,345
+228,DEPS_PRE_A1,228,5,28,hard,zor / sert,"adjective, adverb",A1,298,265
+229,DEPS_PRE_A1,229,5,29,white,beyaz,"adjective, noun",A1,482,588
+230,DEPS_PRE_A1,230,5,30,black,siyah,"adjective, noun",A1,411,544
+231,DEPS_PRE_A1,231,5,31,orange,turuncu,"adjective, noun",A1,2497,
+232,DEPS_PRE_A1,232,5,32,free,boş / ücretsiz,"adjective, adverb, verb",A1,395,554
+233,DEPS_PRE_A1,233,5,33,right,doğru / sağ,"adjective, adverb, noun",A1,92,48
+234,DEPS_PRE_A1,234,5,34,wrong,yanlış,"adjective, adverb, noun",A1,575,343
+235,DEPS_PRE_A1,235,5,35,long,uzun,"adjective, adverb",A1,115,145
+236,DEPS_PRE_A1,236,5,36,short,kısa,adjective,A1,419,416
+237,DEPS_PRE_A1,237,5,37,start,başlamak,"noun, verb",A1,136,121
+238,DEPS_PRE_A1,238,5,38,finish,bitirmek,"noun, verb",A1,609,384
+239,DEPS_PRE_A1,239,5,39,ready,hazır,adjective,A1,774,499
+240,DEPS_PRE_A1,240,5,40,today,bugün,"adverb, noun",A1,246,187
+241,DEPS_PRE_A1,241,5,41,tomorrow,yarın,"adverb, noun",A1,726,341
+242,DEPS_PRE_A1,242,5,42,morning,sabah,noun,A1,434,228
+243,DEPS_PRE_A1,243,5,43,night,gece,noun,A1,270,199
+244,DEPS_PRE_A1,244,5,44,try,denemek,"noun, verb",A1,125,109
+245,DEPS_PRE_A1,245,5,45,again,tekrar,adverb,A1,175,134
+246,DEPS_PRE_A1,246,5,46,some,biraz,"determiner, pronoun",A1,53,62
+247,DEPS_PRE_A1,247,5,47,more,daha fazla,"adverb, determiner, pronoun",A1,42,77
+248,DEPS_PRE_A1,248,5,48,enough,yeterli,"adverb, determiner, pronoun",A1,267,241
+249,DEPS_PRE_A1,249,5,49,all,hepsi,"adverb, determiner, pronoun",A1,33,41
+250,DEPS_PRE_A1,250,5,50,wake up,uyanmak,phrasal verb,,,
+251,DEPS_PRE_A1,251,6,1,day,gün,noun,A1,85,106
+252,DEPS_PRE_A1,252,6,2,week,hafta,noun,A1,157,132
+253,DEPS_PRE_A1,253,6,3,afternoon,öğleden sonra,noun,A1,947,529
+254,DEPS_PRE_A1,254,6,4,turn on,açmak (elektronik),phrasal verb,,,
+255,DEPS_PRE_A1,255,6,5,turn off,kapatmak (elektronik),phrasal verb,,,
+256,DEPS_PRE_A1,256,6,6,leave,ayrılmak,"noun, verb",A1,126,155
+257,DEPS_PRE_A1,257,6,7,evening,akşam,noun,A1,679,680
+258,DEPS_PRE_A1,258,6,8,month,ay,noun,A1,209,231
+259,DEPS_PRE_A1,259,6,9,year,yıl,noun,A1,58,86
+260,DEPS_PRE_A1,260,6,10,hear,duymak,verb,A1,178,163
+261,DEPS_PRE_A1,261,6,11,listen,dinlemek,verb,A1,573,446
+262,DEPS_PRE_A1,262,6,12,speak,konuşmak,verb,A1,284,268
+263,DEPS_PRE_A1,263,6,13,talk,konuşmak,"noun, verb",A1,137,99
+264,DEPS_PRE_A1,264,6,14,say,söylemek,"noun, verb",A1,30,32
+265,DEPS_PRE_A1,265,6,15,tell,anlatmak,verb,A1,103,101
+266,DEPS_PRE_A1,266,6,16,ask,sormak,verb,A1,134,140
+267,DEPS_PRE_A1,267,6,17,answer,cevaplamak,"noun, verb",A1,355,302
+268,DEPS_PRE_A1,268,6,18,question,soru,"noun, verb",A1,181,141
+269,DEPS_PRE_A1,269,6,19,word,kelime,noun,A1,217,226
+270,DEPS_PRE_A1,270,6,20,know,bilmek,verb,A1,41,17
+271,DEPS_PRE_A1,271,6,21,think,düşünmek,verb,A1,47,28
+272,DEPS_PRE_A1,272,6,22,show,göstermek,"noun, verb",A1,110,225
+273,DEPS_PRE_A1,273,6,23,watch,kol saati,"noun, verb",A1,326,275
+274,DEPS_PRE_A1,274,6,24,cook,aşçı,"noun, verb",A1,1194,
+275,DEPS_PRE_A1,275,6,25,meat,et,noun,A1,1867,
+276,DEPS_PRE_A1,276,6,26,chicken,tavuk,noun,A1,2337,
+277,DEPS_PRE_A1,277,6,27,fish,balık,"noun, verb",A1,827,
+278,DEPS_PRE_A1,278,6,28,egg,yumurta,noun,A1,1379,
+279,DEPS_PRE_A1,279,6,29,cheese,peynir,noun,A1,2582,
+280,DEPS_PRE_A1,280,6,30,rice,pirinç,noun,A1,2692,
+281,DEPS_PRE_A1,281,6,31,soup,çorba,noun,A1,,
+282,DEPS_PRE_A1,282,6,32,be,olmak,"verb, auxiliary verb",A1,2,1
+283,DEPS_PRE_A1,283,6,33,too,de / da / fazla,adverb,A1,118,115
+284,DEPS_PRE_A1,284,6,34,fruit,meyve,noun,A1,1638,
+285,DEPS_PRE_A1,285,6,35,juice,meyve suyu,noun,A1,,
+286,DEPS_PRE_A1,286,6,36,dog,köpek,noun,A1,894,490
+287,DEPS_PRE_A1,287,6,37,cat,kedi,noun,A1,1676,
+288,DEPS_PRE_A1,288,6,38,bird,kuş,noun,A1,1269,
+289,DEPS_PRE_A1,289,6,39,body,vücut,noun,A1,401,662
+290,DEPS_PRE_A1,290,6,40,head,baş,"noun, verb",A1,259,379
+291,DEPS_PRE_A1,291,6,41,eye,göz,noun,A1,391,672
+292,DEPS_PRE_A1,292,6,42,left,sol,"adjective, adverb, noun",A1,1218,
+293,DEPS_PRE_A1,293,6,43,up,yukarı,"adverb, preposition",A1,52,51
+294,DEPS_PRE_A1,294,6,44,down,aşağı,"adverb, preposition",A1,109,92
+295,DEPS_PRE_A1,295,6,45,also,ayrıca / de / da,adverb,A1,72,142
+296,DEPS_PRE_A1,296,6,46,understand,anlamak,verb,A1,243,230
+297,DEPS_PRE_A1,297,6,47,sorry,özür dilerim,"adjective, exclamation",A1,765,254
+298,DEPS_PRE_A1,298,6,48,excuse me,affedersiniz,phrase,,,
+299,DEPS_PRE_A1,299,6,49,goodbye,hoşçakal,"exclamation, noun",A1,,
+300,DEPS_PRE_A1,300,6,50,later,sonra,"adjective, adverb",A1,,
+301,DEPS_A1,1,1,1,has,sahip (he/she/it),verb (have),,,
+302,DEPS_A1,2,1,2,will,-ecek / -acak (gelecek),"noun, modal verb",A1,28,31
+303,DEPS_A1,3,1,3,never,asla,adverb,A1,162,136
+304,DEPS_A1,4,1,4,if,eğer,conjunction,A1,34,39
+305,DEPS_A1,5,1,5,was,idi / -dı (I/he/she/it),verb (be - past),,,
+306,DEPS_A1,6,1,6,repeat,tekrarlamak,"noun, verb",A1,1251,
+307,DEPS_A1,7,1,7,were,idiler / -dık (you/we/they),verb (be - past),,,
+308,DEPS_A1,8,1,8,did,yaptı / geçmiş zaman yardımcısı,auxiliary verb,,,
+309,DEPS_A1,9,1,9,always,her zaman,adverb,A1,183,146
+310,DEPS_A1,10,1,10,people,insanlar,noun,A1,57,66
+311,DEPS_A1,11,1,11,because,çünkü,conjunction,A1,62,47
+312,DEPS_A1,12,1,12,does,yapar / yardımcı fiil (he/she/it),auxiliary verb,,,
+313,DEPS_A1,13,1,13,problem,problem,noun,A1,120,135
+314,DEPS_A1,14,1,14,yesterday,dün,"adverb, noun",A1,703,408
+315,DEPS_A1,15,1,15,would,-erdi / isterdi (kip),modal verb,A1,36,45
+316,DEPS_A1,16,1,16,thing,şey,noun,A1,87,55
+317,DEPS_A1,17,1,17,when,ne zaman / -dığında,"adverb, conjunction, pronoun",A1,46,57
+318,DEPS_A1,18,1,18,meet,tanışmak,verb,A1,135,159
+319,DEPS_A1,19,1,19,child,çocuk,noun,A1,102,191
+320,DEPS_A1,20,1,20,slowly,yavaşça,adverb,A2,1510,
+321,DEPS_A1,21,1,21,job,iş,noun,A1,231,196
+322,DEPS_A1,22,1,22,number,sayı,"noun, verb",A1,127,162
+323,DEPS_A1,23,1,23,before,önce,"adverb, conjunction, preposition",A1,106,133
+324,DEPS_A1,24,1,24,idea,fikir,noun,A1,251,233
+325,DEPS_A1,25,1,25,place,yer,"noun, verb",A1,114,168
+326,DEPS_A1,26,1,26,course,kurs,noun,A1,164,149
+327,DEPS_A1,27,1,27,then,sonra / o zaman,adverb,A1,71,46
+328,DEPS_A1,28,1,28,could,-ebilirdi / yapabilirdi,modal verb,A1,66,75
+329,DEPS_A1,29,1,29,life,hayat,noun,A1,111,250
+330,DEPS_A1,30,1,30,after,sonra,"adverb, conjunction, preposition",A1,84,157
+331,DEPS_A1,31,1,31,move,taşınmak,"noun, verb",A1,200,185
+332,DEPS_A1,32,1,32,company,şirket,noun,A1,107,374
+333,DEPS_A1,33,1,33,why,neden,adverb,A1,154,110
+334,DEPS_A1,34,1,34,should,-meli / -malı,modal verb,A1,89,103
+335,DEPS_A1,35,1,35,story,hikaye,noun,A1,306,396
+336,DEPS_A1,36,1,36,between,arasında,"adverb, preposition",A1,116,246
+337,DEPS_A1,37,1,37,person,kişi,noun,A1,263,287
+338,DEPS_A1,38,1,38,remember,unutma,verb,A1,351,169
+339,DEPS_A1,39,1,39,just,sadece / az önce,"adjective, adverb",A1,64,35
+340,DEPS_A1,40,1,40,world,dünya,noun,A1,156,378
+341,DEPS_A1,41,1,41,let,izin vermek,verb,A1,174,117
+342,DEPS_A1,42,1,42,parent,ebeveyn,noun,A1,297,348
+343,DEPS_A1,43,1,43,under,altında,"adverb, preposition",A1,193,327
+344,DEPS_A1,44,1,44,turn,dönüş,"noun, verb",A1,194,245
+345,DEPS_A1,45,1,45,really,gerçekten,adverb,A1,104,58
+346,DEPS_A1,46,1,46,letter,harf / mektup,noun,A1,358,454
+347,DEPS_A1,47,1,47,believe,inanmak,verb,A1,225,252
+348,DEPS_A1,48,1,48,language,dil,noun,A1,360,456
+349,DEPS_A1,49,1,49,outside,dışında,"adjective, adverb, noun, preposition",A1,491,453
+350,DEPS_A1,50,1,50,keep,kale,verb,A1,177,150
+351,DEPS_A1,51,2,1,sure,emin,"adjective, adverb",A1,279,144
+352,DEPS_A1,52,2,2,office,ofis,noun,A1,343,482
+353,DEPS_A1,53,2,3,build,inşa etmek,verb,A1,221,273
+354,DEPS_A1,54,2,4,game,oyun,noun,A1,393,496
+355,DEPS_A1,55,2,5,only,sadece / yalnızca,"adjective, adverb",A1,74,102
+356,DEPS_A1,56,2,6,page,sayfa,noun,A1,652,432
+357,DEPS_A1,57,2,7,plan,plan,"noun, verb",A1,232,277
+358,DEPS_A1,58,2,8,behind,arkasında,"adverb, preposition",A1,492,587
+359,DEPS_A1,59,2,9,foot,ayak (tek),noun,A1,576,510
+360,DEPS_A1,60,2,10,laugh,gülmek,"noun, verb",A1,620,80
+361,DEPS_A1,61,2,11,even,bile / hatta,"adjective, adverb",A1,96,126
+362,DEPS_A1,62,2,12,music,müzik,noun,A1,392,573
+363,DEPS_A1,63,2,13,test,sınav / test,"noun, verb",A1,332,172
+364,DEPS_A1,64,2,14,in front of,önünde,preposition,,,
+365,DEPS_A1,65,2,15,weekend,hafta sonu,noun,A1,933,543
+366,DEPS_A1,66,2,16,hope,umut,"noun, verb",A1,250,320
+367,DEPS_A1,67,2,17,clock,saat,noun,A1,931,445
+368,DEPS_A1,68,2,18,still,hâlâ,"adjective, adverb",A1,119,123
+369,DEPS_A1,69,2,19,must,zorunda olmak / -meli,modal verb,A1,160,229
+370,DEPS_A1,70,2,20,summer,yaz,noun,A1,654,638
+371,DEPS_A1,71,2,21,next to,bitişiğinde,preposition,A1,,
+372,DEPS_A1,72,2,22,train,tren,"noun, verb",A1,289,371
+373,DEPS_A1,73,2,23,hundred,yüz,number,A1,,154
+374,DEPS_A1,74,2,24,late,geç,"adjective, adverb",A1,147,244
+375,DEPS_A1,75,2,25,baby,bebek,noun,A1,870,531
+376,DEPS_A1,76,2,26,drive,sürmek,"noun, verb",A1,387,355
+377,DEPS_A1,77,2,27,an,bir (sesli harf öncesi),indefinite article,,,
+378,DEPS_A1,78,2,28,hair,saç,noun,A1,912,654
+379,DEPS_A1,79,2,29,send,göndermek,verb,A1,323,279
+380,DEPS_A1,80,2,30,maybe,belki,adverb,A1,464,170
+381,DEPS_A1,81,2,31,twenty,yirmi,number,A1,,188
+382,DEPS_A1,82,2,32,spend,harcamak,verb,A1,258,303
+383,DEPS_A1,83,2,33,these,bunlar,"determiner, pronoun",,,
+384,DEPS_A1,84,2,34,dad,baba,noun,A1,1630,381
+385,DEPS_A1,85,2,35,important,önemli,adjective,A1,190,243
+386,DEPS_A1,86,2,36,sell,satmak,verb,A1,418,395
+387,DEPS_A1,87,2,37,thirty,otuz,number,A1,,256
+388,DEPS_A1,88,2,38,price,fiyat,"noun, verb",A1,296,476
+389,DEPS_A1,89,2,39,fifty,elli,number,A1,,278
+390,DEPS_A1,90,2,40,those,şunlar,"determiner, pronoun",,,
+391,DEPS_A1,91,2,41,quite,oldukça,adverb,A1,277,122
+392,DEPS_A1,92,2,42,floor,zemin,noun,A1,751,684
+393,DEPS_A1,93,2,43,teach,öğretmek,verb,A1,539,419
+394,DEPS_A1,94,2,44,thousand,bin,number,A1,,247
+395,DEPS_A1,95,2,45,break,mola / kırmak,"noun, verb",A1,368,349
+396,DEPS_A1,96,2,46,inside,içinde,"adjective, adverb, noun, preposition",A2,660,
+397,DEPS_A1,97,2,47,early,erken,"adjective, adverb",A1,197,313
+398,DEPS_A1,98,2,48,animal,hayvan,noun,A1,587,
+399,DEPS_A1,99,2,49,wear,giymek,verb,A1,526,441
+400,DEPS_A1,100,2,50,sport,spor,noun,A1,603,
+401,DEPS_A1,101,3,1,forget,unutmak,verb,A1,651,431
+402,DEPS_A1,102,3,2,sometimes,bazen,adverb,A1,444,332
+403,DEPS_A1,103,3,3,station,istasyon,noun,A1,709,
+404,DEPS_A1,104,3,4,so,bu yüzden / çok,"adverb, conjunction",A1,32,20
+405,DEPS_A1,105,3,5,cut,kesmek,"noun, verb",A1,456,360
+406,DEPS_A1,106,3,6,tree,ağaç,noun,A1,738,
+407,DEPS_A1,107,3,7,often,sık sık,adverb,A1,288,469
+408,DEPS_A1,108,3,8,check,kontrol etmek,"noun, verb",A1,580,391
+409,DEPS_A1,109,3,9,hotel,otel,noun,A1,759,
+410,DEPS_A1,110,3,10,as,olarak / gibi,"adverb, conjunction, preposition",A1,22,44
+411,DEPS_A1,111,3,11,forty,kırk,number,A1,,373
+412,DEPS_A1,112,3,12,fall,düşmek,"noun, verb",A1,320,470
+413,DEPS_A1,113,3,13,message,i̇leti,noun,A1,862,
+414,DEPS_A1,114,3,14,usually,genellikle,adverb,A1,555,404
+415,DEPS_A1,115,3,15,grow,büyümek,verb,A1,335,471
+416,DEPS_A1,116,3,16,twelve,on iki,number,A1,,401
+417,DEPS_A1,117,3,17,about,hakkında / yaklaşık,"adverb, preposition",A1,37,42
+418,DEPS_A1,118,3,18,carry,taşımak,verb,A1,446,474
+419,DEPS_A1,119,3,19,restaurant,restoran,noun,A1,918,
+420,DEPS_A1,120,3,20,young,genç,"adjective, noun",A1,238,366
+421,DEPS_A1,121,3,21,enjoy,eğlence,verb,A1,504,463
+422,DEPS_A1,122,3,22,song,şarkı,noun,A1,940,
+423,DEPS_A1,123,3,23,out,dışarı,"adverb, preposition",A1,55,53
+424,DEPS_A1,124,3,24,sing,şarkı söylemek,verb,A1,872,494
+425,DEPS_A1,125,3,25,clothes,kıyafetler,noun,A1,955,
+426,DEPS_A1,126,3,26,full,dolu / tok,adjective,A1,410,393
+427,DEPS_A1,127,3,27,sea,deniz,noun,A1,985,
+428,DEPS_A1,128,3,28,win,kazanç,"noun, verb",A1,377,509
+429,DEPS_A1,129,3,29,other,diğer,"adjective, pronoun",A1,54,79
+430,DEPS_A1,130,3,30,ninety,doksan,number,A1,,429
+431,DEPS_A1,131,3,31,draw,çizmek,verb,A1,481,487
+432,DEPS_A1,132,3,32,soon,yakında,adverb,A1,325,480
+433,DEPS_A1,133,3,33,video,video,noun,A1,1063,
+434,DEPS_A1,134,3,34,travel,seyahat,"noun, verb",A1,503,651
+435,DEPS_A1,135,3,35,weather,hava durumu,noun,A1,1066,
+436,DEPS_A1,136,3,36,by,tarafından / ile / yanında,"adverb, preposition",A1,27,87
+437,DEPS_A1,137,3,37,visit,ziyaret etmek,"noun, verb",A1,333,702
+438,DEPS_A1,138,3,38,subject,ders / konu,"adjective, noun",A1,361,607
+439,DEPS_A1,139,3,39,eighty,seksen,number,A1,,450
+440,DEPS_A1,140,3,40,bill,fatura,"noun, verb",A1,887,632
+441,DEPS_A1,141,3,41,leg,bacak,noun,A1,1095,
+442,DEPS_A1,142,3,42,any,herhangi / hiç,"adverb, determiner, pronoun",A1,83,88
+443,DEPS_A1,143,3,43,choose,seçmek,verb,A1,447,660
+444,DEPS_A1,144,3,44,bank,banka,noun,A1,627,
+445,DEPS_A1,145,3,45,wonderful,harika,adjective,A1,1074,682
+446,DEPS_A1,146,3,46,horse,at,noun,A1,1137,
+447,DEPS_A1,147,3,47,cool,serin / havalı,"adjective, verb",A1,1154,611
+448,DEPS_A1,148,3,48,something,bir şey,pronoun,A1,138,83
+449,DEPS_A1,149,3,49,sixty,altmış,number,A1,,468
+450,DEPS_A1,150,3,50,hate,nefret,"noun, verb",A1,1378,657
+451,DEPS_A1,151,4,1,cheap,ucuz,"adjective, adverb",A1,1093,707
+452,DEPS_A1,152,4,2,worker,çalışan,noun,A1,673,
+453,DEPS_A1,153,4,3,arrive,varmak,verb,A1,588,
+454,DEPS_A1,154,4,4,library,kütüphane,noun,A1,1160,
+455,DEPS_A1,155,4,5,quick,hızlı / çabuk,adjective,A1,1193,687
+456,DEPS_A1,156,4,6,over,üzerinde / bitmiş,"adverb, preposition",A1,82,104
+457,DEPS_A1,157,4,7,arm,kol,"noun, verb",A1,621,
+458,DEPS_A1,158,4,8,river,nehir,noun,A1,1174,
+459,DEPS_A1,159,4,9,key,anahtar / kilit,"adjective, noun, verb",A1,659,
+460,DEPS_A1,160,4,10,driver,sürücü,noun,A1,1198,
+461,DEPS_A1,161,4,11,beautiful,güzel,adjective,A1,792,
+462,DEPS_A1,162,4,12,into,içine,preposition,A1,73,107
+463,DEPS_A1,163,4,13,wall,duvar,noun,A1,722,
+464,DEPS_A1,164,4,14,trip,seyahat,"noun, verb",A1,824,
+465,DEPS_A1,165,4,15,island,ada,noun,A1,1212,
+466,DEPS_A1,166,4,16,dress,elbise,"noun, verb",A1,898,
+467,DEPS_A1,167,4,17,useful,faydalı / kullanışlı,adjective,A1,917,
+468,DEPS_A1,168,4,18,fifteen,on beş,number,A1,,484
+469,DEPS_A1,169,4,19,film,film,"noun, verb",A1,433,
+470,DEPS_A1,170,4,20,than,-den / -dan (karşılaştırma),"conjunction, preposition",A1,69,114
+471,DEPS_A1,171,4,21,neighbor,komşu,noun,A1,1220,
+472,DEPS_A1,172,4,22,prefer,tercih etmek,verb,A1,948,
+473,DEPS_A1,173,4,23,popular,popüler,adjective,A1,790,
+474,DEPS_A1,174,4,24,traffic,trafik,noun,A1,1223,
+475,DEPS_A1,175,4,25,off,kapalı / uzak,"adverb, preposition",A1,150,112
+476,DEPS_A1,176,4,26,dance,dans,"noun, verb",A1,958,
+477,DEPS_A1,177,4,27,lesson,ders,noun,A1,1232,
+478,DEPS_A1,178,4,28,modern,modern,adjective,A1,808,
+479,DEPS_A1,179,4,29,ride,sürmek,"noun, verb",A1,1048,
+480,DEPS_A1,180,4,30,mountain,dağ,noun,A1,1243,
+481,DEPS_A1,181,4,31,ticket,bilet,noun,A1,1247,
+482,DEPS_A1,182,4,32,sentence,cümle,"noun, verb",A1,1097,
+483,DEPS_A1,183,4,33,through,içinden / boyunca,"adverb, preposition",A1,108,128
+484,DEPS_A1,184,4,34,favorite,favori / en sevilen,"adjective, noun",A1,998,
+485,DEPS_A1,185,4,35,plane,uçak,noun,A1,1257,
+486,DEPS_A1,186,4,36,email,e-posta,"noun, verb",A1,1167,
+487,DEPS_A1,187,4,37,television,televizyon,noun,A1,795,
+488,DEPS_A1,188,4,38,map,harita,"noun, verb",A1,1210,
+489,DEPS_A1,189,4,39,many,birçok (sayılabilir),"determiner, pronoun",A1,99,156
+490,DEPS_A1,190,4,40,village,köy,noun,A1,814,
+491,DEPS_A1,191,4,41,expensive,pahalı,adjective,A1,1059,
+492,DEPS_A1,192,4,42,spring,bahar,"noun, verb",A1,1330,
+493,DEPS_A1,193,4,43,beach,sahil,noun,A1,1295,
+494,DEPS_A1,194,4,44,fly,uçmak,"noun, verb",A1,880,
+495,DEPS_A1,195,4,45,flower,çiçek,noun,A1,1299,
+496,DEPS_A1,196,4,46,another,başka bir,"determiner, pronoun",A1,140,151
+497,DEPS_A1,197,4,47,quiet,sessiz / sakin,adjective,A1,1311,
+498,DEPS_A1,198,4,48,warm,ılık / sıcak,"adjective, verb",A1,1019,
+499,DEPS_A1,199,4,49,winter,kış,noun,A1,1326,
+500,DEPS_A1,200,4,50,newspaper,gazete,noun,A1,928,
+501,DEPS_A1,201,5,1,mistake,hata,"noun, verb",A1,1150,
+502,DEPS_A1,202,5,2,afraid,korkmuş,adjective,A1,1351,
+503,DEPS_A1,203,5,3,anything,herhangi bir şey,pronoun,A1,318,130
+504,DEPS_A1,204,5,4,million,milyon,number,A1,,538
+505,DEPS_A1,205,5,5,rain,yağmur,"noun, verb",A1,1230,
+506,DEPS_A1,206,5,6,seventy,yetmiş,number,A1,,539
+507,DEPS_A1,207,5,7,already,zaten / çoktan,adverb,A2,302,286
+508,DEPS_A1,208,5,8,swim,yüzmek,"noun, verb",A1,1389,
+509,DEPS_A1,209,5,9,mouth,ağız,noun,A1,1437,
+510,DEPS_A1,210,5,10,around,etrafında / yaklaşık,"adverb, preposition",A1,170,182
+511,DEPS_A1,211,5,11,might,belki / -ebilir,modal verb,A2,159,127
+512,DEPS_A1,212,5,12,university,üniversite,noun,A1,967,
+513,DEPS_A1,213,5,13,tall,uzun (boylu),adjective,A1,1783,
+514,DEPS_A1,214,5,14,snow,kar,"noun, verb",A1,1948,
+515,DEPS_A1,215,5,15,garden,bahçe,noun,A1,971,
+516,DEPS_A1,216,5,16,every,her,determiner,A1,180,186
+517,DEPS_A1,217,5,17,shoe,ayakkabı,noun,A1,1474,
+518,DEPS_A1,218,5,18,spell,hecelemek,"noun, verb",A1,1970,
+519,DEPS_A1,219,5,19,angry,kızgın / öfkeli,adjective,A1,1811,
+520,DEPS_A1,220,5,20,eleven,on bir,number,A1,,581
+521,DEPS_A1,221,5,21,save,kaydetmek,verb,A2,566,495
+522,DEPS_A1,222,5,22,until,-e kadar,"conjunction, preposition",A1,255,319
+523,DEPS_A1,223,5,23,bottle,şişe,noun,A1,1612,
+524,DEPS_A1,224,5,24,wish,dilek,"noun, verb",A2,524,579
+525,DEPS_A1,225,5,25,ear,kulak,noun,A1,1662,
+526,DEPS_A1,226,5,26,brown,kahverengi,"adjective, noun",A1,1911,
+527,DEPS_A1,227,5,27,pull,çekmek,"noun, verb",A2,799,514
+528,DEPS_A1,228,5,28,hat,şapka,noun,A1,1748,
+529,DEPS_A1,229,5,29,both,ikisi de,"determiner, pronoun",A1,128,232
+530,DEPS_A1,230,5,30,throw,fırlatmak,verb,A2,852,568
+531,DEPS_A1,231,5,31,sun,güneş,noun,A1,1359,
+532,DEPS_A1,232,5,32,pink,pembe,"adjective, noun",A1,2236,
+533,DEPS_A1,233,5,33,catch,yakalamak,"noun, verb",A2,683,633
+534,DEPS_A1,234,5,34,coat,kaban,noun,A1,1861,
+535,DEPS_A1,235,5,35,each,her biri,"adverb, determiner, pronoun",A1,145,264
+536,DEPS_A1,236,5,36,shirt,gömlek,noun,A1,1905,
+537,DEPS_A1,237,5,37,push,itmek,"noun, verb",A2,867,647
+538,DEPS_A1,238,5,38,boring,sıkıcı,adjective,A1,,
+539,DEPS_A1,239,5,39,bedroom,yatak odası,noun,A1,1430,
+540,DEPS_A1,240,5,40,wind,rüzgâr,"noun, verb",A2,1011,
+541,DEPS_A1,241,5,41,everything,her şey,pronoun,A1,422,212
+542,DEPS_A1,242,5,42,tooth,diş (tek),noun,A1,2024,
+543,DEPS_A1,243,5,43,touch,dokunmak,"noun, verb",A2,833,
+544,DEPS_A1,244,5,44,interesting,ilginç,adjective,A1,,
+545,DEPS_A1,245,5,45,nose,burun,noun,A1,2112,
+546,DEPS_A1,246,5,46,smile,gülümsemek,"noun, verb",A2,988,
+547,DEPS_A1,247,5,47,vegetable,sebze,noun,A1,2214,
+548,DEPS_A1,248,5,48,nothing,hiçbir şey,pronoun,A1,336,257
+549,DEPS_A1,249,5,49,purple,mor,"adjective, noun",A1,,
+550,DEPS_A1,250,5,50,cry,ağlamak,"noun, verb",A2,1200,
+551,DEPS_A1,251,6,1,cow,inek,noun,A1,2548,
+552,DEPS_A1,252,6,2,jump,zıplamak,"noun, verb",A2,1322,
+553,DEPS_A1,253,6,3,menu,menü,noun,A1,2594,
+554,DEPS_A1,254,6,4,straight,düz / dosdoğru,"adjective, adverb",A2,1070,553
+555,DEPS_A1,255,6,5,someone,biri,pronoun,A1,439,328
+556,DEPS_A1,256,6,6,mom,anne,noun,A1,2129,
+557,DEPS_A1,257,6,7,empty,boş,"adjective, verb",A2,1590,
+558,DEPS_A1,258,6,8,potato,patates,noun,A1,2620,
+559,DEPS_A1,259,6,9,mean,anlam,verb,A1,95,52
+560,DEPS_A1,260,6,10,way,yol / yöntem,"adverb, noun",A1,80,90
+561,DEPS_A1,261,6,11,sheep,koyun,noun,A1,2707,
+562,DEPS_A1,262,6,12,everyone,herkes,pronoun,A1,650,528
+563,DEPS_A1,263,6,13,end,son,"noun, verb",A1,152,161
+564,DEPS_A1,264,6,14,exam,sınav,noun,A1,2242,
+565,DEPS_A1,265,6,15,back,geri / arka,"adjective, adverb, noun, verb",A1,94,85
+566,DEPS_A1,266,6,16,jacket,ceket,noun,A1,2251,
+567,DEPS_A1,267,6,17,kind,tür / nazik,"adjective, noun",A1,176,100
+568,DEPS_A1,268,6,18,anyone,herhangi biri,pronoun,A1,754,627
+569,DEPS_A1,269,6,19,point,nokta,"noun, verb",A1,131,129
+570,DEPS_A1,270,6,20,autumn,sonbahar,noun,A1,2787,
+571,DEPS_A1,271,6,21,next,sonraki,"adjective, adverb, noun",A1,151,164
+572,DEPS_A1,272,6,22,airport,havalimanı,noun,A1,,
+573,DEPS_A1,273,6,23,happen,olmak,verb,A1,236,148
+574,DEPS_A1,274,6,24,Friday,Cuma,noun,A1,,
+575,DEPS_A1,275,6,25,interest,faiz,"noun, verb",A1,142,181
+576,DEPS_A1,276,6,26,while,iken / -dığı sırada,"conjunction, noun",A2,155,308
+577,DEPS_A1,277,6,27,internet,internet,noun,A1,,
+578,DEPS_A1,278,6,28,great,harika / büyük,adjective,A1,124,195
+579,DEPS_A1,279,6,29,thank,teşekkür etmek,verb,A1,244,158
+580,DEPS_A1,280,6,30,Monday,Pazartesi,noun,A1,,
+581,DEPS_A1,281,6,31,yet,henüz / ama,"adverb, conjunction",A2,311,282
+582,DEPS_A1,282,6,32,May,-ebilir / Mayıs,"noun, modal verb",A1,97,214
+583,DEPS_A1,283,6,33,salad,salata,noun,A1,,
+584,DEPS_A1,284,6,34,away,uzakta / uzağa,adverb,A1,234,200
+585,DEPS_A1,285,6,35,order,emir,"noun, verb",A1,215,338
+586,DEPS_A1,286,6,36,sandwich,sandviç,noun,A1,,
+587,DEPS_A1,287,6,37,bye,bay bay,exclamation,A1,,
+588,DEPS_A1,288,6,38,begin,başlamak,verb,A1,189,375
+589,DEPS_A1,289,6,39,Saturday,Cumartesi,noun,A1,,
+590,DEPS_A1,290,6,40,minute,dakika,"adjective, noun",A1,366,213
+591,DEPS_A1,291,6,41,Sunday,Pazar,noun,A1,,
+592,DEPS_A1,292,6,42,report,rapor,"noun, verb",A1,166,290
+593,DEPS_A1,293,6,43,Thursday,Perşembe,noun,A1,,
+594,DEPS_A1,294,6,44,follow,takip etmek,verb,A1,188,443
+595,DEPS_A1,295,6,45,him,onu / ona (erkek),pronoun,A1,,
+596,DEPS_A1,296,6,46,else,başka,adverb,A1,466,189
+597,DEPS_A1,297,6,47,tomato,domates,noun,A1,,
+598,DEPS_A1,298,6,48,line,astar,"noun, verb",A1,274,323
+599,DEPS_A1,299,6,49,Tuesday,Salı,noun,A1,,
+600,DEPS_A1,300,6,50,them,onları / onlara,pronoun,A1,,
+601,DEPS_A1,301,7,1,cost,maliyet,"noun, verb",A1,252,330
+602,DEPS_A1,302,7,2,Wednesday,Çarşamba,noun,A1,,
+603,DEPS_A1,303,7,3,high,yüksek,"adjective, adverb, noun",A1,148,271
+604,DEPS_A1,304,7,4,include,katmak,verb,A1,163,477
+605,DEPS_A1,305,7,5,classroom,derslik / sınıf,noun,A1,,
+606,DEPS_A1,306,7,6,ever,hiç,adverb,A1,317,242
+607,DEPS_A1,307,7,7,dictionary,sözlük,noun,A1,,
+608,DEPS_A1,308,7,8,become,olmak / haline gelmek,verb,A1,141,369
+609,DEPS_A1,309,7,9,us,bizi / bize,pronoun,A1,,
+610,DEPS_A1,310,7,10,homework,ev ödevi,noun,A1,,
+611,DEPS_A1,311,7,11,program,programı,"noun, verb",A1,240,347
+612,DEPS_A1,312,7,12,noise,gürültü,noun,A2,1438,646
+613,DEPS_A1,313,7,13,together,birlikte,adverb,A1,294,270
+614,DEPS_A1,314,7,14,type,tip,"noun, verb",A1,389,316
+615,DEPS_A1,315,7,15,which,hangi,"determiner, pronoun",A1,39,74
+616,DEPS_A1,316,7,16,cloud,bulut,noun,A2,2088,
+617,DEPS_A1,317,7,17,sound,ses / gibi gelmek,"adjective, noun, verb",A1,390,340
+618,DEPS_A1,318,7,18,monkey,maymun,noun,A2,,
+619,DEPS_A1,319,7,19,real,gerçek,adjective,A1,354,259
+620,DEPS_A1,320,7,20,guess,tahmin etmek,"noun, verb",A1,900,217
+621,DEPS_A1,321,7,21,fact,hakikat,noun,A1,202,193
+622,DEPS_A1,322,7,22,lot,çok / pek çok,"adverb, determiner, pronoun",A1,123,89
+623,DEPS_A1,323,7,23,form,biçim,"noun, verb",A1,257,394
+624,DEPS_A1,324,7,24,area,alan,noun,A1,204,204
+625,DEPS_A1,325,7,25,ago,önce (zaman),adverb,A1,372,300
+626,DEPS_A1,326,7,26,part,parça,noun,A1,130,179
+627,DEPS_A1,327,7,27,light,ışık / hafif,"adjective, noun, verb",A1,349,433
+628,DEPS_A1,328,7,28,first,ilk / birinci,"adverb, determiner, noun, ordinal number",A1,78,113
+629,DEPS_A1,329,7,29,information,bilgi,noun,A1,213,297
+630,DEPS_A1,330,7,30,age,yaş,"noun, verb",A1,282,452
+631,DEPS_A1,331,7,31,pretty,oldukça / sevimli,"adjective, adverb",A1,637,235
+632,DEPS_A1,332,7,32,example,örnek,noun,A1,235,295
+633,DEPS_A1,333,7,33,fine,iyi,"adjective, noun, verb",A1,597,376
+634,DEPS_A1,334,7,34,little,az / küçük,"adjective, adverb, determiner, pronoun",A1,132,105
+635,DEPS_A1,335,7,35,business,işletme,noun,A1,211,351
+636,DEPS_A1,336,7,36,miss,kayıp,verb,A1,645,505
+637,DEPS_A1,337,7,37,true,doğru / gerçek,adjective,A1,478,337
+638,DEPS_A1,338,7,38,hour,saat,noun,A1,247,239
+639,DEPS_A1,339,7,39,list,liste,"noun, verb",A1,523,427
+640,DEPS_A1,340,7,40,group,grup,noun,A1,167,269
+641,DEPS_A1,341,7,41,last,son / geçen,"adverb, determiner, noun, verb",A1,101,120
+642,DEPS_A1,342,7,42,local,yerel,"adjective, noun",A1,300,398
+643,DEPS_A1,343,7,43,country,ülke,noun,A1,143,276
+644,DEPS_A1,344,7,44,present,hediye / şimdiki,"adjective, noun, verb",A1,275,491
+645,DEPS_A1,345,7,45,member,üye,noun,A1,266,370
+646,DEPS_A1,346,7,46,add,eklemek,verb,A1,414,467
+647,DEPS_A1,347,7,47,most,en çok / çoğu,"adverb, determiner, pronoun",A1,88,184
+648,DEPS_A1,348,7,48,moment,an,noun,A1,397,361
+649,DEPS_A1,349,7,49,large,büyük / geniş,adjective,A1,210,458
+650,DEPS_A1,350,7,50,project,proje,"noun, verb",A1,518,593
+651,DEPS_A1,351,8,1,pound,pound,noun,A1,982,201
+652,DEPS_A1,352,8,2,die,ölmek,verb,A1,454,501
+653,DEPS_A1,353,8,3,health,sağlık,noun,A1,475,502
+654,DEPS_A1,354,8,4,front,ön,"adjective, noun",A1,488,412
+655,DEPS_A1,355,8,5,own,kendi / sahip olmak,"adjective, pronoun, verb",A1,129,203
+656,DEPS_A1,356,8,6,center,merkez,"noun, verb",A1,334,658
+657,DEPS_A1,357,8,7,party,parti,noun,A1,299,464
+658,DEPS_A1,358,8,8,address,adres,"noun, verb",A1,558,507
+659,DEPS_A1,359,8,9,team,takım,noun,A1,407,580
+660,DEPS_A1,360,8,10,possible,mümkün,adjective,A1,290,483
+661,DEPS_A1,361,8,11,half,yarım / buçuk,"adverb, determiner, noun, pronoun",A1,365,205
+662,DEPS_A1,362,8,12,piece,parça,noun,A1,608,421
+663,DEPS_A1,363,8,13,rule,kural,"noun, verb",A1,415,663
+664,DEPS_A1,364,8,14,color,renk,noun,A1,378,503
+665,DEPS_A1,365,8,15,discuss,tartışmak,verb,A1,605,512
+666,DEPS_A1,366,8,16,future,gelecek,"adjective, noun",A1,370,586
+667,DEPS_A1,367,8,17,town,şehir,noun,A1,364,508
+668,DEPS_A1,368,8,18,few,az / birkaç,"adjective, determiner, pronoun",A1,195,248
+669,DEPS_A1,369,8,19,date,tarih,"noun, verb",A1,483,564
+670,DEPS_A1,370,8,20,card,kart,noun,A1,781,457
+671,DEPS_A1,371,8,21,special,özel,adjective,A1,443,590
+672,DEPS_A1,372,8,22,share,paylaşmak,"noun, verb",A1,353,598
+673,DEPS_A1,373,8,23,dollar,dolar,noun,A1,970,437
+674,DEPS_A1,374,8,24,second,ikinci / saniye,"adverb, determiner, noun, ordinal number",A1,226,260
+675,DEPS_A1,375,8,25,create,yaratmak,verb,A1,386,720
+676,DEPS_A1,376,8,26,news,haberler,noun,A1,546,602
+677,DEPS_A1,377,8,27,main,ana / başlıca,adjective,A1,453,591
+678,DEPS_A1,378,8,28,note,not,"noun, verb",A1,384,605
+679,DEPS_A1,379,8,29,college,kolej,noun,A1,739,557
+680,DEPS_A1,380,8,30,past,geçmiş / geçe,"adjective, adverb, noun, preposition",A1,330,363
+681,DEPS_A1,381,8,31,wife,eş,noun,A1,602,609
+682,DEPS_A1,382,8,32,detail,detay,"noun, verb",A1,472,617
+683,DEPS_A1,383,8,33,funny,komik / eğlenceli,adjective,A1,1235,409
+684,DEPS_A1,384,8,34,land,kara,"noun, verb",A1,497,613
+685,DEPS_A1,385,8,35,husband,koca,noun,A1,801,575
+686,DEPS_A1,386,8,36,machine,makine,noun,A1,745,610
+687,DEPS_A1,387,8,37,once,bir kez,"adverb, conjunction",A1,265,289
+688,DEPS_A1,388,8,38,text,metin,"noun, verb",A1,1046,639
+689,DEPS_A1,389,8,39,police,polis,noun,A1,616,649
+690,DEPS_A1,390,8,40,strong,güçlü,adjective,A1,461,603
+691,DEPS_A1,391,8,41,fire,ateş,"noun, verb",A1,613,629
+692,DEPS_A1,392,8,42,action,aksiyon,noun,A1,474,704
+693,DEPS_A1,393,8,43,somebody,biri / birisi,pronoun,A1,981,236
+694,DEPS_A1,394,8,44,imagine,hayal etmek,verb,A1,923,622
+695,DEPS_A1,395,8,45,holiday,tatil,noun,A1,742,642
+696,DEPS_A1,396,8,46,fun,eğlence / eğlenceli,"adjective, noun",A1,901,523
+697,DEPS_A1,397,8,47,air,hava,noun,A1,542,700
+698,DEPS_A1,398,8,48,fill,doldurmak,verb,A1,844,667
+699,DEPS_A1,399,8,49,movie,film,noun,A1,762,653
+700,DEPS_A1,400,8,50,return,geri dönmek,"noun, verb",A1,337,
+701,DEPS_A1,401,9,1,tonight,bu gece,"adverb, noun",A1,1412,527
+702,DEPS_A1,402,9,2,during,sırasında / boyunca,preposition,A1,182,455
+703,DEPS_A1,403,9,3,mile,mil,noun,A1,777,689
+704,DEPS_A1,404,9,4,correct,doğru,"adjective, verb",A1,1030,715
+705,DEPS_A1,405,9,5,history,tarih,noun,A1,385,
+706,DEPS_A1,406,9,6,extra,ekstra / fazladan,"adjective, adverb, noun",A1,1056,668
+707,DEPS_A1,407,9,7,design,tasarım,"noun, verb",A1,441,
+708,DEPS_A1,408,9,8,across,karşısında / boyunca,"adverb, preposition",A1,383,414
+709,DEPS_A1,409,9,9,customer,müşteri,noun,A1,487,
+710,DEPS_A1,410,9,10,practice,pratik,"noun, verb",A1,484,
+711,DEPS_A1,411,9,11,art,sanat,noun,A1,646,
+712,DEPS_A1,412,9,12,common,yaygın / ortak,adjective,A1,567,
+713,DEPS_A1,413,9,13,compare,karşılaştırmak,verb,A1,614,
+714,DEPS_A1,414,9,14,skill,yetenek,noun,A1,685,
+715,DEPS_A1,415,9,15,everybody,herkes,pronoun,A1,932,309
+716,DEPS_A1,416,9,16,success,başarı,noun,A1,725,
+717,DEPS_A1,417,9,17,interview,röportaj,"noun, verb",A1,784,
+718,DEPS_A1,418,9,18,personal,kişisel,adjective,A1,585,
+719,DEPS_A1,419,9,19,nineteen,on dokuz,number,A1,,380
+720,DEPS_A1,420,9,20,match,kibrit,"noun, verb",A1,849,
+721,DEPS_A1,421,9,21,yourself,kendin,pronoun,A1,812,435
+722,DEPS_A1,422,9,22,career,kariyer,noun,A1,891,
+723,DEPS_A1,423,9,23,exercise,egzersiz yapmak,"noun, verb",A1,916,
+724,DEPS_A1,424,9,24,similar,benzer,adjective,A1,594,
+725,DEPS_A1,425,9,25,science,bilim,noun,A1,904,
+726,DEPS_A1,426,9,26,join,katılmak,verb,A1,469,
+727,DEPS_A1,427,9,27,activity,aktivite,noun,A1,432,
+728,DEPS_A1,428,9,28,nobody,hiç kimse,pronoun,A1,1101,520
+729,DEPS_A1,429,9,29,model,modeli,"noun, verb",A1,485,
+730,DEPS_A1,430,9,30,event,etkinlik,noun,A1,442,
+731,DEPS_A1,431,9,31,poor,fakir / zayıf,adjective,A1,618,
+732,DEPS_A1,432,9,32,complete,tamamlamak / eksiksiz,"adjective, verb",A1,581,
+733,DEPS_A1,433,9,33,article,madde,noun,A1,630,
+734,DEPS_A1,434,9,34,dear,sevgili / canım,"adjective, exclamation",A1,1399,516
+735,DEPS_A1,435,9,35,section,bölüm,noun,A1,668,
+736,DEPS_A1,436,9,36,lie,yalan,"noun, verb",A1,582,
+737,DEPS_A1,437,9,37,final,son / final,"adjective, noun",A1,698,
+738,DEPS_A1,438,9,38,artist,sanatçı,noun,A1,1181,
+739,DEPS_A1,439,9,39,farm,çiftlik,"noun, verb",A1,1081,
+740,DEPS_A1,440,9,40,above,yukarıda / üzerinde,"adverb, preposition",A1,440,
+741,DEPS_A1,441,9,41,player,oyuncu,noun,A1,715,
+742,DEPS_A1,442,9,42,quickly,hızlıca,adverb,A1,783,
+743,DEPS_A1,443,9,43,plant,bitki,"noun, verb",A1,671,
+744,DEPS_A1,444,9,44,football,futbol,noun,A1,1215,
+745,DEPS_A1,445,9,45,paint,boyamak,"noun, verb",A1,672,
+746,DEPS_A1,446,9,46,cent,sent,noun,A1,749,
+747,DEPS_A1,447,9,47,below,aşağıda / altında,"adverb, preposition",A1,761,
+748,DEPS_A1,448,9,48,capital,başkent / büyük harf,"adjective, noun",A1,789,
+749,DEPS_A1,449,9,49,introduce,tanıtmak,verb,A1,772,
+750,DEPS_A1,450,9,50,club,kulüp,noun,A1,760,
+751,DEPS_A2,1,1,1,method,yöntem / metot,noun,A2,755,
+752,DEPS_A2,2,1,2,expect,beklemek,verb,A2,314,385
+753,DEPS_A2,3,1,3,actually,aslında,adverb,A2,291,97
+754,DEPS_A2,4,1,4,opinion,fikir / görüş,noun,A1,656,
+755,DEPS_A2,5,1,5,experience,deneyim,"noun, verb",A2,264,444
+756,DEPS_A2,6,1,6,meeting,toplantı,noun,A1,,
+757,DEPS_A2,7,1,7,probably,muhtemelen,adverb,A1,328,125
+758,DEPS_A2,8,1,8,bit,biraz / parça,noun,A2,352,108
+759,DEPS_A2,9,1,9,suggest,tavsiye etmek,verb,A2,329,481
+760,DEPS_A2,10,1,10,seem,görünmek / gibi gelmek,linking verb,A2,173,197
+761,DEPS_A2,11,1,11,although,-e rağmen,conjunction,A2,278,489
+762,DEPS_A2,12,1,12,certainly,kesinlikle,adverb,A2,536,306
+763,DEPS_A2,13,1,13,system,sistem,noun,A2,179,329
+764,DEPS_A2,14,1,14,agree,kabul etmek,verb,A1,420,350
+765,DEPS_A2,15,1,15,service,hizmet,noun,A2,223,342
+766,DEPS_A2,16,1,16,difficult,zor,adjective,A1,470,418
+767,DEPS_A2,17,1,17,decide,karar vermek,verb,A1,359,383
+768,DEPS_A2,18,1,18,case,dava,noun,A2,168,258
+769,DEPS_A2,19,1,19,side,taraf,noun,A2,276,240
+770,DEPS_A2,20,1,20,result,sonuç,"noun, verb",A1,233,546
+771,DEPS_A2,21,1,21,especially,özellikle,adverb,A2,460,534
+772,DEPS_A2,22,1,22,kid,çocuk,noun,A2,529,180
+773,DEPS_A2,23,1,23,explain,açıklamak,verb,A1,489,652
+774,DEPS_A2,24,1,24,government,devlet,noun,A2,216,339
+775,DEPS_A2,25,1,25,obviously,açıkça,adverb,B1,885,280
+776,DEPS_A2,26,1,26,couple,çift,noun,A2,514,266
+777,DEPS_A2,27,1,27,protect,korumak,verb,A2,902,
+778,DEPS_A2,28,1,28,item,öğe,noun,A2,747,238
+779,DEPS_A2,29,1,29,instead,yerine,adverb,A2,553,631
+780,DEPS_A2,30,1,30,reason,sebep,noun,A1,256,281
+781,DEPS_A2,31,1,31,solve,çözmek,verb,A2,1219,
+782,DEPS_A2,32,1,32,guy,adam,noun,A2,701,263
+783,DEPS_A2,33,1,33,round,yuvarlak / tur,"adjective, adverb, noun, preposition",A2,519,207
+784,DEPS_A2,34,1,34,basically,temelde / aslında,adverb,B2,1433,357
+785,DEPS_A2,35,1,35,decision,karar,noun,A2,449,447
+786,DEPS_A2,36,1,36,describe,betimlemek,verb,A1,457,
+787,DEPS_A2,37,1,37,discussion,tartışma,noun,A2,764,411
+788,DEPS_A2,38,1,38,improve,geliştirmek,verb,A1,508,
+789,DEPS_A2,39,1,39,definitely,kesinlikle,adverb,A2,1555,550
+790,DEPS_A2,40,1,40,community,toplum,noun,A2,465,504
+791,DEPS_A2,41,1,41,choice,seçenek,noun,A2,565,498
+792,DEPS_A2,42,1,42,prepare,hazırlanmak,verb,A1,604,
+793,DEPS_A2,43,1,43,therefore,bu nedenle / dolayısıyla,adverb,B1,525,699
+794,DEPS_A2,44,1,44,effect,etki,noun,A2,315,578
+795,DEPS_A2,45,1,45,disagree,aynı fikirde olmamak,verb,A2,2501,
+796,DEPS_A2,46,1,46,law,kanun,noun,A2,421,584
+797,DEPS_A2,47,1,47,simple,basit,adjective,A2,688,
+798,DEPS_A2,48,1,48,quality,kalite,noun,A2,517,595
+799,DEPS_A2,49,1,49,find out,öğrenmek / keşfetmek,phrasal verb,,,
+800,DEPS_A2,50,1,50,difference,fark,noun,A1,473,428
+801,DEPS_A2,51,2,1,however,ancak / bununla birlikte,adverb,A1,203,
+802,DEPS_A2,52,2,2,give up,vazgeçmek,phrasal verb,,,
+803,DEPS_A2,53,2,3,response,cevap,noun,A2,606,475
+804,DEPS_A2,54,2,4,laughter,kahkaha,noun,A2,2009,131
+805,DEPS_A2,55,2,5,look for,aramak,phrasal verb,,,
+806,DEPS_A2,56,2,6,comfortable,rahat / konforlu,adjective,A2,1382,
+807,DEPS_A2,57,2,7,education,eğitim,noun,A2,531,626
+808,DEPS_A2,58,2,8,such,böyle / öylesine,"determiner, pronoun",A2,100,318
+809,DEPS_A2,59,2,9,chance,şans,noun,A2,560,532
+810,DEPS_A2,60,2,10,sort,düzenlemek,"noun, verb",A2,316,94
+811,DEPS_A2,61,2,11,war,savaş,noun,A2,435,567
+812,DEPS_A2,62,2,12,nervous,gergin / endişeli,adjective,A2,2076,
+813,DEPS_A2,63,2,13,cause,neden,"noun, verb",A2,319,296
+814,DEPS_A2,64,2,14,opportunity,fırsat,noun,A2,520,558
+815,DEPS_A2,65,2,15,whole,bütün / tüm,"adjective, noun",A2,310,211
+816,DEPS_A2,66,2,16,relationship,ilişki,noun,A2,502,683
+817,DEPS_A2,67,2,17,level,seviye / düzey,"adjective, noun, verb",A2,262,321
+818,DEPS_A2,68,2,18,situation,durum,noun,A1,430,389
+819,DEPS_A2,69,2,19,process,işlem,"noun, verb",A2,286,358
+820,DEPS_A2,70,2,20,site,alan,noun,A2,494,589
+821,DEPS_A2,71,2,21,able,yapabilen / muktedir,adjective,A2,271,237
+822,DEPS_A2,72,2,22,size,boyut,noun,A2,705,665
+823,DEPS_A2,73,2,23,term,terim,"noun, verb",A2,280,249
+824,DEPS_A2,74,2,24,degree,derece,noun,A2,798,659
+825,DEPS_A2,75,2,25,rather,oldukça / daha ziyade,adverb,A2,292,305
+826,DEPS_A2,76,2,26,period,dönem,noun,A1,382,614
+827,DEPS_A2,77,2,27,support,destek,"noun, verb",A2,272,377
+828,DEPS_A2,78,2,28,anyway,her neyse / yine de,adverb,A2,892,190
+829,DEPS_A2,79,2,29,sale,satış,noun,A2,398,697
+830,DEPS_A2,80,2,30,mind,akıl,"noun, verb",A2,341,261
+831,DEPS_A2,81,2,31,toward,-e doğru,,,406,566
+832,DEPS_A2,82,2,32,either,ya ... ya da / de (olumsuz),"adverb, determiner, pronoun",A2,371,284
+833,DEPS_A2,83,2,33,conversation,konuşma,noun,A1,980,551
+834,DEPS_A2,84,2,34,perhaps,belki,adverb,A2,413,312
+835,DEPS_A2,85,2,35,deal,anlaşmak,"noun, verb",A2,321,291
+836,DEPS_A2,86,2,36,church,kilise,noun,A2,744,701
+837,DEPS_A2,87,2,37,suppose,sanmak,verb,A2,610,227
+838,DEPS_A2,88,2,38,purpose,amaç,noun,A2,735,718
+839,DEPS_A2,89,2,39,exactly,tam olarak,adverb,A2,670,299
+840,DEPS_A2,90,2,40,breath,nefes,noun,B1,1609,307
+841,DEPS_A2,91,2,41,state,durum / eyalet / devlet,"adjective, noun, verb",A2,199,331
+842,DEPS_A2,92,2,42,effort,çaba,noun,B1,577,694
+843,DEPS_A2,93,2,43,public,halk / kamusal,"adjective, noun",A2,287,405
+844,DEPS_A2,94,2,44,product,ürün,noun,A1,304,681
+845,DEPS_A2,95,2,45,care,bakım,"noun, verb",A2,313,314
+846,DEPS_A2,96,2,46,tape,kaset,noun,B1,1369,439
+847,DEPS_A2,97,2,47,almost,neredeyse,adverb,A2,307,426
+848,DEPS_A2,98,2,48,matter,konu,"noun, verb",A2,340,317
+849,DEPS_A2,99,2,49,mathematics,matematik,noun,A2,1925,506
+850,DEPS_A2,100,2,50,since,-den beri / -dığı için,"adverb, conjunction, preposition",A2,191,335
+851,DEPS_A2,101,3,1,condition,durum,noun,A2,445,
+852,DEPS_A2,102,3,2,particular,belirli / özel,adjective,A2,467,386
+853,DEPS_A2,103,3,3,clear,açık / net,"adjective, verb",A2,369,310
+854,DEPS_A2,104,3,4,lady,bayan,noun,A2,1259,688
+855,DEPS_A2,105,3,5,data,veri,noun,A2,556,
+856,DEPS_A2,106,3,6,continue,devam etmek,verb,A2,308,465
+857,DEPS_A2,107,3,7,certain,kesin / belirli,adjective,A2,451,397
+858,DEPS_A2,108,3,8,society,toplum,noun,A2,562,
+859,DEPS_A2,109,3,9,top,tepe,"adjective, noun, verb",A2,375,334
+860,DEPS_A2,110,3,10,technology,teknoloji,noun,A2,563,
+861,DEPS_A2,111,3,11,percent,yüzde,"adjective, adverb, noun",A2,549,387
+862,DEPS_A2,112,3,12,evidence,kanıt,noun,A2,592,
+863,DEPS_A2,113,3,13,view,görüş,"noun, verb",A2,293,382
+864,DEPS_A2,114,3,14,statement,ifade,noun,A1,769,636
+865,DEPS_A2,115,3,15,forward,ileri,"adjective, adverb",A2,452,442
+866,DEPS_A2,116,3,16,issue,konu / sorun,"noun, verb",B1,218,202
+867,DEPS_A2,117,3,17,leader,önder,noun,A2,596,
+868,DEPS_A2,118,3,18,knowledge,bilgi,noun,A2,619,
+869,DEPS_A2,119,3,19,low,düşük / alçak,"adjective, adverb, noun",A2,283,488
+870,DEPS_A2,120,3,20,sense,algı,"noun, verb",A2,412,354
+871,DEPS_A2,121,3,21,heart,kalp,noun,A2,622,
+872,DEPS_A2,122,3,22,pick,seçmek,"noun, verb",A2,583,315
+873,DEPS_A2,123,3,23,nature,doğa,noun,A2,666,
+874,DEPS_A2,124,3,24,general,genel,adjective,A2,404,472
+875,DEPS_A2,125,3,25,region,bölge,noun,A2,677,
+876,DEPS_A2,126,3,26,least,en az,"adverb, determiner, pronoun",A2,281,326
+877,DEPS_A2,127,3,27,provide,sağlamak,verb,A2,205,422
+878,DEPS_A2,128,3,28,character,karakter,noun,A2,693,
+879,DEPS_A2,129,3,29,further,daha ileri / daha fazla,"adjective, adverb",A2,400,552
+880,DEPS_A2,130,3,30,environment,çevre,noun,A2,712,
+881,DEPS_A2,131,3,31,involve,içermek,verb,A2,379,390
+882,DEPS_A2,132,3,32,season,mevsim,noun,A2,750,
+883,DEPS_A2,133,3,33,individual,bireysel / birey,"adjective, noun",A2,409,572
+884,DEPS_A2,134,3,34,lead,yol göstermek,"noun, verb",A2,241,545
+885,DEPS_A2,135,3,35,advantage,avantaj,noun,A2,773,
+886,DEPS_A2,136,3,36,ability,yetenek,noun,A2,779,
+887,DEPS_A2,137,3,37,major,ana / büyük / önemli,adjective,A2,438,569
+888,DEPS_A2,138,3,38,figure,figür,"noun, verb",A2,357,400
+889,DEPS_A2,139,3,39,solution,çözüm,noun,A2,788,
+890,DEPS_A2,140,3,40,energy,enerji,noun,A2,830,
+891,DEPS_A2,141,3,41,record,kayıt,"noun, verb",A2,344,413
+892,DEPS_A2,142,3,42,available,müsait / mevcut,adjective,A2,459,599
+893,DEPS_A2,143,3,43,network,ağ,noun,A2,846,
+894,DEPS_A2,144,3,44,set,ayarlamak,"noun, verb",B1,185,255
+895,DEPS_A2,145,3,45,goal,amaç,noun,A2,855,
+896,DEPS_A2,146,3,46,middle,orta,"adjective, noun",A2,835,535
+897,DEPS_A2,147,3,47,option,seçenek,noun,A2,859,
+898,DEPS_A2,148,3,48,control,kontrol,"noun, verb",A2,301,549
+899,DEPS_A2,149,3,49,competition,yarışma,noun,A2,874,
+900,DEPS_A2,150,3,50,though,gerçi / -e rağmen,"adverb, conjunction",B1,227,175
+901,DEPS_A2,151,4,1,national,ulusal / milli,"adjective, noun",A2,537,628
+902,DEPS_A2,152,4,2,argument,argüman,noun,A2,878,
+903,DEPS_A2,153,4,3,allow,izin vermek,verb,A2,324,440
+904,DEPS_A2,154,4,4,role,rol,noun,A2,468,
+905,DEPS_A2,155,4,5,develop,geliştirmek,verb,A2,350,556
+906,DEPS_A2,156,4,6,single,tek / bekar,"adjective, noun",A2,557,692
+907,DEPS_A2,157,4,7,direction,yön,noun,A2,951,
+908,DEPS_A2,158,4,8,weight,ağırlık,noun,A2,976,
+909,DEPS_A2,159,4,9,rate,oran,"noun, verb",A2,312,571
+910,DEPS_A2,160,4,10,specific,belirli / spesifik,adjective,A2,791,655
+911,DEPS_A2,161,4,11,death,ölüm,noun,A2,505,
+912,DEPS_A2,162,4,12,cover,kapak,"noun, verb",A2,424,424
+913,DEPS_A2,163,4,13,organization,organizasyon,noun,A2,512,
+914,DEPS_A2,164,4,14,fair,adil / fuar,adjective,A2,1078,601
+915,DEPS_A2,165,4,15,industry,endüstri,noun,A2,530,
+916,DEPS_A2,166,4,16,rest,dinlenmek,"noun, verb",A2,528,518
+917,DEPS_A2,167,4,17,field,alan,noun,A2,540,
+918,DEPS_A2,168,4,18,particularly,özellikle,adverb,B1,601,525
+919,DEPS_A2,169,4,19,stuff,şeyler / eşya,"noun, verb",B1,752,160
+920,DEPS_A2,170,4,20,scene,sahne,noun,A2,1021,
+921,DEPS_A2,171,4,21,ground,zemin,noun,A2,586,
+922,DEPS_A2,172,4,22,less,daha az,"adverb, determiner, pronoun",A2,253,406
+923,DEPS_A2,173,4,23,realize,fark etmek,verb,A2,554,541
+924,DEPS_A2,174,4,24,absolutely,kesinlikle,adverb,B1,1076,415
+925,DEPS_A2,175,4,25,voice,ses,noun,A2,607,
+926,DEPS_A2,176,4,26,president,başkan,noun,A2,612,
+927,DEPS_A2,177,4,27,pass,geçmek,"noun, verb",A2,416,466
+928,DEPS_A2,178,4,28,lovely,hoş / sevimli,adjective,A2,1598,497
+929,DEPS_A2,179,4,29,source,kaynak,noun,A2,623,
+930,DEPS_A2,180,4,30,worry,endişelenmek,"noun, verb",A2,653,407
+931,DEPS_A2,181,4,31,employee,çalışan,noun,A2,624,
+932,DEPS_A2,182,4,32,bottom,dip / alt,"adjective, noun",A2,1240,604
+933,DEPS_A2,183,4,33,factor,faktör,noun,A2,636,
+934,DEPS_A2,184,4,34,increase,arttırmak,"noun, verb",A2,230,519
+935,DEPS_A2,185,4,35,peace,barış,noun,A2,1124,
+936,DEPS_A2,186,4,36,completely,tamamen,adverb,A2,959,705
+937,DEPS_A2,187,4,37,manager,müdür,noun,A2,661,
+938,DEPS_A2,188,4,38,position,konum,"noun, verb",A2,426,479
+939,DEPS_A2,189,4,39,distance,mesafe,noun,A2,1143,
+940,DEPS_A2,190,4,40,depend,bağlı olmak,verb,A2,731,524
+941,DEPS_A2,191,4,41,worth,değer,"adjective, noun",B1,815,582
+942,DEPS_A2,192,4,42,image,görüntü,noun,A2,704,
+943,DEPS_A2,193,4,43,behavior,davranış,noun,A2,706,
+944,DEPS_A2,194,4,44,mention,değinmek,"noun, verb",A2,564,448
+945,DEPS_A2,195,4,45,normally,normalde,adverb,A2,1422,719
+946,DEPS_A2,196,4,46,corner,köşe,noun,A2,1186,
+947,DEPS_A2,197,4,47,whether,-ip -mediği,conjunction,B1,273,215
+948,DEPS_A2,198,4,48,consider,dikkate almak,verb,A2,295,517
+949,DEPS_A2,199,4,49,population,nüfus,noun,A2,710,
+950,DEPS_A2,200,4,50,various,çeşitli,adjective,B1,682,716
+951,DEPS_A2,201,5,1,drug,ilaç,noun,A2,721,
+952,DEPS_A2,202,5,2,comment,yorum,"noun, verb",A2,716,423
+953,DEPS_A2,203,5,3,series,seri,noun,A2,723,
+954,DEPS_A2,204,5,4,social,sosyal / toplumsal,adjective,A2,381,
+955,DEPS_A2,205,5,5,director,müdür,noun,A2,727,
+956,DEPS_A2,206,5,6,sign,imza,"noun, verb",A2,500,485
+957,DEPS_A2,207,5,7,department,departman,noun,A2,736,
+958,DEPS_A2,208,5,8,concern,kaygı,"noun, verb",B2,303,336
+959,DEPS_A2,209,5,9,unit,birim,noun,A2,780,
+960,DEPS_A2,210,5,10,brief,kısa / özet,adjective,B2,1268,583
+961,DEPS_A2,211,5,11,movement,hareket,noun,A2,803,
+962,DEPS_A2,212,5,12,amount,miktar,"noun, verb",A2,507,492
+963,DEPS_A2,213,5,13,human,insan / insani,"adjective, noun",A2,428,
+964,DEPS_A2,214,5,14,strategy,strateji,noun,A2,838,
+965,DEPS_A2,215,5,15,offer,teklif,"noun, verb",A2,237,563
+966,DEPS_A2,216,5,16,task,görev,noun,A2,853,
+967,DEPS_A2,217,5,17,against,karşı,preposition,A2,224,430
+968,DEPS_A2,218,5,18,tradition,gelenek,noun,A2,1336,
+969,DEPS_A2,219,5,19,ahead,ilerde / önde,adverb,B1,973,666
+970,DEPS_A2,220,5,20,score,gol,"noun, verb",A2,822,542
+971,DEPS_A2,221,5,21,pattern,model,noun,A2,882,
+972,DEPS_A2,222,5,22,culture,kültür,noun,A1,568,
+973,DEPS_A2,223,5,23,raise,artırmak,verb,A2,486,511
+974,DEPS_A2,224,5,24,finally,sonunda / nihayet,adverb,A2,499,
+975,DEPS_A2,225,5,25,speech,konuşma,noun,A2,893,
+976,DEPS_A2,226,5,26,ring,yüzük,"noun, verb",A2,944,399
+977,DEPS_A2,227,5,27,officer,subay,noun,A2,895,
+978,DEPS_A2,228,5,28,immediately,hemen / derhal,adverb,A2,986,
+979,DEPS_A2,229,5,29,oil,yağ,noun,A2,897,
+980,DEPS_A2,230,5,30,research,araştırma,"noun, verb",A2,423,661
+981,DEPS_A2,231,5,31,disease,hastalık,noun,A2,905,
+982,DEPS_A2,232,5,32,likely,muhtemel / olası,adjective,A2,535,
+983,DEPS_A2,233,5,33,accept,kabul etmek,verb,A2,561,648
+984,DEPS_A2,234,5,34,author,yazar,noun,A2,909,
+985,DEPS_A2,235,5,35,vehicle,araç,noun,A2,1406,
+986,DEPS_A2,236,5,36,material,malzeme / materyal,"adjective, noun",A2,571,
+987,DEPS_A2,237,5,37,bear,ayı / katlanmak,"noun, verb",A2,455,562
+988,DEPS_A2,238,5,38,route,rota,noun,A2,1408,
+989,DEPS_A2,239,5,39,along,boyunca,"adverb, preposition",A2,388,392
+990,DEPS_A2,240,5,40,memory,hafıza,noun,A2,938,
+991,DEPS_A2,241,5,41,patient,sabırlı / hasta,"adjective, noun",A2,589,
+992,DEPS_A2,242,5,42,notice,fark etme,"noun, verb",A2,664,530
+993,DEPS_A2,243,5,43,possibility,olasılık,noun,A2,950,
+994,DEPS_A2,244,5,44,power,güç,"noun, verb",A2,331,618
+995,DEPS_A2,245,5,45,variety,çeşitlilik,noun,A2,953,
+996,DEPS_A2,246,5,46,aware,farkında,adjective,B1,1037,690
+997,DEPS_A2,247,5,47,temperature,sıcaklık,noun,A2,1450,
+998,DEPS_A2,248,5,48,fit,yerleştirmek,"adjective, noun, verb",A2,700,547
+999,DEPS_A2,249,5,49,blood,kan,noun,A2,1016,
+1000,DEPS_A2,250,5,50,foreign,yabancı,adjective,A2,633,
+1001,DEPS_A2,251,6,1,device,cihaz,noun,A2,1523,
+1002,DEPS_A2,252,6,2,step,adım,"noun, verb",A2,477,606
+1003,DEPS_A2,253,6,3,forest,orman,noun,A2,1525,
+1004,DEPS_A2,254,6,4,recently,son zamanlarda,adverb,A2,638,
+1005,DEPS_A2,255,6,5,base,temel,"noun, verb",B1,327,460
+1006,DEPS_A2,256,6,6,context,bağlam,noun,A2,1047,
+1007,DEPS_A2,257,6,7,equipment,teçhizat,noun,A2,1053,
+1008,DEPS_A2,258,6,8,benefit,fayda,"noun, verb",A2,543,621
+1009,DEPS_A2,259,6,9,recent,yakın zamandaki / son,adjective,A2,641,
+1010,DEPS_A2,260,6,10,user,kullanıcı,noun,A2,1113,
+1011,DEPS_A2,261,6,11,shall,-ecek miyiz / öneri kipi,modal verb,A2,807,555
+1012,DEPS_A2,262,6,12,crime,suç,noun,A2,1126,
+1013,DEPS_A2,263,6,13,international,uluslararası,adjective,A2,662,
+1014,DEPS_A2,264,6,14,audience,kitle,noun,A2,1164,
+1015,DEPS_A2,265,6,15,produce,üretmek,"noun, verb",A2,417,664
+1016,DEPS_A2,266,6,16,whatever,her neyse,"adverb, determiner, pronoun",B1,675,218
+1017,DEPS_A2,267,6,17,crowd,kalabalık,noun,A2,1185,
+1018,DEPS_A2,268,6,18,necessary,gerekli,adjective,A2,676,
+1019,DEPS_A2,269,6,19,gas,gaz,noun,A2,1187,
+1020,DEPS_A2,270,6,20,wonder,merak etmek,"noun, verb",B1,665,402
+1021,DEPS_A2,271,6,21,secretary,sekreter,noun,A2,1191,
+1022,DEPS_A2,272,6,22,alone,yalnız,"adjective, adverb",A2,719,
+1023,DEPS_A2,273,6,23,drop,düşürmek,"noun, verb",A2,640,612
+1024,DEPS_A2,274,6,24,introduction,giriiş,noun,A2,1201,
+1025,DEPS_A2,275,6,25,passenger,yolcu,noun,A2,1693,
+1026,DEPS_A2,276,6,26,hit,vurmak,"noun, verb",A2,695,600
+1027,DEPS_A2,277,6,27,clearly,açıkça,adverb,A2,728,
+1028,DEPS_A2,278,6,28,background,arka plan,noun,A2,1221,
+1029,DEPS_A2,279,6,29,kill,öldürmek,verb,A2,533,650
+1030,DEPS_A2,280,6,30,tool,alet,noun,A2,1225,
+1031,DEPS_A2,281,6,31,wide,geniş,adjective,A2,753,
+1032,DEPS_A2,282,6,32,brain,beyin,noun,A2,1233,
+1033,DEPS_A2,283,6,33,trouble,bela,"noun, verb",A2,831,592
+1034,DEPS_A2,284,6,34,speaker,konuşmacı,noun,A2,1239,
+1035,DEPS_A2,285,6,35,nearly,neredeyse,adverb,A2,768,
+1036,DEPS_A2,286,6,36,colleague,iş arkadaşı,noun,A2,1249,
+1037,DEPS_A2,287,6,37,receive,almak,verb,A2,396,709
+1038,DEPS_A2,288,6,38,myself,kendim,pronoun,A2,669,436
+1039,DEPS_A2,289,6,39,expression,ifade,noun,A2,1253,
+1040,DEPS_A2,290,6,40,novel,roman,"adjective, noun",A2,1276,
+1041,DEPS_A2,291,6,41,stage,sahne,"noun, verb",A2,551,671
+1042,DEPS_A2,292,6,42,owner,mal sahibi,noun,A2,1256,
+1043,DEPS_A2,293,6,43,suggestion,telkin,noun,A2,1282,
+1044,DEPS_A2,294,6,44,marry,evlenmek,verb,A2,775,619
+1045,DEPS_A2,295,6,45,serious,ciddi,adjective,A2,796,
+1046,DEPS_A2,296,6,46,earth,toprak,noun,A2,1286,
+1047,DEPS_A2,297,6,47,focus,odak,"noun, verb",A2,550,712
+1048,DEPS_A2,298,6,48,fan,fan,noun,A2,1304,
+1049,DEPS_A2,299,6,49,fresh,taze,adjective,A2,1307,
+1050,DEPS_A2,300,6,50,engineer,mühendis,noun,A2,1310,
+1051,DEPS_A2,301,7,1,affect,etkilemek,verb,A2,639,706
+1052,DEPS_A2,302,7,2,salary,maaş,noun,A2,1814,
+1053,DEPS_A2,303,7,3,fairly,oldukça / adilce,adverb,B1,1464,641
+1054,DEPS_A2,304,7,4,cash,peşin,noun,A2,1337,
+1055,DEPS_A2,305,7,5,apply,uygula,verb,A2,611,714
+1056,DEPS_A2,306,7,6,lake,göl,noun,A2,1820,
+1057,DEPS_A2,307,7,7,deep,derin,"adjective, adverb",A2,839,
+1058,DEPS_A2,308,7,8,surprise,sürpriz,"noun, verb",A2,634,713
+1059,DEPS_A2,309,7,9,code,kod,noun,A2,1344,
+1060,DEPS_A2,310,7,10,within,içinde / zarfında,preposition,B1,285,352
+1061,DEPS_A2,311,7,11,habit,alışkanlık,noun,A2,1826,
+1062,DEPS_A2,312,7,12,review,gözden geçirmek,"noun, verb",A2,730,696
+1063,DEPS_A2,313,7,13,normal,normal,"adjective, noun",A2,854,
+1064,DEPS_A2,314,7,14,accident,kaza,noun,A2,1347,
+1065,DEPS_A2,315,7,15,space,uzay,noun,A1,552,
+1066,DEPS_A2,316,7,16,document,belge,"noun, verb",A2,881,676
+1067,DEPS_A2,317,7,17,huge,devasa / çok büyük,adjective,A2,861,
+1068,DEPS_A2,318,7,18,stone,taş,noun,A2,1372,
+1069,DEPS_A2,319,7,19,stick,sopa,"noun, verb",B1,1008,459
+1070,DEPS_A2,320,7,20,soldier,asker,noun,A2,1376,
+1071,DEPS_A2,321,7,21,successful,başarılı,adjective,A2,871,
+1072,DEPS_A2,322,7,22,century,yüzyıl,noun,A1,591,
+1073,DEPS_A2,323,7,23,account,hesap,"noun, verb",B1,436,635
+1074,DEPS_A2,324,7,24,fashion,moda,noun,A2,1413,
+1075,DEPS_A2,325,7,25,male,erkek,"adjective, noun",A2,913,
+1076,DEPS_A2,326,7,26,copy,kopyalamak,"noun, verb",A2,1035,693
+1077,DEPS_A2,327,7,27,danger,tehlike,noun,A2,1414,
+1078,DEPS_A2,328,7,28,army,ordu,noun,A2,1416,
+1079,DEPS_A2,329,7,29,value,değer,"noun, verb",B1,342,669
+1080,DEPS_A2,330,7,30,professional,profesyonel,"adjective, noun",A2,935,
+1081,DEPS_A2,331,7,31,climate,iklim,noun,A2,1904,
+1082,DEPS_A2,332,7,32,require,gerektirmek,verb,B1,402,710
+1083,DEPS_A2,333,7,33,gift,hediye,noun,A2,1425,
+1084,DEPS_A2,334,7,34,dead,ölü,adjective,A2,946,
+1085,DEPS_A2,335,7,35,guest,misafir,noun,A2,1428,
+1086,DEPS_A2,336,7,36,per,başına,preposition,A2,373,561
+1087,DEPS_A2,337,7,37,store,mağaza,"noun, verb",A2,617,
+1088,DEPS_A2,338,7,38,winner,kazanan,noun,A2,1909,
+1089,DEPS_A2,339,7,39,daily,günlük,"adjective, adverb",A2,954,
+1090,DEPS_A2,340,7,40,manner,biçim,noun,A2,1439,
+1091,DEPS_A2,341,7,41,manage,üstesinden gelmek,verb,A2,625,
+1092,DEPS_A2,342,7,42,gun,silah,noun,A2,1440,
+1093,DEPS_A2,343,7,43,relate,ilişkilendirmek,verb,B1,642,677
+1094,DEPS_A2,344,7,44,illness,hastalık,noun,A2,1936,
+1095,DEPS_A2,345,7,45,female,kadın / dişi,"adjective, noun",A2,960,
+1096,DEPS_A2,346,7,46,arrangement,düzenleme / ayarlama,noun,A2,1458,
+1097,DEPS_A2,347,7,47,contact,temas etmek,"noun, verb",B1,600,691
+1098,DEPS_A2,348,7,48,original,özgün / orijinal,"adjective, noun",A2,962,
+1099,DEPS_A2,349,7,49,skin,deri,noun,A2,1459,
+1100,DEPS_A2,350,7,50,prison,hapishane,noun,A2,1460,
+1101,DEPS_A2,351,8,1,tend,eğiliminde olmak,verb,B1,842,634
+1102,DEPS_A2,352,8,2,easily,kolayca,adverb,A2,968,
+1103,DEPS_A2,353,8,3,wood,odun,noun,A2,1465,
+1104,DEPS_A2,354,8,4,recognize,tanımak,verb,A2,733,
+1105,DEPS_A2,355,8,5,hall,salon,noun,A2,1478,
+1106,DEPS_A2,356,8,6,themselves,kendileri,pronoun,A2,480,596
+1107,DEPS_A2,357,8,7,lawyer,avukat,noun,A2,1487,
+1108,DEPS_A2,358,8,8,totally,tamamen,adverb,B1,1394,698
+1109,DEPS_A2,359,8,9,fear,korku,"noun, verb",A2,793,
+1110,DEPS_A2,360,8,10,error,hata,noun,A2,1495,
+1111,DEPS_A2,361,8,11,promise,söz,"noun, verb",A2,828,
+1112,DEPS_A2,362,8,12,finger,parmak,noun,A2,1501,
+1113,DEPS_A2,363,8,13,traditional,geleneksel,adjective,A2,991,
+1114,DEPS_A2,364,8,14,hole,delik,noun,A2,1513,
+1115,DEPS_A2,365,8,15,reach,ulaşmak,"noun, verb",A2,380,
+1116,DEPS_A2,366,8,16,storm,fırtına,noun,A2,1997,
+1117,DEPS_A2,367,8,17,suddenly,aniden,adverb,A2,995,
+1118,DEPS_A2,368,8,18,birth,doğum,noun,A2,1524,
+1119,DEPS_A2,369,8,19,hang,asmak / takılmak,verb,B1,1083,625
+1120,DEPS_A2,370,8,20,factory,fabrika,noun,A2,1528,
+1121,DEPS_A2,371,8,21,independent,bağımsız,adjective,A2,1004,
+1122,DEPS_A2,372,8,22,appear,belli olmak,verb,A2,405,
+1123,DEPS_A2,373,8,23,bridge,köprü,noun,A2,1544,
+1124,DEPS_A2,374,8,24,awful,berbat / korkunç,adjective,A2,2204,703
+1125,DEPS_A2,375,8,25,appearance,dış görünüş,noun,A2,1566,
+1126,DEPS_A2,376,8,26,rise,yükselmek,"noun, verb",A2,462,
+1127,DEPS_A2,377,8,27,instrument,enstrüman,noun,A2,1594,
+1128,DEPS_A2,378,8,28,anybody,herhangi biri,pronoun,A2,1429,367
+1129,DEPS_A2,379,8,29,shoulder,omuz,noun,A2,1608,
+1130,DEPS_A2,380,8,30,discover,keşfetmek,verb,A2,945,
+1131,DEPS_A2,381,8,31,safe,güvenli,adjective,A2,1025,
+1132,DEPS_A2,382,8,32,sheet,çarşaf,noun,A2,1614,
+1133,DEPS_A2,383,8,33,screen,ekran,"noun, verb",A2,956,
+1134,DEPS_A2,384,8,34,engine,motor,noun,A2,1615,
+1135,DEPS_A2,385,8,35,medical,tıbbi,adjective,A2,1031,
+1136,DEPS_A2,386,8,36,explanation,açıklama,noun,A2,1626,
+1137,DEPS_A2,387,8,37,act,davranmak,"noun, verb",A2,515,
+1138,DEPS_A2,388,8,38,researcher,araştırmacı,noun,A2,1643,
+1139,DEPS_A2,389,8,39,heavy,ağır,adjective,A2,1050,
+1140,DEPS_A2,390,8,40,serve,sert,verb,A2,534,
+1141,DEPS_A2,391,8,41,personality,kişilik,noun,A2,1650,
+1142,DEPS_A2,392,8,42,style,stil,noun,A1,864,
+1143,DEPS_A2,393,8,43,alternative,alternatif,"adjective, noun",A2,1088,
+1144,DEPS_A2,394,8,44,stress,stres,"noun, verb",A2,1042,
+1145,DEPS_A2,395,8,45,height,yükseklik,noun,A2,2148,
+1146,DEPS_A2,396,8,46,reduce,azaltmak,verb,A2,584,
+1147,DEPS_A2,397,8,47,hill,tepe,noun,A2,1668,
+1148,DEPS_A2,398,8,48,regular,düzenli,adjective,A2,1117,
+1149,DEPS_A2,399,8,49,quarter,çeyrek,noun,A1,868,
+1150,DEPS_A2,400,8,50,exist,var olmak,verb,A2,593,
+1151,DEPS_A2,401,9,1,instruction,talimat,noun,A2,1670,
+1152,DEPS_A2,402,9,2,physical,fiziksel,adjective,A2,1118,
+1153,DEPS_A2,403,9,3,pollution,kirlilik,noun,A2,2162,
+1154,DEPS_A2,404,9,4,fight,kavga,"noun, verb",A2,595,
+1155,DEPS_A2,405,9,5,several,birkaç,"determiner, pronoun",A2,348,678
+1156,DEPS_A2,406,9,6,concert,konser,noun,A1,1380,
+1157,DEPS_A2,407,9,7,expert,uzman,"adjective, noun",A2,1155,
+1158,DEPS_A2,408,9,8,tour,tur,"noun, verb",A2,1087,
+1159,DEPS_A2,409,9,9,employer,iş veren,noun,A2,1700,
+1160,DEPS_A2,410,9,10,sky,gökyüzü,noun,A2,1718,
+1161,DEPS_A2,411,9,11,excellent,mükemmel,adjective,A2,1161,
+1162,DEPS_A2,412,9,12,progress,ilerlemek,"noun, verb",A2,1099,
+1163,DEPS_A2,413,9,13,column,kolon,noun,A2,1719,
+1164,DEPS_A2,414,9,14,coast,sahil,noun,A2,1726,
+1165,DEPS_A2,415,9,15,speed,hız,"noun, verb",A2,1104,
+1166,DEPS_A2,416,9,16,extremely,son derece / aşırı,adverb,A2,1255,
+1167,DEPS_A2,417,9,17,professor,profesör,noun,A2,1760,
+1168,DEPS_A2,418,9,18,reply,cevap vermek,"noun, verb",A2,1106,
+1169,DEPS_A2,419,9,19,gap,açıklık,noun,A2,1765,
+1170,DEPS_A2,420,9,20,unfortunately,maalesef,adverb,A2,1267,
+1171,DEPS_A2,421,9,21,magazine,dergi,noun,A1,983,
+1172,DEPS_A2,422,9,22,attack,saldırı,"noun, verb",A2,632,
+1173,DEPS_A2,423,9,23,quantity,miktar,noun,A2,2265,
+1174,DEPS_A2,424,9,24,secret,sır / gizli,"adjective, noun",A2,1274,
+1175,DEPS_A2,425,9,25,feature,özellik,"noun, verb",A2,635,
+1176,DEPS_A2,426,9,26,pilot,pilot,noun,A2,1794,
+1177,DEPS_A2,427,9,27,somewhere,bir yerde / bir yere,"adverb, pronoun",A2,1318,449
+1178,DEPS_A2,428,9,28,injury,incinme,noun,A2,1799,
+1179,DEPS_A2,429,9,29,contain,içermek,verb,A2,663,
+1180,DEPS_A2,430,9,30,mostly,çoğunlukla,adverb,A2,1285,
+1181,DEPS_A2,431,9,31,writer,yazar,noun,A1,1022,
+1182,DEPS_A2,432,9,32,metal,metal,noun,A2,1832,
+1183,DEPS_A2,433,9,33,guide,rehber,"noun, verb",A2,1144,
+1184,DEPS_A2,434,9,34,sweet,tatlı,"adjective, noun",A2,1779,
+1185,DEPS_A2,435,9,35,bone,kemik,noun,A2,1834,
+1186,DEPS_A2,436,9,36,structure,yapı,"noun, verb",A2,667,
+1187,DEPS_A2,437,9,37,advice,tavsiye,noun,A1,1038,
+1188,DEPS_A2,438,9,38,strange,garip / tuhaf,adjective,A2,1343,
+1189,DEPS_A2,439,9,39,radio,radyo,noun,A1,1043,
+1190,DEPS_A2,440,9,40,average,ortalama,"adjective, noun, verb",A2,690,
+1191,DEPS_A2,441,9,41,boss,patron,noun,A2,1852,
+1192,DEPS_A2,442,9,42,impossible,imkânsız,adjective,A2,1348,
+1193,DEPS_A2,443,9,43,fail,hata,verb,A2,711,
+1194,DEPS_A2,444,9,44,pocket,cep,noun,A2,1863,
+1195,DEPS_A2,445,9,45,king,kral,noun,A2,1874,
+1196,DEPS_A2,446,9,46,enter,girmek,verb,A2,717,
+1197,DEPS_A2,447,9,47,active,aktif / hareketli,adjective,A2,1352,
+1198,DEPS_A2,448,9,48,band,bant,noun,A1,1085,
+1199,DEPS_A2,449,9,49,itself,kendisi (cansız),pronoun,A2,538,679
+1200,DEPS_A2,450,9,50,pair,çift,noun,A1,1090,
+1201,DEPS_A2,451,10,1,direct,doğrudan / yönlendirmek,"adjective, adverb, verb",A2,724,
+1202,DEPS_A2,452,10,2,usual,her zamanki / olağan,adjective,A2,1383,
+1203,DEPS_A2,453,10,3,reporter,muhabir,noun,A2,1903,
+1204,DEPS_A2,454,10,4,refuse,reddetmek,verb,A2,1207,
+1205,DEPS_A2,455,10,5,chip,çip / patates kızartması,noun,A2,1908,
+1206,DEPS_A2,456,10,6,carefully,dikkatlice,adverb,A2,1384,
+1207,DEPS_A2,457,10,7,luck,şans,noun,A2,1932,
+1208,DEPS_A2,458,10,8,race,ırk,"noun, verb",A2,732,
+1209,DEPS_A2,459,10,9,partner,ortak,noun,A1,1134,
+1210,DEPS_A2,460,10,10,square,kare / meydan,"adjective, noun",A2,1441,
+1211,DEPS_A2,461,10,11,journalist,gazeteci,noun,A2,1937,
+1212,DEPS_A2,462,10,12,argue,tartışmak,verb,A2,740,
+1213,DEPS_A2,463,10,13,advertisement,reklamcılık,noun,A2,1939,
+1214,DEPS_A2,464,10,14,mark,not / işaret,"noun, verb",A2,743,
+1215,DEPS_A2,465,10,15,gold,altın,"adjective, noun",A2,1451,
+1216,DEPS_A2,466,10,16,journey,seyahat,noun,A1,1619,
+1217,DEPS_A2,467,10,17,reader,okuyucu,noun,A1,1141,
+1218,DEPS_A2,468,10,18,achieve,başarmak,verb,A2,746,
+1219,DEPS_A2,469,10,19,bright,parlak / zeki,adjective,A2,1508,
+1220,DEPS_A2,470,10,20,taxi,taksi,noun,A1,1146,
+1221,DEPS_A2,471,10,21,schedule,takvim,"noun, verb",A2,1238,
+1222,DEPS_A2,472,10,22,neck,boyun,noun,A2,1950,
+1223,DEPS_A2,473,10,23,unless,-medikçe,conjunction,B1,1003,585
+1224,DEPS_A2,474,10,24,typical,tipik / alışılmış,adjective,A2,1534,
+1225,DEPS_A2,475,10,25,wheel,teker,noun,A2,1983,
+1226,DEPS_A2,476,10,26,link,bağlantı,"noun, verb",A2,770,
+1227,DEPS_A2,477,10,27,drama,dram,noun,A2,1989,
+1228,DEPS_A2,478,10,28,wild,vahşi / yabani,adjective,A2,1589,
+1229,DEPS_A2,479,10,29,ball,top,noun,A1,1199,
+1230,DEPS_A2,480,10,30,arrange,düzenlemek / ayarlamak,verb,A2,1264,
+1231,DEPS_A2,481,10,31,prize,ödül,noun,A2,2003,
+1232,DEPS_A2,482,10,32,target,hedef,"noun, verb",A2,797,
+1233,DEPS_A2,483,10,33,photo,fotoğraf,noun,A1,1206,
+1234,DEPS_A2,484,10,34,soft,yumuşak,adjective,A2,1599,
+1235,DEPS_A2,485,10,35,electricity,elektrik,noun,A2,2012,
+1236,DEPS_A2,486,10,36,identify,tanımlamak,verb,A2,805,
+1237,DEPS_A2,487,10,37,natural,doğal,adjective,A1,816,
+1238,DEPS_A2,488,10,38,roof,çatı,noun,A2,2014,
+1239,DEPS_A2,489,10,39,express,ifade etmek,verb,A2,817,
+1240,DEPS_A2,490,10,40,flight,uçuş,noun,A1,1217,
+1241,DEPS_A2,491,10,41,musical,müzikal,"adjective, noun",A2,1628,
+1242,DEPS_A2,492,10,42,meal,yemek,noun,A1,1248,
+1243,DEPS_A2,493,10,43,attend,katılmak,verb,A2,819,
+1244,DEPS_A2,494,10,44,uniform,üniforma,noun,A2,2053,
+1245,DEPS_A2,495,10,45,among,arasında (ikiden fazla),preposition,A2,376,
+1246,DEPS_A2,496,10,46,gate,geçit,noun,A2,2058,
+1247,DEPS_A2,497,10,47,careful,dikkatli,adjective,A2,1635,
+1248,DEPS_A2,498,10,48,organize,düzenlemek,verb,A2,823,
+1249,DEPS_A2,499,10,49,profile,profil,noun,A2,2063,
+1250,DEPS_A2,500,10,50,bar,bar / çubuk,"noun, verb",A2,836,
+1251,DEPS_A2,501,11,1,topic,başlık,noun,A1,1294,
+1252,DEPS_A2,502,11,2,ordinary,sıradan,adjective,A2,1644,
+1253,DEPS_A2,503,11,3,boat,bot,noun,A1,1302,
+1254,DEPS_A2,504,11,4,avoid,kaçınmak,verb,A2,850,
+1255,DEPS_A2,505,11,5,hero,kahraman,noun,A2,2106,
+1256,DEPS_A2,506,11,6,positive,olumlu / pozitif,"adjective, noun",A1,858,
+1257,DEPS_A2,507,11,7,seat,koltuk,"noun, verb",A2,851,
+1258,DEPS_A2,508,11,8,truck,kamyon,noun,A2,2111,
+1259,DEPS_A2,509,11,9,nurse,hemşire,noun,A1,1313,
+1260,DEPS_A2,510,11,10,ideal,ideal,"adjective, noun",A2,1672,
+1261,DEPS_A2,511,11,11,experiment,deney,"noun, verb",A2,1341,
+1262,DEPS_A2,512,11,12,disaster,felaket,noun,A2,2115,
+1263,DEPS_A2,513,11,13,adult,yetişkin,"adjective, noun",A1,879,
+1264,DEPS_A2,514,11,14,pool,havuz,noun,A1,1334,
+1265,DEPS_A2,515,11,15,refer,bahsetmek,verb,A2,865,
+1266,DEPS_A2,516,11,16,sir,sayın,noun,A2,2136,
+1267,DEPS_A2,517,11,17,search,aramak,"noun, verb",A2,888,
+1268,DEPS_A2,518,11,18,pub,birahane,noun,A2,2139,
+1269,DEPS_A2,519,11,19,weak,zayıf / güçsüz,adjective,A2,1683,
+1270,DEPS_A2,520,11,20,himself,kendisi (erkek),pronoun,A2,458,
+1271,DEPS_A2,521,11,21,essay,makale,noun,A2,2159,
+1272,DEPS_A2,522,11,22,separate,ayrı / ayırmak,"adjective, verb",A2,889,
+1273,DEPS_A2,523,11,23,furniture,mobilya,noun,A2,2164,
+1274,DEPS_A2,524,11,24,thin,ince / zayıf,adjective,A2,1696,
+1275,DEPS_A2,525,11,25,diet,diyet,noun,A1,1845,
+1276,DEPS_A2,526,11,26,pack,ambalaj,"noun, verb",A2,1385,
+1277,DEPS_A2,527,11,27,symbol,sembol,noun,A2,2165,
+1278,DEPS_A2,528,11,28,formal,resmi,adjective,A2,1698,
+1279,DEPS_A2,529,11,29,earn,para kazanmak,verb,A2,925,
+1280,DEPS_A2,530,11,30,actor,aktör,noun,A1,1367,
+1281,DEPS_A2,531,11,31,platform,platform,noun,A2,2169,
+1282,DEPS_A2,532,11,32,belong,ait olmak,verb,A2,1410,
+1283,DEPS_A2,533,11,33,helpful,yardımsever / faydalı,adjective,A2,1711,
+1284,DEPS_A2,534,11,34,designer,tasarımcı,noun,A2,2176,
+1285,DEPS_A2,535,11,35,taste,tatmak,"noun, verb",A2,1411,
+1286,DEPS_A2,536,11,36,wine,şarap,noun,A1,1387,
+1287,DEPS_A2,537,11,37,attractive,çekici,adjective,A2,1713,
+1288,DEPS_A2,538,11,38,camera,kamera,noun,A1,1388,
+1289,DEPS_A2,539,11,39,perform,rol yapmak,verb,A2,934,
+1290,DEPS_A2,540,11,40,grass,çimen,noun,A2,2191,
+1291,DEPS_A2,541,11,41,electronic,elektronik,adjective,A2,1720,
+1292,DEPS_A2,542,11,42,credit,kredi,"noun, verb",A2,943,
+1293,DEPS_A2,543,11,43,theater,tiyatro,noun,A1,1391,
+1294,DEPS_A2,544,11,44,attention,dikkat,"exclamation, noun",A2,578,
+1295,DEPS_A2,545,11,45,invitation,davet,noun,A2,2192,
+1296,DEPS_A2,546,11,46,criminal,suçlu / sabıkalı,"adjective, noun",A2,1722,
+1297,DEPS_A2,547,11,47,track,izlemek,"noun, verb",A2,957,
+1298,DEPS_A2,548,11,48,museum,müze,noun,A1,1395,
+1299,DEPS_A2,549,11,49,visitor,ziyaretçi,noun,A1,1396,
+1300,DEPS_A2,550,11,50,rock,kaynak,"noun, verb",A2,964,
+1301,DEPS_A2,551,12,1,dark,karanlık / koyu,"adjective, noun",A1,922,
+1302,DEPS_A2,552,12,2,mirror,ayna,noun,A2,2203,
+1303,DEPS_A2,553,12,3,dream,rüya,"noun, verb",A2,965,
+1304,DEPS_A2,554,12,4,scientist,bilim adamı,noun,A1,1407,
+1305,DEPS_A2,555,12,5,ancient,antik / çok eski,adjective,A2,1725,
+1306,DEPS_A2,556,12,6,van,kamyonet,noun,A2,2215,
+1307,DEPS_A2,557,12,7,fix,düzeltmek,"noun, verb",A2,972,
+1308,DEPS_A2,558,12,8,planet,gezegen,noun,A2,2217,
+1309,DEPS_A2,559,12,9,ill,hasta,adjective,A2,1727,
+1310,DEPS_A2,560,12,10,knee,diz,noun,A2,2219,
+1311,DEPS_A2,561,12,11,cross,geçmek,"noun, verb",A2,974,
+1312,DEPS_A2,562,12,12,web,ağ,noun,A2,2221,
+1313,DEPS_A2,563,12,13,mobile,mobil / hareketli,"adjective, noun",A2,1736,
+1314,DEPS_A2,564,12,14,shape,şekil,"noun, verb",A2,984,
+1315,DEPS_A2,565,12,15,god,tanrı,noun,A2,2226,
+1316,DEPS_A2,566,12,16,plus,artı,"adjective, conjunction, noun, preposition",B1,1254,686
+1317,DEPS_A2,567,12,17,tennis,tenis,noun,A1,1915,
+1318,DEPS_A2,568,12,18,replace,yer değiştirmek,verb,A2,992,
+1319,DEPS_A2,569,12,19,assistant,asistan / yardımcı,"adjective, noun",A2,1737,
+1320,DEPS_A2,570,12,20,mouse,fare,noun,A1,1924,
+1321,DEPS_A2,571,12,21,recommend,tavsiye etmek,verb,A2,1005,
+1322,DEPS_A2,572,12,22,button,düğme,noun,A2,2283,
+1323,DEPS_A2,573,12,23,everywhere,her yer / her yerde,adverb,A2,1742,
+1324,DEPS_A2,574,12,24,tourist,turist,noun,A1,1484,
+1325,DEPS_A2,575,12,25,survey,anket,"noun, verb",A2,1006,
+1326,DEPS_A2,576,12,26,bowl,tas,noun,A2,2289,
+1327,DEPS_A2,577,12,27,alive,canlı / hayatta,adjective,A2,1772,
+1328,DEPS_A2,578,12,28,description,tanım,noun,A1,1490,
+1329,DEPS_A2,579,12,29,request,rica etmek,"noun, verb",A2,1009,
+1330,DEPS_A2,580,12,30,discovery,keşif,noun,A2,2290,
+1331,DEPS_A2,581,12,31,enormous,devasa,adjective,A2,1778,
+1332,DEPS_A2,582,12,32,count,saymak,"noun, verb",A2,1020,
+1333,DEPS_A2,583,12,33,basketball,basketbol,noun,A2,,
+1334,DEPS_A2,584,12,34,reception,resepsiyon,noun,A2,,
+1335,DEPS_A2,585,12,35,prevent,önlemek,verb,A2,1024,
+1336,DEPS_A2,586,12,36,rich,zengin,adjective,A1,1010,
+1337,DEPS_A2,587,12,37,recipe,yemek tarifi,noun,A2,,
+1338,DEPS_A2,588,12,38,except,hariç,"conjunction, preposition",A2,840,
+1339,DEPS_A2,589,12,39,training,eğitim,noun,A2,,
+1340,DEPS_A2,590,12,40,invite,davet etmek,verb,A2,1026,
+1341,DEPS_A2,591,12,41,famous,ünlü,adjective,A1,1015,
+1342,DEPS_A2,592,12,42,tower,kule,noun,A2,2322,
+1343,DEPS_A2,593,12,43,beat,vurmak,"noun, verb",A2,1033,
+1344,DEPS_A2,594,12,44,virus,virüs,noun,A2,2339,
+1345,DEPS_A2,595,12,45,digital,dijital,adjective,A2,2307,
+1346,DEPS_A2,596,12,46,musician,müzisyen,noun,A2,2348,
+1347,DEPS_A2,597,12,47,remove,kaldırmak,verb,A2,1051,
+1348,DEPS_A2,598,12,48,charity,hayır kurumu,noun,A2,2352,
+1349,DEPS_A2,599,12,49,plastic,plastik,"adjective, noun",A2,1848,
+1350,DEPS_A2,600,12,50,collect,TOPLAMAK,verb,A2,1067,
+1351,DEPS_A2,601,13,1,ice,buz,noun,A1,1552,
+1352,DEPS_A2,602,13,2,cigarette,sigara,noun,A2,2354,
+1353,DEPS_A2,603,13,3,ship,gemi,"noun, verb",A2,1091,
+1354,DEPS_A2,604,13,4,extreme,aşırı / uç,"adjective, noun",A2,1855,
+1355,DEPS_A2,605,13,5,farmer,çiftçi,noun,A1,1578,
+1356,DEPS_A2,606,13,6,print,yazdır,"noun, verb",A2,1098,
+1357,DEPS_A2,607,13,7,permission,izin,noun,A2,2412,
+1358,DEPS_A2,608,13,8,lucky,şanslı,adjective,A2,1864,
+1359,DEPS_A2,609,13,9,valley,vadi,noun,A2,2413,
+1360,DEPS_A2,610,13,10,bother,rahatsız etmek / zahmet etmek,verb,B1,1842,615
+1361,DEPS_A2,611,13,11,architecture,mimari,noun,A2,2425,
+1362,DEPS_A2,612,13,12,herself,kendisi (kadın),pronoun,A2,994,
+1363,DEPS_A2,613,13,13,unusual,olağandışı / alışılmadık,adjective,A2,1871,
+1364,DEPS_A2,614,13,14,gallery,galeri,noun,A2,2463,
+1365,DEPS_A2,615,13,15,respond,yanıtlamak,verb,A2,1114,
+1366,DEPS_A2,616,13,16,golf,golf,noun,A2,2476,
+1367,DEPS_A2,617,13,17,flat,düz / daire,"adjective, noun",A1,1075,
+1368,DEPS_A2,618,13,18,clothing,giyim / kıyafet,noun,A2,2532,
+1369,DEPS_A2,619,13,19,suit,uygun olmak,"noun, verb",A2,1120,
+1370,DEPS_A2,620,13,20,possession,mülk,noun,A2,2538,
+1371,DEPS_A2,621,13,21,dry,kuru / kurutmak,"adjective, verb",A2,1133,
+1372,DEPS_A2,622,13,22,abroad,yurt dışında / yurt dışına,adverb,A2,1881,
+1373,DEPS_A2,623,13,23,bin,çöp kutusu,noun,A2,2553,
+1374,DEPS_A2,624,13,24,phrase,ifade etmek,noun,A1,1793,
+1375,DEPS_A2,625,13,25,heat,sıcaklık,"noun, verb",A2,1139,
+1376,DEPS_A2,626,13,26,negative,olumsuz / negatif,"adjective, noun",A1,1084,
+1377,DEPS_A2,627,13,27,moon,ay,noun,A2,2596,
+1378,DEPS_A2,628,13,28,feed,beslemek,"noun, verb",A2,1147,
+1379,DEPS_A2,629,13,29,airline,havayolu,noun,A2,2599,
+1380,DEPS_A2,630,13,30,perfect,mükemmel,adjective,A1,1109,
+1381,DEPS_A2,631,13,31,belt,kemer,noun,A2,2619,
+1382,DEPS_A2,632,13,32,wave,dalga,"noun, verb",A2,1156,
+1383,DEPS_A2,633,13,33,tourism,turizm,noun,A2,2625,
+1384,DEPS_A2,634,13,34,none,hiçbiri,pronoun,A2,1012,
+1385,DEPS_A2,635,13,35,camp,kamp,"noun, verb",A2,1163,
+1386,DEPS_A2,636,13,36,stair,merdiven,noun,A2,2627,
+1387,DEPS_A2,637,13,37,secondly,ikinci olarak,adverb,A2,1944,
+1388,DEPS_A2,638,13,38,stomach,karın,noun,A2,2634,
+1389,DEPS_A2,639,13,39,lift,kaldırmak,"noun, verb",A2,1165,
+1390,DEPS_A2,640,13,40,stamp,damga vurmak,noun,A2,2651,
+1391,DEPS_A2,641,13,41,south,güney,"adjective, adverb, noun",A1,1157,
+1392,DEPS_A2,642,13,42,printer,yazıcı,noun,A2,2661,
+1393,DEPS_A2,643,13,43,advertise,reklam yapmak,verb,A2,1170,
+1394,DEPS_A2,644,13,44,adventure,macera,noun,A2,2664,
+1395,DEPS_A2,645,13,45,toy,oyuncak,"adjective, noun",A2,1992,
+1396,DEPS_A2,646,13,46,tip,uç,"noun, verb",A2,1657,
+1397,DEPS_A2,647,13,47,ocean,okyanus,noun,A2,2668,
+1398,DEPS_A2,648,13,48,thick,kalın,adjective,A2,1998,
+1399,DEPS_A2,649,13,49,castle,kale,noun,A2,2670,
+1400,DEPS_A2,650,13,50,transport,ulaşım,"noun, verb",A2,1208,
+1401,DEPS_A2,651,14,1,fiction,kurgu,noun,A2,2676,
+1402,DEPS_A2,652,14,2,smoke,sigara içmek,"noun, verb",A2,1228,
+1403,DEPS_A2,653,14,3,carpet,halı,noun,A2,2677,
+1404,DEPS_A2,654,14,4,north,kuzey,"adjective, adverb, noun",A1,1203,
+1405,DEPS_A2,655,14,5,dish,tabak,noun,A1,1880,
+1406,DEPS_A2,656,14,6,hide,saklamak,verb,A2,1245,
+1407,DEPS_A2,657,14,7,comedy,komedi,noun,A2,2702,
+1408,DEPS_A2,658,14,8,silver,gümüş,"adjective, noun",A2,2031,
+1409,DEPS_A2,659,14,9,double,çift / iki kat,"adjective, adverb, determiner, pronoun, verb",A2,1094,
+1410,DEPS_A2,660,14,10,athlete,atlet,noun,A2,2756,
+1411,DEPS_A2,661,14,11,connect,bağlamak,verb,A2,1262,
+1412,DEPS_A2,662,14,12,bike,bisiklet,noun,A1,1977,
+1413,DEPS_A2,663,14,13,wet,ıslak,adjective,A2,2082,
+1414,DEPS_A2,664,14,14,burn,yakmak,"noun, verb",A2,1278,
+1415,DEPS_A2,665,14,15,listener,dinleyici,noun,A2,2781,
+1416,DEPS_A2,666,14,16,beer,bira,noun,A1,2060,
+1417,DEPS_A2,667,14,17,twice,iki kez,adverb,A1,1306,
+1418,DEPS_A2,668,14,18,pop,pop,"adjective, noun, verb",A2,1287,
+1419,DEPS_A2,669,14,19,meter,metre,noun,A1,2110,
+1420,DEPS_A2,670,14,20,employ,kullanmak,verb,A2,1292,
+1421,DEPS_A2,671,14,21,apartment,apartman,noun,A1,2166,
+1422,DEPS_A2,672,14,22,online,çevrimiçi,"adjective, adverb",A1,1792,
+1423,DEPS_A2,673,14,23,cake,kek,noun,A1,2171,
+1424,DEPS_A2,674,14,24,award,ödül,"noun, verb",A2,1339,
+1425,DEPS_A2,675,14,25,singer,şarkıcı,noun,A1,2180,
+1426,DEPS_A2,676,14,26,badly,kötü bir şekilde,adverb,A2,2155,
+1427,DEPS_A2,677,14,27,festival,festival,noun,A1,2213,
+1428,DEPS_A2,678,14,28,coach,koç,"noun, verb",A2,1340,
+1429,DEPS_A2,679,14,29,boot,bot,noun,A1,2280,
+1430,DEPS_A2,680,14,30,everyday,gündelik / her günkü,adjective,A2,2156,
+1431,DEPS_A2,681,14,31,blow,üflemek,"noun, verb",A2,1361,
+1432,DEPS_A2,682,14,32,bath,banyo,noun,A1,2292,
+1433,DEPS_A2,683,14,33,neither,ne ... ne de / hiçbiri,"adverb, determiner, pronoun",A2,1214,
+1434,DEPS_A2,684,14,34,feeling,his,noun,A1,,
+1435,DEPS_A2,685,14,35,healthy,sağlıklı,adjective,A1,1360,
+1436,DEPS_A2,686,14,36,cycle,döngü,"noun, verb",A2,1392,
+1437,DEPS_A2,687,14,37,painting,tablo,noun,A1,,
+1438,DEPS_A2,688,14,38,trousers,pantolonlar,noun,A1,,
+1439,DEPS_A2,689,14,39,destroy,tahrip etmek,verb,A2,1445,
+1440,DEPS_A2,690,14,40,brilliant,harika / parlak,adjective,A2,2198,
+1441,DEPS_A2,691,14,41,waiter,garson,noun,A1,,
+1442,DEPS_A2,692,14,42,shake,sallamak,"noun, verb",A2,1472,
+1443,DEPS_A2,693,14,43,website,i̇nternet sitesi,noun,A1,,
+1444,DEPS_A2,694,14,44,creative,yaratıcı,adjective,A2,2207,
+1445,DEPS_A2,695,14,45,teenager,genç,noun,A1,2344,
+1446,DEPS_A2,696,14,46,complain,şikayet etmek,verb,A2,1493,
+1447,DEPS_A2,697,14,47,shower,duş,noun,A1,2350,
+1448,DEPS_A2,698,14,48,dangerous,tehlikeli,adjective,A1,1417,
+1449,DEPS_A2,699,14,49,tie,bağlamak,"noun, verb",A2,1514,
+1450,DEPS_A2,700,14,50,cousin,kuzen,noun,A1,2359,
+1451,DEPS_A2,701,15,1,dialog,diyalog,noun,A1,2385,
+1452,DEPS_A2,702,15,2,loud,yüksek sesli / gürültülü,"adjective, adverb",A2,2247,
+1453,DEPS_A2,703,15,3,predict,tahmin etmek,verb,A2,1559,
+1454,DEPS_A2,704,15,4,skirt,etek,noun,A1,2449,
+1455,DEPS_A2,705,15,5,onto,üzerine doğru,preposition,A2,1402,
+1456,DEPS_A2,706,15,6,pig,domuz,noun,A1,2516,
+1457,DEPS_A2,707,15,7,narrow,dar,"adjective, verb",A2,1583,
+1458,DEPS_A2,708,15,8,crazy,çılgın,adjective,A2,2274,
+1459,DEPS_A2,709,15,9,guitar,gitar,noun,A1,2586,
+1460,DEPS_A2,710,15,10,succeed,başarmak,verb,A2,1584,
+1461,DEPS_A2,711,15,11,piano,piyano,noun,A1,2588,
+1462,DEPS_A2,712,15,12,exact,tam / kesin,adjective,A2,2325,
+1463,DEPS_A2,713,15,13,grandmother,nene,noun,A1,2601,
+1464,DEPS_A2,714,15,14,lock,kilit,"noun, verb",A2,1602,
+1465,DEPS_A2,715,15,15,paragraph,paragraf,noun,A1,2615,
+1466,DEPS_A2,716,15,16,west,batı,"adjective, adverb, noun",A1,1535,
+1467,DEPS_A2,717,15,17,celebrate,kutlamak,verb,A2,1606,
+1468,DEPS_A2,718,15,18,chocolate,çikolata,noun,A1,2617,
+1469,DEPS_A2,719,15,19,uncle,amca,noun,A1,2691,
+1470,DEPS_A2,720,15,20,bet,bahse girmek / emin olmak,"noun, verb",B2,1956,717
+1471,DEPS_A2,721,15,21,friendly,arkadaş canlısı / samimi,adjective,A1,1536,
+1472,DEPS_A2,722,15,22,aunt,hala,noun,A1,2777,
+1473,DEPS_A2,723,15,23,actress,aktris,noun,A1,,
+1474,DEPS_A2,724,15,24,mail,posta,"noun, verb",A2,1641,
+1475,DEPS_A2,725,15,25,stupid,aptalca / saçma,adjective,A2,2361,
+1476,DEPS_A2,726,15,26,April,Nisan,noun,A1,,
+1477,DEPS_A2,727,15,27,star,yıldız,"noun, verb",A1,845,
+1478,DEPS_A2,728,15,28,August,Ağustos,noun,A1,,
+1479,DEPS_A2,729,15,29,ourselves,kendimiz,pronoun,A2,1613,
+1480,DEPS_A2,730,15,30,twin,ikiz,"adjective, noun",A2,2364,
+1481,DEPS_A2,731,15,31,beginning,başlangıç,noun,A1,,
+1482,DEPS_A2,732,15,32,disappear,yok olmak,verb,A2,1663,
+1483,DEPS_A2,733,15,33,bicycle,bisiklet,noun,A1,,
+1484,DEPS_A2,734,15,34,electric,elektrikli,adjective,A2,2418,
+1485,DEPS_A2,735,15,35,birthday,doğum günü,noun,A1,,
+1486,DEPS_A2,736,15,36,shout,bağırmak,"noun, verb",A2,1664,
+1487,DEPS_A2,737,15,37,blog,blog,noun,A1,,
+1488,DEPS_A2,738,15,38,compete,rekabet etmek,verb,A2,1681,
+1489,DEPS_A2,739,15,39,routine,rutin / günlük düzen,"adjective, noun",A1,2102,
+1490,DEPS_A2,740,15,40,boyfriend,erkek arkadaş,noun,A1,,
+1491,DEPS_A2,741,15,41,building,bina,noun,A1,,
+1492,DEPS_A2,742,15,42,steal,hırsızlık yapmak,verb,A2,1705,
+1493,DEPS_A2,743,15,43,terrible,berbat / korkunç,adjective,A1,1642,
+1494,DEPS_A2,744,15,44,butter,tereyağı,noun,A1,,
+1495,DEPS_A2,745,15,45,circle,daire,"noun, verb",A2,1710,
+1496,DEPS_A2,746,15,46,cafe,kafe,noun,A1,,
+1497,DEPS_A2,747,15,47,fat,şişman / yağ,"adjective, noun",A1,1652,
+1498,DEPS_A2,748,15,48,carrot,havuç,noun,A1,,
+1499,DEPS_A2,749,15,49,joke,şaka,"noun, verb",A2,1717,
+1500,DEPS_A2,750,15,50,cinema,sinema,noun,A1,,
+1501,DEPS_A2,751,16,1,anywhere,herhangi bir yer,"adverb, pronoun",A2,1646,
+1502,DEPS_A2,752,16,2,classical,klasik,adjective,A2,2478,
+1503,DEPS_A2,753,16,3,cooking,yemek pişirmek,noun,A1,,
+1504,DEPS_A2,754,16,4,post,postalamak,"noun, verb",A1,927,
+1505,DEPS_A2,755,16,5,dancer,dansçı,noun,A1,,
+1506,DEPS_A2,756,16,6,object,nesne,"noun, verb",A1,941,
+1507,DEPS_A2,757,16,7,dancing,dans,noun,A1,,
+1508,DEPS_A2,758,16,8,wooden,ahşap / tahta,adjective,A2,2541,
+1509,DEPS_A2,759,16,9,December,Aralık,noun,A1,,
+1510,DEPS_A2,760,16,10,shut,kapatmak / kapalı,"adjective, verb",A2,1773,
+1511,DEPS_A2,761,16,11,east,doğu,"adjective, adverb, noun",A1,1747,
+1512,DEPS_A2,762,16,12,eighteen,on sekiz,number,A1,,
+1513,DEPS_A2,763,16,13,smell,koku,"noun, verb",A2,1789,
+1514,DEPS_A2,764,16,14,elephant,fil,noun,A1,,
+1515,DEPS_A2,765,16,15,nowhere,hiçbir yer,adverb,A2,2635,
+1516,DEPS_A2,766,16,16,euro,euro,noun,A1,,
+1517,DEPS_A2,767,16,17,communicate,iletişim,verb,A2,1798,
+1518,DEPS_A2,768,16,18,February,Şubat,noun,A1,,
+1519,DEPS_A2,769,16,19,differently,farklı şekilde,adverb,A2,2647,
+1520,DEPS_A2,770,16,20,fifth,beşinci,ordinal number,A1,,
+1521,DEPS_A2,771,16,21,knock,vur,"noun, verb",A2,1812,
+1522,DEPS_A2,772,16,22,fourteen,on dört,number,A1,,
+1523,DEPS_A2,773,16,23,telephone,telefon,"noun, verb",A1,1034,
+1524,DEPS_A2,774,16,24,gray,gri,"adjective, noun",A1,1847,
+1525,DEPS_A2,775,16,25,fourth,dördüncü,ordinal number,A1,,
+1526,DEPS_A2,776,16,26,welcome,hoş geldiniz,"adjective, exclamation, noun, verb",A1,987,
+1527,DEPS_A2,777,16,27,geography,coğrafya,noun,A1,,
+1528,DEPS_A2,778,16,28,title,başlık,"noun, verb",A1,1055,
+1529,DEPS_A2,779,16,29,girlfriend,kız arkadaşı,noun,A1,,
+1530,DEPS_A2,780,16,30,firstly,ilk olarak,adverb,A2,2662,
+1531,DEPS_A2,781,16,31,repair,tamirat,"noun, verb",A2,1876,
+1532,DEPS_A2,782,16,32,grandfather,büyük baba,noun,A1,,
+1533,DEPS_A2,783,16,33,quietly,sessizce,adverb,A2,2669,
+1534,DEPS_A2,784,16,34,grandparent,büyük ebeveyn,noun,A1,,
+1535,DEPS_A2,785,16,35,borrow,borç almak,verb,A2,1878,
+1536,DEPS_A2,786,16,36,gym,spor salonu,noun,A1,,
+1537,DEPS_A2,787,16,37,lazy,tembel,adjective,A2,2795,
+1538,DEPS_A2,788,16,38,hobby,hobi,noun,A1,,
+1539,DEPS_A2,789,16,39,photograph,fotoğraf,"noun, verb",A1,1180,
+1540,DEPS_A2,790,16,40,ice cream,dondurma,noun,A1,,
+1541,DEPS_A2,791,16,41,sail,denize açılmak,"noun, verb",A2,2114,
+1542,DEPS_A2,792,16,42,January,Ocak,noun,A1,,
+1543,DEPS_A2,793,16,43,false,yanlış / sahte,adjective,A1,2096,
+1544,DEPS_A2,794,16,44,jeans,kot,noun,A1,,
+1545,DEPS_A2,795,16,45,climb,tırmanmak,"noun, verb",A1,1432,
+1546,DEPS_A2,796,16,46,cream,krema / krem,"adjective, noun",A1,2386,
+1547,DEPS_A2,797,16,47,July,Temmuz,noun,A1,,
+1548,DEPS_A2,798,16,48,opposite,karşı / zıt,"adjective, adverb, noun, preposition",A1,1371,
+1549,DEPS_A2,799,16,49,June,Haziran,noun,A1,,
+1550,DEPS_A2,800,16,50,behave,davranmak,verb,A2,2246,
+1551,DEPS_A2,801,17,1,kilometer,kilometre,noun,A1,,
+1552,DEPS_A2,802,17,2,fantastic,harika / fantastik,adjective,A1,2490,
+1553,DEPS_A2,803,17,3,relax,rahatlamak,verb,A1,1483,
+1554,DEPS_A2,804,17,4,lion,aslan,noun,A1,,
+1555,DEPS_A2,805,17,5,meaning,anlam,noun,A1,,
+1556,DEPS_A2,806,17,6,desert,çöl,"noun, verb",A2,2285,
+1557,DEPS_A2,807,17,7,amazing,şaşırtıcı / harika,adjective,A1,,
+1558,DEPS_A2,808,17,8,midnight,gece yarısı,noun,A1,,
+1559,DEPS_A2,809,17,9,lend,ödünç vermek,verb,A2,2303,
+1560,DEPS_A2,810,17,10,November,Kasım,noun,A1,,
+1561,DEPS_A2,811,17,11,best,en iyi,"adjective, adverb, noun",A1,,
+1562,DEPS_A2,812,17,12,October,Ekim,noun,A1,,
+1563,DEPS_A2,813,17,13,wake,uyanmak,verb,A1,1506,
+1564,DEPS_A2,814,17,14,onion,soğan,noun,A1,,
+1565,DEPS_A2,815,17,15,better,daha iyi,"adjective, adverb, noun",A1,,
+1566,DEPS_A2,816,17,16,recycle,geri dönüşüm,verb,A2,,
+1567,DEPS_A2,817,17,17,passport,pasaport,noun,A1,,
+1568,DEPS_A2,818,17,18,pepper,biber,noun,A1,,
+1569,DEPS_A2,819,17,19,blonde,sarışın,adjective,A1,,
+1570,DEPS_A2,820,17,20,react,tepki,verb,A2,2375,
+1571,DEPS_A2,821,17,21,policeman,polis,noun,A1,,
+1572,DEPS_A2,822,17,22,its,onun (cansız/hayvan),determiner,A1,,
+1573,DEPS_A2,823,17,23,reading,okuma,noun,A1,,
+1574,DEPS_A2,824,17,24,lecture,ders,"noun, verb",A2,2376,
+1575,DEPS_A2,825,17,25,bored,sıkılmış,adjective,A1,,
+1576,DEPS_A2,826,17,26,September,Eylül,noun,A1,,
+1577,DEPS_A2,827,17,27,brush,fırçalamak,"noun, verb",A2,2461,
+1578,DEPS_A2,828,17,28,seventeen,on yedi,number,A1,,
+1579,DEPS_A2,829,17,29,delicious,lezzetli,adjective,A1,,
+1580,DEPS_A2,830,17,30,shopping,alışveriş,noun,A1,,
+1581,DEPS_A2,831,17,31,chat,sohbet,"noun, verb",A2,2531,
+1582,DEPS_A2,832,17,32,sixteen,on altı,number,A1,,
+1583,DEPS_A2,833,17,33,downstairs,alt kat / aşağıda,"adjective, adverb",A1,,
+1584,DEPS_A2,834,17,34,snake,yılan,noun,A1,,
+1585,DEPS_A2,835,17,35,chart,çizelge,"noun, verb",A1,1739,
+1586,DEPS_A2,836,17,36,spelling,yazım,noun,A1,,
+1587,DEPS_A2,837,17,37,excited,heyecanlı,adjective,A1,,
+1588,DEPS_A2,838,17,38,ski,kayak yapmak / kayak,"adjective, noun, verb",A2,2591,
+1589,DEPS_A2,839,17,39,supermarket,süpermarket,noun,A1,,
+1590,DEPS_A2,840,17,40,sweater,kazak,noun,A1,,
+1591,DEPS_A2,841,17,41,greet,selamlaşmak,verb,A2,2611,
+1592,DEPS_A2,842,17,42,exciting,heyecan verici,adjective,A1,,
+1593,DEPS_A2,843,17,43,swimming,yüzme,noun,A1,,
+1594,DEPS_A2,844,17,44,no one,hiç kimse,pronoun,A1,,
+1595,DEPS_A2,845,17,45,invent,icat etmek,verb,A2,2624,
+1596,DEPS_A2,846,17,46,t-shirt,tişört,noun,A1,,
+1597,DEPS_A2,847,17,47,interested,ilgili / meraklı,adjective,A1,,
+1598,DEPS_A2,848,17,48,third,üçüncü,"noun, ordinal number",A1,,
+1599,DEPS_A2,849,17,49,March,mart,"noun, verb",A1,2451,
+1600,DEPS_A2,850,17,50,thirteen,on üç,number,A1,,
+1601,DEPS_A2,851,18,1,married,evli,adjective,A1,,
+1602,DEPS_A2,852,18,2,umbrella,şemsiye,noun,A1,,
+1603,DEPS_A2,853,18,3,born,doğmak,verb,A1,,
+1604,DEPS_A2,854,18,4,vacation,tatil,noun,A1,,
+1605,DEPS_A2,855,18,5,upstairs,üst kat / yukarıda,"adjective, adverb",A1,,
+1606,DEPS_A2,856,18,6,have to,zorunda olmak,modal verb,A1,,
+1607,DEPS_A2,857,18,7,writing,yazı,noun,A1,,

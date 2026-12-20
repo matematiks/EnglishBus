@@ -1,0 +1,301 @@
+﻿id,unit_no,unit_order,word,turkish,pos,cefr_oxford,ngsl_rank,ngsl_spoken_rank
+1,1,1,hello,merhaba,"exclamation, noun",A1,2796,
+2,1,2,hi,selam,exclamation,A1,1824,
+3,1,3,I,ben,pronoun,A1,20,25
+4,1,4,you,sen,pronoun,A1,10,3
+5,1,5,want,istemek,verb,A1,76,59
+6,1,6,water,su,"noun, verb",A1,322,346
+7,1,7,food,yiyecek,noun,A1,367,500
+8,1,8,have,sahip olmak,"verb, auxiliary verb",A1,8,8
+9,1,9,yes,evet,exclamation,A1,228,56
+10,1,10,no,hayır,"determiner, exclamation",A1,60,50
+11,1,11,give,vermek,verb,A1,77,93
+12,1,12,take,almak (götürmek),verb,A1,59,72
+13,1,13,do,yapmak,"verb, auxiliary verb",A1,21,10
+14,1,14,not,değil,adverb,A1,14,11
+15,1,15,me,bana,pronoun,A1,,
+16,1,16,this,bu,"adverb, determiner, pronoun",A1,19,21
+17,1,17,what,ne,"determiner, pronoun",A1,51,34
+18,1,18,I am,ben ...-im / ...-ım,verb (be),,,
+19,1,19,good,iyi,"adjective, noun",A1,56,63
+20,1,20,bad,kötü,adjective,A1,268,206
+21,1,21,go,gitmek,"noun, verb",A1,31,19
+22,1,22,home,ev (yuva),"adjective, adverb, noun",A1,161,173
+23,1,23,come,gelmek,verb,A1,65,60
+24,1,24,here,burada,adverb,A1,98,73
+25,1,25,where,nerede,"adverb, conjunction",A1,86,81
+26,1,26,there,orada,adverb,A1,40,30
+27,1,27,stay,kalmak,"noun, verb",A1,345,304
+28,1,28,sleep,uyumak,"noun, verb",A1,826,597
+29,1,29,to,ye/ya (yönelme),"infinitive marker, preposition",A1,5,6
+30,1,30,bed,yatak,noun,A1,694,478
+31,1,31,you are,sen ...-sin / ...-sın,verb (be),,,
+32,1,32,tired,yorgun,adjective,A1,,
+33,1,33,house,ev (bina),"noun, verb",A1,165,176
+34,1,34,my,benim,determiner,A1,,
+35,1,35,bag,çanta,noun,A1,1250,670
+36,1,36,write,yazmak,verb,A1,121,183
+37,1,37,pen,tükenmez kalem,noun,A1,2318,
+38,1,38,pencil,kurşun kalem,noun,A1,,
+39,1,39,notebook,defter,noun,B2,,
+40,1,40,paper,kağıt,noun,A1,425,333
+41,1,41,open,açmak,"adjective, verb",A1,214,288
+42,1,42,the,bilinen (tanımlık),definite article,A1,1,2
+43,1,43,door,kapı,noun,A1,490,353
+44,1,44,close,kapatmak,"adjective, adverb, noun, verb",A1,239,324
+45,1,45,window,pencere,noun,A1,734,673
+46,1,46,like,sevmek / hoşlanmak,"noun, preposition, verb",A1,45,29
+47,1,47,a,bir,indefinite article,A1,6,7
+48,1,48,read,okumak,verb,A1,207,153
+49,1,49,book,kitap,"noun, verb",A1,171,222
+50,1,50,please,lütfen,"exclamation, verb",A1,471,298
+51,2,1,thanks,teşekkürler,"exclamation, noun",A1,,
+52,2,2,thank you,teşekkür ederim,phrase,,,
+53,2,3,name,isim / ad,"noun, verb",A1,206,223
+54,2,4,man,adam,noun,A1,112,198
+55,2,5,woman,kadın,noun,A1,169,262
+56,2,6,who,kim,pronoun,A1,44,78
+57,2,7,boy,erkek çocuk,noun,A1,510,403
+58,2,8,girl,kız çocuk,noun,A1,463,362
+59,2,9,he,o (erkek),pronoun,A1,11,16
+60,2,10,he is,o ...-dir (erkek),verb (be),,,
+61,2,11,big,büyük,adjective,A1,184,138
+62,2,12,small,küçük,adjective,A1,186,322
+63,2,13,she,o (kadın),pronoun,A1,24,33
+64,2,14,she is,o ...-dir (kadın),verb (be),,,
+65,2,15,nice,hoş / güzel,adjective,A1,506,152
+66,2,16,it,o (cansız/hayvan),"noun, pronoun",A1,9,5
+67,2,17,it is,o ...-dir (nesne/hayvan),verb (be),,,
+68,2,18,mine,benimki,"noun, pronoun",A2,936,420
+69,2,19,is,...-dir / -dır (tekil isim / what / this ile),verb (be),,,
+70,2,20,red,kırmızı,"adjective, noun",A1,800,711
+71,2,21,blue,mavi,"adjective, noun",A1,857,
+72,2,22,very,çok,"adjective, adverb",A1,63,67
+73,2,23,look,bakmak,"noun, verb",A1,75,70
+74,2,24,see,görmek,verb,A1,50,54
+75,2,25,need,ihtiyaç duymak,"noun, verb, modal verb",A1,90,98
+76,2,26,help,yardım etmek,"noun, verb",A1,133,209
+77,2,27,stop,durmak / durdurmak,"noun, verb",A1,347,292
+78,2,28,one,bir,"determiner, number, pronoun",A1,35,37
+79,2,29,two,iki,number,A1,,71
+80,2,30,three,üç,number,A1,,95
+81,2,31,eat,yemek,verb,A1,476,311
+82,2,32,bread,ekmek,noun,A1,2260,
+83,2,33,and,ve,conjunction,A1,3,4
+84,2,34,apple,elma,noun,A1,,
+85,2,35,banana,muz,noun,A1,,
+86,2,36,hungry,aç,adjective,A1,,
+87,2,37,drink,içmek,"noun, verb",A1,655,473
+88,2,38,tea,çay,noun,A1,1597,656
+89,2,39,or,veya,conjunction,A1,29,43
+90,2,40,coffee,kahve,noun,A1,1393,
+91,2,41,milk,süt,noun,A1,1787,
+92,2,42,thirsty,susamış,adjective,A1,,
+93,2,43,hot,sıcak,adjective,A1,884,675
+94,2,44,cold,soğuk,"adjective, noun",A1,866,623
+95,2,45,ok,tamam,"adjective, adverb, exclamation",A1,924,111
+96,2,46,put,koymak,verb,A1,139,91
+97,2,47,on,üstünde,"adverb, preposition",A1,17,23
+98,2,48,table,masa,noun,A1,450,462
+99,2,49,chair,sandalye,"noun, verb",A1,1058,
+100,2,50,sit,oturmak,verb,A1,356,220
+101,3,1,stand,ayakta durmak,"noun, verb",A1,309,356
+102,3,2,make,yapmak,"noun, verb",A1,48,69
+103,3,3,kitchen,mutfak,noun,A1,1305,
+104,3,4,breakfast,kahvaltı,noun,A1,1817,
+105,3,5,lunch,öğle yemeği,noun,A1,1332,
+106,3,6,dinner,akşam yemeği,noun,A1,1115,643
+107,3,7,in,içinde,"adverb, preposition",A1,7,15
+108,3,8,your,senin,determiner,A1,,
+109,3,9,room,oda,noun,A1,254,301
+110,3,10,box,kutu,noun,A1,860,515
+111,3,11,now,şimdi,"adverb, conjunction",A1,70,61
+112,3,12,yours,seninki,pronoun,A2,,
+113,3,13,wait,bekle,"noun, verb",A1,403,285
+114,3,14,time,zaman,"noun, verb",A1,49,65
+115,3,15,that,şu / ki,"adverb, conjunction, determiner, pronoun",A1,15,12
+116,3,16,use,kullanmak,"noun, verb",A1,68,82
+117,3,17,plate,tabak,noun,A2,1703,
+118,3,18,spoon,kaşık,noun,A2,,
+119,3,19,fork,çatal,noun,A2,,
+120,3,20,cup,fincan,noun,A1,1489,
+121,3,21,of,-ın / -in,preposition,A1,4,9
+122,3,22,glass,bardak,noun,A1,1040,
+123,3,23,knife,bıçak,noun,A2,2654,
+124,3,24,sugar,şeker,noun,A1,2232,
+125,3,25,salt,tuz,noun,A1,2457,
+126,3,26,love,sevmek,"noun, verb",A1,229,267
+127,3,27,mother,anne,noun,A1,338,425
+128,3,28,father,baba,noun,A1,448,594
+129,3,29,son,oğul,noun,A1,687,
+130,3,30,daughter,kız evlat,noun,A1,926,
+131,3,31,sister,kız kardeş,noun,A1,963,645
+132,3,32,brother,erkek kardeş,noun,A1,820,640
+133,3,33,his,onun (erkek),"determiner, pronoun",A1,,
+134,3,34,her,onun (kadın),"determiner, pronoun",A1,,
+135,3,35,hers,onunki (kadın),pronoun,A2,,
+136,3,36,we,biz,pronoun,A1,16,14
+137,3,37,our,bizim,determiner,A1,,
+138,3,38,we are,biz ...-iz / ...-ız,verb (be),,,
+139,3,39,happy,mutlu,adjective,A1,513,434
+140,3,40,but,ama,"conjunction, preposition",A1,25,22
+141,3,41,sad,üzgün,adjective,A1,1708,
+142,3,42,family,aile,"adjective, noun",A1,172,274
+143,3,43,they,onlar,pronoun,A1,13,13
+144,3,44,their,onların,determiner,A1,,
+145,3,45,friend,arkadaş,noun,A1,208,272
+146,3,46,play,oynamak,"noun, verb",A1,158,194
+147,3,47,with,ile,preposition,A1,18,38
+148,3,48,they are,onlar ...-lar / ...-ler,verb (be),,,
+149,3,49,at,-de / -da (yer/saat),preposition,A1,23,40
+150,3,50,school,okul,noun,A1,146,147
+151,4,1,are,...-dirler / soru yardımcısı (çoğul / are you?),verb (be),,,
+152,4,2,class,sınıf / ders,noun,A1,362,372
+153,4,3,teacher,öğretmen,noun,A1,496,368
+154,4,4,student,öğrenci,noun,A1,248,216
+155,4,5,learn,öğrenmek,verb,A1,261,365
+156,4,6,study,ders çalışmak,"noun, verb",A1,187,526
+157,4,7,desk,sıra,noun,A1,1586,
+158,4,8,board,tahta,"noun, verb",A2,741,637
+159,4,9,eraser,silgi,noun,,,
+160,4,10,ruler,cetvel,noun,,,
+161,4,11,call,aramak,"noun, verb",A1,105,118
+162,4,12,phone,telefon,"noun, verb",A1,479,325
+163,4,13,computer,bilgisayar,noun,A1,429,521
+164,4,14,picture,resim,"noun, verb",A1,509,461
+165,4,15,work,iş,"noun, verb",A1,67,76
+166,4,16,busy,meşgul,adjective,A1,1231,
+167,4,17,for,için,preposition,A1,12,27
+168,4,18,live,yaşamak,"adjective, adverb, verb",A1,153,178
+169,4,19,can,yapabilmek,"noun, modal verb",A1,38,49
+170,4,20,how,nasıl,adverb,A1,93,84
+171,4,21,much,çok (miktar),"adverb, determiner, pronoun",A1,91,96
+172,4,22,without,-sız / -siz,preposition,A1,212,364
+173,4,23,money,para,noun,A1,201,167
+174,4,24,buy,satın almak,verb,A1,242,192
+175,4,25,pay,ödemek,"noun, verb",A1,220,166
+176,4,26,market,market,"noun, verb",A1,219,493
+177,4,27,shop,dükkan,"noun, verb",A1,437,388
+178,4,28,get,almak / elde etmek,verb,A1,43,18
+179,4,29,four,dört,number,A1,,119
+180,4,30,five,beş,number,A1,,116
+181,4,31,six,altı,number,A1,,165
+182,4,32,feel,hissetmek,"noun, verb",A1,117,139
+183,4,33,sick,hasta,adjective,A1,1714,
+184,4,34,doctor,doktor,noun,A1,763,574
+185,4,35,medicine,ilaç,noun,A2,1759,
+186,4,36,hospital,hastane,noun,A1,782,685
+187,4,37,hurt,acımak,"adjective, noun, verb",A2,1419,
+188,4,38,pain,ağrı,noun,A2,1148,
+189,4,39,well,iyi / sağlıklı,"adjective, adverb, exclamation, noun",A1,61,36
+190,4,40,wash,yıkamak,"noun, verb",A1,1366,
+191,4,41,clean,temiz,"adjective, verb",A1,841,608
+192,4,42,dirty,kirli,adjective,A1,2253,
+193,4,43,hand,el,"noun, verb",A1,198,293
+194,4,44,face,yüz,"noun, verb",A1,249,486
+195,4,45,soap,sabun,noun,A2,,
+196,4,46,towel,havlu,noun,A2,,
+197,4,47,bathroom,banyo,noun,A1,,
+198,4,48,toilet,tuvalet,noun,A1,,
+199,4,49,new,yeni,adjective,A1,79,177
+200,4,50,old,eski,adjective,A1,144,171
+201,5,1,green,yeşil,"adjective, noun",A1,939,
+202,5,2,yellow,sarı,"adjective, noun",A1,1825,
+203,5,3,walk,yürümek,"noun, verb",A1,339,283
+204,5,4,run,koşmak,"noun, verb",A1,192,224
+205,5,5,fast,hızlı,"adjective, adverb",A1,631,
+206,5,6,slow,yavaş,"adjective, verb",A1,1116,
+207,5,7,car,araba,noun,A1,260,219
+208,5,8,bus,otobüs,noun,A1,810,721
+209,5,9,road,yol,noun,A1,521,410
+210,5,10,street,cadde,noun,A1,598,708
+211,5,11,from,den/dan,preposition,A1,26,64
+212,5,12,city,şehir,noun,A1,269,540
+213,5,13,park,park,"noun, verb",A1,657,674
+214,5,14,near,yakın,"adjective, adverb, preposition",A1,427,559
+215,5,15,far,uzak,"adjective, adverb",A1,245,253
+216,5,16,find,bulmak,verb,A1,81,124
+217,5,17,lose,kaybetmek,verb,A1,305,344
+218,5,18,bring,getirmek,verb,A1,196,221
+219,5,19,hold,tutmak,"noun, verb",A2,222,359
+220,5,20,seven,yedi,number,A1,,234
+221,5,21,eight,sekiz,number,A1,,208
+222,5,22,nine,dokuz,number,A1,,251
+223,5,23,ten,on,number,A1,,210
+224,5,24,change,değiştirmek,"noun, verb",A1,113,174
+225,5,25,same,aynı,"adjective, adverb, pronoun",A1,122,137
+226,5,26,different,farklı,adjective,A1,149,143
+227,5,27,easy,kolay,adjective,A1,408,345
+228,5,28,hard,zor / sert,"adjective, adverb",A1,298,265
+229,5,29,white,beyaz,"adjective, noun",A1,482,588
+230,5,30,black,siyah,"adjective, noun",A1,411,544
+231,5,31,orange,turuncu,"adjective, noun",A1,2497,
+232,5,32,free,boş / ücretsiz,"adjective, adverb, verb",A1,395,554
+233,5,33,right,doğru / sağ,"adjective, adverb, noun",A1,92,48
+234,5,34,wrong,yanlış,"adjective, adverb, noun",A1,575,343
+235,5,35,long,uzun,"adjective, adverb",A1,115,145
+236,5,36,short,kısa,adjective,A1,419,416
+237,5,37,start,başlamak,"noun, verb",A1,136,121
+238,5,38,finish,bitirmek,"noun, verb",A1,609,384
+239,5,39,ready,hazır,adjective,A1,774,499
+240,5,40,today,bugün,"adverb, noun",A1,246,187
+241,5,41,tomorrow,yarın,"adverb, noun",A1,726,341
+242,5,42,morning,sabah,noun,A1,434,228
+243,5,43,night,gece,noun,A1,270,199
+244,5,44,try,denemek,"noun, verb",A1,125,109
+245,5,45,again,tekrar,adverb,A1,175,134
+246,5,46,some,biraz,"determiner, pronoun",A1,53,62
+247,5,47,more,daha fazla,"adverb, determiner, pronoun",A1,42,77
+248,5,48,enough,yeterli,"adverb, determiner, pronoun",A1,267,241
+249,5,49,all,hepsi,"adverb, determiner, pronoun",A1,33,41
+250,5,50,wake up,uyanmak,phrasal verb,,,
+251,6,1,day,gün,noun,A1,85,106
+252,6,2,week,hafta,noun,A1,157,132
+253,6,3,afternoon,öğleden sonra,noun,A1,947,529
+254,6,4,turn on,açmak (elektronik),phrasal verb,,,
+255,6,5,turn off,kapatmak (elektronik),phrasal verb,,,
+256,6,6,leave,ayrılmak,"noun, verb",A1,126,155
+257,6,7,evening,akşam,noun,A1,679,680
+258,6,8,month,ay,noun,A1,209,231
+259,6,9,year,yıl,noun,A1,58,86
+260,6,10,hear,duymak,verb,A1,178,163
+261,6,11,listen,dinlemek,verb,A1,573,446
+262,6,12,speak,konuşmak,verb,A1,284,268
+263,6,13,talk,konuşmak,"noun, verb",A1,137,99
+264,6,14,say,söylemek,"noun, verb",A1,30,32
+265,6,15,tell,anlatmak,verb,A1,103,101
+266,6,16,ask,sormak,verb,A1,134,140
+267,6,17,answer,cevaplamak,"noun, verb",A1,355,302
+268,6,18,question,soru,"noun, verb",A1,181,141
+269,6,19,word,kelime,noun,A1,217,226
+270,6,20,know,bilmek,verb,A1,41,17
+271,6,21,think,düşünmek,verb,A1,47,28
+272,6,22,show,göstermek,"noun, verb",A1,110,225
+273,6,23,watch,kol saati,"noun, verb",A1,326,275
+274,6,24,cook,aşçı,"noun, verb",A1,1194,
+275,6,25,meat,et,noun,A1,1867,
+276,6,26,chicken,tavuk,noun,A1,2337,
+277,6,27,fish,balık,"noun, verb",A1,827,
+278,6,28,egg,yumurta,noun,A1,1379,
+279,6,29,cheese,peynir,noun,A1,2582,
+280,6,30,rice,pirinç,noun,A1,2692,
+281,6,31,soup,çorba,noun,A1,,
+282,6,32,be,olmak,"verb, auxiliary verb",A1,2,1
+283,6,33,too,de / da / fazla,adverb,A1,118,115
+284,6,34,fruit,meyve,noun,A1,1638,
+285,6,35,juice,meyve suyu,noun,A1,,
+286,6,36,dog,köpek,noun,A1,894,490
+287,6,37,cat,kedi,noun,A1,1676,
+288,6,38,bird,kuş,noun,A1,1269,
+289,6,39,body,vücut,noun,A1,401,662
+290,6,40,head,baş,"noun, verb",A1,259,379
+291,6,41,eye,göz,noun,A1,391,672
+292,6,42,left,sol,"adjective, adverb, noun",A1,1218,
+293,6,43,up,yukarı,"adverb, preposition",A1,52,51
+294,6,44,down,aşağı,"adverb, preposition",A1,109,92
+295,6,45,also,ayrıca / de / da,adverb,A1,72,142
+296,6,46,understand,anlamak,verb,A1,243,230
+297,6,47,sorry,özür dilerim,"adjective, exclamation",A1,765,254
+298,6,48,excuse me,affedersiniz,phrase,,,
+299,6,49,goodbye,hoşçakal,"exclamation, noun",A1,,
+300,6,50,later,sonra,"adjective, adverb",A1,,

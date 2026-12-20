@@ -44,8 +44,13 @@ EnglishBus/
 *.text
 *.txt
 !requirements.txt
+!GITHUB_LOG.md
+!v3/V3_OZET.md
 *.json
 !data.json
+!kurslar/**/media_manifest.json
+!v3/frontend/*.json
+!deps_master/*.json
 # Allow Scripts and Course Data for DB Reconstruction
 !scripts/
 !kurslar/**/*.text

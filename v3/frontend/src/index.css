@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+:root {
+  --bg-paper: #F5F1E8;
+  --bg-surface: #FBF8F2;
+  --bg-subtle: #EAE3D5;
+  --ink: #182233;
+  --ink-muted: #556070;
+  --line: rgba(24, 34, 51, 0.16);
+  --line-strong: rgba(24, 34, 51, 0.28);
+  --accent: #C81D25;
+  --accent-hover: #A6151C;
+  --accent-ink: #FFFFFF;
+  --park: #1E6B52;
+  --park-soft: rgba(30, 107, 82, 0.14);
+  --brass: #B87914;
+  --brass-soft: rgba(184, 121, 20, 0.14);
+  --river: rgba(29, 78, 137, 0.13);
+  --map-grid: rgba(24, 34, 51, 0.09);
+  --map-sketch: rgba(24, 34, 51, 0.44);
+}
+
+html.theme-night {
+  --bg-paper: #14171D;
+  --bg-surface: #1B2028;
+  --bg-subtle: #232A34;
+  --ink: #EDE8DC;
+  --ink-muted: #A1AAB8;
+  --line: rgba(237, 232, 220, 0.14);
+  --line-strong: rgba(237, 232, 220, 0.28);
+  --accent-ink: #FFFFFF;
+  --park: #2EA07A;
+  --park-soft: rgba(46, 160, 122, 0.18);
+  --brass: #DF9E32;
+  --brass-soft: rgba(223, 158, 50, 0.18);
+  --river: rgba(114, 162, 219, 0.16);
+  --map-grid: rgba(237, 232, 220, 0.08);
+  --map-sketch: rgba(237, 232, 220, 0.46);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-paper);
+  background-image: radial-gradient(var(--map-grid) 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: var(--ink);
+  font-family: "Avenir Next", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  transition: background-color 200ms ease, color 200ms ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-num {
+  font-family: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.study-ticket-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 14px 36px rgba(24, 34, 51, 0.08);
+}
+
+html.theme-night .study-ticket-card {
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.38);
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: var(--accent-ink);
+  border-radius: 8px;
+  transition: transform 140ms ease, background-color 140ms ease, opacity 140ms ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background-color: var(--bg-surface);
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  transition: transform 140ms ease, background-color 140ms ease;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: var(--bg-subtle);
+  transform: translateY(-1px);
+}
+
+.btn-secondary:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.ticket-divider {
+  border-top: 1px dashed var(--line-strong);
+  position: relative;
+}
+
+/* Altın Oran Çalışma Kartı Ölçüsü (eski sistem 1:1.618) */
+.study-viewport {
+  --max-h: 85dvh;
+  --max-w: 90vw;
+  --card-h: min(var(--max-h), calc(var(--max-w) * 1.618));
+  --card-w: calc(var(--card-h) / 1.618);
+}
+
+@keyframes textSwap {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-text-swap {
+  animation: textSwap 180ms ease-out;
+}
+
+.bus-marker {
+  transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.stop-node {
+  cursor: pointer;
+}
+
+.stop-ring {
+  transition: transform 160ms ease, stroke 160ms ease, fill 160ms ease;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.stop-node:hover .stop-ring {
+  transform: scale(1.08);
+}
+
+html.theme-night .map-decor {
+  filter: brightness(0.78) saturate(0.85);
+}
