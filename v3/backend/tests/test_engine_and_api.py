@@ -308,34 +308,42 @@ def test_tts_fallback_chain_elevenlabs_to_edge_to_gtts(tmp_path, monkeypatch):
         TTS_CACHE_DIR=tmp_path,
     )
     monkeypatch.setattr(practice_service, "settings", patched)
+    practice_service._provider_blocked_until["elevenlabs"] = 0.0
+    practice_service._provider_blocked_until["edge"] = 0.0
 
     valid_mp3_edge = b"ID3" + b"\x00" * 1000
     valid_mp3_gtts = b"ID3" + b"\x01" * 1000
+    calls = {"el": 0, "edge": 0, "gtts": 0}
 
-    # 1. ElevenLabs fails -> falls back to edge-tts and caches atomically
+    # 1. ElevenLabs fails -> enters cooldown & falls back to edge-tts and caches atomically
     def fail_el(_text, _lang):
+        calls["el"] += 1
         raise RuntimeError("ElevenLabs down")
 
+    def ok_edge(_t, voice, rate):
+        calls["edge"] += 1
+        return valid_mp3_edge
+
     monkeypatch.setattr(practice_service, "_synthesize_elevenlabs_bytes", fail_el)
-    monkeypatch.setattr(
-        practice_service, "_synthesize_edge_tts_bytes", lambda _t, voice, rate: valid_mp3_edge
-    )
+    monkeypatch.setattr(practice_service, "_synthesize_edge_tts_bytes", ok_edge)
 
     out1 = practice_service.get_or_create_tts_audio("Good day", "en", cache_dir=tmp_path)
     assert out1 == valid_mp3_edge
     assert len(list(tmp_path.glob("en_edge_*.mp3"))) == 1
+    assert calls["el"] == 1 and calls["edge"] == 1
 
-    # 2. Both ElevenLabs and edge-tts fail -> falls back to gTTS
-    monkeypatch.setattr(
-        practice_service,
-        "_synthesize_edge_tts_bytes",
-        lambda _t, voice, rate: (_ for _ in ()).throw(RuntimeError("edge down")),
-    )
+    # 2. ElevenLabs skipped via cooldown; edge-tts fails -> enters cooldown & falls back to gTTS
+    def fail_edge(_t, voice, rate):
+        calls["edge"] += 1
+        raise RuntimeError("edge down")
+
+    monkeypatch.setattr(practice_service, "_synthesize_edge_tts_bytes", fail_edge)
 
     fake_gtts_mod = types.ModuleType("gtts")
 
     class FakeGTTS:
         def __init__(self, text, lang, tld):
+            calls["gtts"] += 1
             self.text = text
 
         def write_to_fp(self, fp: io.BytesIO):
@@ -347,6 +355,16 @@ def test_tts_fallback_chain_elevenlabs_to_edge_to_gtts(tmp_path, monkeypatch):
     out2 = practice_service.get_or_create_tts_audio("Backup test", "tr", cache_dir=tmp_path)
     assert out2 == valid_mp3_gtts
     assert len(list(tmp_path.glob("tr_edge_*.mp3"))) == 1
+    assert calls["el"] == 1 and calls["edge"] == 2 and calls["gtts"] == 1
+
+    # 3. Subsequent uncached call skips both failing providers via cooldown and hits gTTS directly
+    out3 = practice_service.get_or_create_tts_audio("Second backup", "tr", cache_dir=tmp_path)
+    assert out3 == valid_mp3_gtts
+    assert calls["el"] == 1 and calls["edge"] == 2 and calls["gtts"] == 2
+
+    # Clean up cooldown state for any later tests
+    practice_service._provider_blocked_until["elevenlabs"] = 0.0
+    practice_service._provider_blocked_until["edge"] = 0.0
 
 
 def _seed_sentence_srs_course(db, sentence_count: int = 15):

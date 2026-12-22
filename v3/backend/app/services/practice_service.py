@@ -6,6 +6,7 @@ import os
 import random
 import re
 import tempfile
+import time
 import urllib.parse
 from collections import defaultdict
 from datetime import datetime, timezone
@@ -755,6 +756,10 @@ def generate_practice_sentences(
     }
 
 
+_TTS_PROVIDER_COOLDOWN_SECONDS = 300.0
+_provider_blocked_until: dict[str, float] = {"elevenlabs": 0.0, "edge": 0.0}
+
+
 def _synthesize_edge_tts_bytes(text: str, voice: str, rate: str) -> bytes:
     import asyncio
     import concurrent.futures
@@ -768,13 +773,16 @@ def _synthesize_edge_tts_bytes(text: str, voice: str, rate: str) -> bytes:
                 chunks.append(chunk["data"])
         return b"".join(chunks)
 
+    async def _run_bounded() -> bytes:
+        return await asyncio.wait_for(_run(), timeout=6.0)
+
     try:
         asyncio.get_running_loop()
     except RuntimeError:
-        return asyncio.run(_run())
+        return asyncio.run(_run_bounded())
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=1) as pool:
-        return pool.submit(lambda: asyncio.run(_run())).result()
+        return pool.submit(lambda: asyncio.run(_run_bounded())).result()
 
 
 def _synthesize_elevenlabs_bytes(text: str, lang: str) -> bytes:
@@ -810,7 +818,7 @@ def _synthesize_elevenlabs_bytes(text: str, lang: str) -> bytes:
         },
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=25) as resp:
+    with urllib.request.urlopen(req, timeout=8) as resp:
         return resp.read()
 
 
@@ -853,13 +861,21 @@ def get_or_create_tts_audio(
         if el_cache_file.exists() and el_cache_file.stat().st_size > 800:
             return el_cache_file.read_bytes()
 
-        try:
-            el_bytes = _synthesize_elevenlabs_bytes(text, lang)
-            if len(el_bytes) > 800:
-                _write_cache_atomic(target_dir, el_cache_file, el_bytes)
-                return el_bytes
-        except Exception as exc:
-            logger.warning("ElevenLabs TTS basarisiz, fallback kullaniliyor: %s", exc)
+        if time.monotonic() >= _provider_blocked_until["elevenlabs"]:
+            try:
+                el_bytes = _synthesize_elevenlabs_bytes(text, lang)
+                if len(el_bytes) > 800:
+                    _write_cache_atomic(target_dir, el_cache_file, el_bytes)
+                    return el_bytes
+            except Exception as exc:
+                _provider_blocked_until["elevenlabs"] = (
+                    time.monotonic() + _TTS_PROVIDER_COOLDOWN_SECONDS
+                )
+                logger.warning(
+                    "ElevenLabs TTS basarisiz (%ss cooldown), fallback kullaniliyor: %s",
+                    int(_TTS_PROVIDER_COOLDOWN_SECONDS),
+                    exc,
+                )
 
     voice = "tr-TR-EmelNeural" if lang == "tr" else "en-US-JennyNeural"
     rate = "-5%" if lang == "tr" else "+0%"
@@ -871,10 +887,19 @@ def get_or_create_tts_audio(
         return cache_file.read_bytes()
 
     audio_bytes = b""
-    try:
-        audio_bytes = _synthesize_edge_tts_bytes(text, voice=voice, rate=rate)
-    except Exception:
-        audio_bytes = b""
+    if time.monotonic() >= _provider_blocked_until["edge"]:
+        try:
+            audio_bytes = _synthesize_edge_tts_bytes(text, voice=voice, rate=rate)
+        except Exception as exc:
+            _provider_blocked_until["edge"] = (
+                time.monotonic() + _TTS_PROVIDER_COOLDOWN_SECONDS
+            )
+            logger.warning(
+                "edge-tts basarisiz (%ss cooldown), gTTS yedegine geciliyor: %s",
+                int(_TTS_PROVIDER_COOLDOWN_SECONDS),
+                exc,
+            )
+            audio_bytes = b""
 
     if len(audio_bytes) <= 800:
         from gtts import gTTS
