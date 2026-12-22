@@ -17,6 +17,7 @@ import type {
   CourseTierWordsResponse,
   CourseUnitsResponse,
   InboxResponse,
+  PracticeCompleteResponse,
   PracticeSentencesResponse,
   RegisterResponse,
   StudentGoalItem,
@@ -184,15 +185,23 @@ export const api = {
   },
   practice: {
     sentences(courseId: number, limit = 8, excludeIds?: number[]) {
-      const params = new URLSearchParams({
-        course_id: String(courseId),
-        limit: String(limit),
+      return request<PracticeSentencesResponse>('/api/practice/sentences', {
+        method: 'POST',
+        body: {
+          course_id: courseId,
+          limit,
+          exclude_ids: excludeIds ?? [],
+        },
       });
-      if (excludeIds && excludeIds.length > 0) {
-        const recent = excludeIds.slice(-200);
-        params.set('exclude_ids', recent.join(','));
-      }
-      return request<PracticeSentencesResponse>(`/api/practice/sentences?${params.toString()}`);
+    },
+    complete(courseId: number, completedSentenceIds: number[]) {
+      return request<PracticeCompleteResponse>('/api/practice/sentences/complete', {
+        method: 'POST',
+        body: {
+          course_id: courseId,
+          completed_sentence_ids: completedSentenceIds,
+        },
+      });
     },
   },
   messages: {

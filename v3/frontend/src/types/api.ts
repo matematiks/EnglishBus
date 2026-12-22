@@ -145,6 +145,15 @@ export interface SentenceCardItem {
   audio_en_url: string;
   audio_tr_url: string;
   is_sentence: boolean;
+  seen_count?: number;
+  card_type?: 'NEW' | 'REVIEW' | 'MASTERED';
+}
+
+export interface PracticeCompleteResponse {
+  status: string;
+  updated_count: number;
+  sentence_step: number;
+  mastered_count: number;
 }
 
 export interface PracticeSentencesResponse {
@@ -153,6 +162,9 @@ export interface PracticeSentencesResponse {
   word_count_used: number;
   unlocked_sentence_count?: number;
   total_sentence_count?: number;
+  seen_sentence_count?: number;
+  mastered_sentence_count?: number;
+  due_sentence_count?: number;
   sentences: SentenceCardItem[];
 }
 

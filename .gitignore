@@ -56,6 +56,7 @@ EnglishBus/
 !kurslar/**/*.text
 !kurslar/**/*.md
 tests/
+!v3/backend/tests/
 englishbus-settings/
 stitch_englishbus_dashboard (1)/
 photovv index.html/
@@ -75,3 +76,6 @@ admin.html
 teacher.html
 login.html
 iindex.html
+
+# Dynamic TTS cache
+v3/backend/cache/tts/*.mp3

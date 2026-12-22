@@ -8,8 +8,15 @@ from fastapi import HTTPException, status
 from sqlalchemy import and_, delete, exists, func, select
 from sqlalchemy.orm import Session
 
-from app.core.config import settings
-from app.models.entities import Course, Unit, UserCourseProgress, UserWordProgress, Word
+from app.core.config import settings, version_asset_url
+from app.models.entities import (
+    Course,
+    Unit,
+    UserCourseProgress,
+    UserSentenceProgress,
+    UserWordProgress,
+    Word,
+)
 from app.services.unit_service import (
     ensure_course_unlocked,
     is_user_admin,
@@ -59,9 +66,9 @@ def _serialize_card(word: Word, card_type: str, repetition_count: int, user_id: 
         "word_id": word.id,
         "english": word.english,
         "turkish": word.turkish,
-        "image_url": word.image_url,
-        "audio_en_url": word.audio_en_url,
-        "audio_tr_url": word.audio_tr_url,
+        "image_url": version_asset_url(word.image_url),
+        "audio_en_url": version_asset_url(word.audio_en_url),
+        "audio_tr_url": version_asset_url(word.audio_tr_url),
         "order_number": word.order_number,
         "repetition_count": repetition_count,
         "unit_id": word.unit_id,
@@ -475,6 +482,12 @@ def reset_course_progress(db: Session, user_id: int, course_id: int) -> None:
             delete(UserWordProgress).where(
                 UserWordProgress.user_id == user_id,
                 UserWordProgress.word_id.in_(course_word_ids),
+            )
+        )
+        db.execute(
+            delete(UserSentenceProgress).where(
+                UserSentenceProgress.user_id == user_id,
+                UserSentenceProgress.course_id == course_id,
             )
         )
         db.execute(

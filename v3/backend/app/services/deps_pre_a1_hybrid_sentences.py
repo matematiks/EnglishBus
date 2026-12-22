@@ -530,6 +530,47 @@ def _cap(s: str) -> str:
     return first + s[1:]
 
 
+_PALATAL_FRONT_EXCEPTIONS = {
+    "meşgul",
+    "saat",
+    "kalp",
+    "hayal",
+    "alkol",
+    "rol",
+    "gol",
+}
+
+
+def _tr_mi(phrase: str) -> str:
+    """Turkce soru eki (mı/mi/mu/mü) buyuk unlu uyumuna gore belirlenir."""
+    words = phrase.strip().split()
+    if not words:
+        return "mi"
+    last_word = (
+        words[-1]
+        .strip(".,?!;:\"'()")
+        .replace("İ", "i")
+        .replace("I", "ı")
+        .lower()
+    )
+    if last_word in _PALATAL_FRONT_EXCEPTIONS:
+        vowels = [c for c in last_word if c in "aeıioöuü"]
+        if vowels and vowels[-1] in ("o", "u", "ö", "ü"):
+            return "mü"
+        return "mi"
+    vowels = [c for c in last_word if c in "aeıioöuü"]
+    if not vowels:
+        return "mi"
+    last_v = vowels[-1]
+    if last_v in ("a", "ı"):
+        return "mı"
+    if last_v in ("e", "i"):
+        return "mi"
+    if last_v in ("o", "u"):
+        return "mu"
+    return "mü"
+
+
 def _add(out: list[tuple[str, str, str]], seen: set[str], en: str, tr: str, kw: str) -> None:
     en_c = en.strip()
     tr_c = tr.strip()
@@ -777,7 +818,7 @@ def build_deps_pre_a1_hybrid_sentences() -> list[tuple[str, str, str]]:
     for n in poss_items:
         _add(out, seen, f"This is my {n.en}.", f"Bu benim {n.tr_my}.", n.key_word)
         _add(out, seen, f"This is your {n.en}.", f"Bu senin {n.tr_your}.", n.key_word)
-        _add(out, seen, f"Is this your {n.en}?", f"Bu senin {n.tr_your} mı?", n.key_word)
+        _add(out, seen, f"Is this your {n.en}?", f"Bu senin {n.tr_your} {_tr_mi(n.tr_your)}?", n.key_word)
         _add(out, seen, f"That {n.en} is mine.", f"Şu {n.tr_nom} benimki.", "mine")
         _add(out, seen, f"This {n.en} is yours.", f"Bu {n.tr_nom} seninki.", "yours")
         _add(out, seen, f"That {n.en} is hers.", f"Şu {n.tr_nom} onunki.", "hers")
@@ -836,7 +877,7 @@ def build_deps_pre_a1_hybrid_sentences() -> list[tuple[str, str, str]]:
         ("a pen", "a pencil", "tükenmez kalem", "kurşun kalem", "pencil"),
     ]
     for a_en, b_en, a_tr, b_tr, kw in pairs_or:
-        _add(out, seen, f"Do you want {a_en} or {b_en}?", f"{_cap(a_tr)} mı {b_tr} mı istiyorsun?", kw)
+        _add(out, seen, f"Do you want {a_en} or {b_en}?", f"{_cap(a_tr)} {_tr_mi(a_tr)} {b_tr} {_tr_mi(b_tr)} istiyorsun?", kw)
         _add(out, seen, f"We have {a_en} and {b_en}.", f"{_cap(a_tr)} ve {b_tr} var.", kw)
 
     for n in NOUNS:
@@ -893,6 +934,220 @@ def build_deps_pre_a1_hybrid_sentences() -> list[tuple[str, str, str]]:
         ("My watch is black.", "Kol saatim siyah.", "watch"),
     ]
     for en, tr, kw in extra_natural:
+        _add(out, seen, en, tr, kw)
+
+    # 16. Katman 3: Unit 3-6 Ileri, Bilesik ve Uzun Pre-A1 Cumleleri
+    # 16A. Zitlik baglacli (but) bilesik cumleler
+    state_clauses_1 = [
+        ("I am tired today", "Bugün yorgunum", "today"),
+        ("I am tired now", "Şimdi yorgunum", "tired"),
+        ("I am busy today", "Bugün meşgulüm", "busy"),
+        ("I am busy now", "Şimdi meşgulüm", "busy"),
+        ("I am hungry now", "Şimdi açım", "hungry"),
+        ("I am hungry today", "Bugün açım", "hungry"),
+        ("I am sick today", "Bugün hastayım", "sick"),
+        ("I am sad today", "Bugün üzgünüm", "sad"),
+    ]
+    state_clauses_2 = [
+        ("I need to finish my work.", "işimi bitirmem gerekiyor.", "finish"),
+        ("I want to read a book at home.", "evde bir kitap okumak istiyorum.", "book"),
+        ("I want to walk in the park.", "parkta yürümek istiyorum.", "park"),
+        ("I can help my mother at home.", "evde anneme yardım edebilirim.", "help"),
+        ("I need to study for my class.", "dersim için çalışmam gerekiyor.", "study"),
+        ("I want to eat dinner with my family.", "ailemle akşam yemeği yemek istiyorum.", "dinner"),
+        ("I need to go to the market now.", "şimdi markete gitmem gerekiyor.", "market"),
+        ("I want to speak with my teacher.", "öğretmenimle konuşmak istiyorum.", "speak"),
+        ("I am happy to be here with you.", "seninle burada olduğum için mutluyum.", "happy"),
+        ("I feel well in the morning.", "sabah iyi hissediyorum.", "morning"),
+    ]
+    for en1, tr1, kw1 in state_clauses_1:
+        for en2, tr2, kw2 in state_clauses_2:
+            if "tired" in en1 and "finish" not in en2 and "walk" not in en2 and "read" not in en2 and "study" not in en2 and "help" not in en2 and "happy" not in en2:
+                continue
+            if "sick" in en1 and ("park" in en2 or "market" in en2 or "dinner" in en2 or "morning" in en2):
+                continue
+            if "hungry" in en1 and ("morning" in en2 or "park" in en2 or "teacher" in en2 or "study" in en2):
+                continue
+            _add(out, seen, f"{en1}, but {en2}", f"{tr1}, ama {tr2}", kw2)
+
+    pref_contrasts = [
+        ("I like tea in the morning", "Sabah çay severim", "my sister likes hot coffee", "kız kardeşim sıcak kahve sever", "morning"),
+        ("I like hot soup for dinner", "Akşam yemeğinde sıcak çorba severim", "my brother likes cold water", "erkek kardeşim soğuk su sever", "soup"),
+        ("I want bread and cheese now", "Şimdi ekmek ve peynir istiyorum", "my friend wants fruit and milk", "arkadaşım meyve ve süt istiyor", "cheese"),
+        ("I want to eat fish today", "Bugün balık yemek istiyorum", "my father wants chicken and rice", "babam tavuk ve pilav istiyor", "fish"),
+        ("I like meat and rice for dinner", "Akşam yemeğinde et ve pilav severim", "my mother likes soup and bread", "annem çorba ve ekmek sever", "meat"),
+        ("I drink hot tea in the evening", "Akşam sıcak çay içerim", "my friend drinks cold juice", "arkadaşım soğuk meyve suyu içer", "evening"),
+        ("I want to walk in the park", "Parkta yürümek istiyorum", "my brother wants to stay at home", "erkek kardeşim evde kalmak istiyor", "park"),
+        ("I need a new notebook for school", "Okul için yeni bir defter gerekiyor", "I do not have enough money", "yeterli param yok", "money"),
+        ("I want to buy this black watch", "Bu siyah kol saatini almak istiyorum", "I do not have money today", "bugün param yok", "watch"),
+        ("My house is small and old", "Evim küçük ve eski", "it is near the city park", "şehir parkının yakınında", "near"),
+        ("The market is near my school", "Market okulumun yakınında", "the hospital is far from here", "hastane buradan uzak", "from"),
+        ("This book is very long and hard", "Bu kitap çok uzun ve zor", "I want to read it again", "onu tekrar okumak istiyorum", "again"),
+        ("This word is easy for me", "Bu kelime benim için kolay", "that word is very hard", "şu kelime çok zor", "word"),
+        ("I can read this question fast", "Bu soruyu hızlı okuyabiliyorum", "I cannot find the right answer", "doğru cevabı bulamıyorum", "answer"),
+        ("I can hear the bus near my street", "Sokağımın yakınında otobüsü duyabiliyorum", "I cannot see it now", "şimdi onu göremiyorum", "hear"),
+        ("My mother can cook good chicken soup", "Annem güzel tavuk çorbası pişirebilir", "I cannot cook dinner well", "ben güzel akşam yemeği pişiremem", "cook"),
+        ("I can understand my teacher at school", "Okulda öğretmenimi anlayabiliyorum", "I cannot speak very fast now", "şimdi çok hızlı konuşamıyorum", "understand"),
+        ("I can buy bread at the shop", "Dükkandan ekmek alabiliyorum", "I cannot pay without money", "parasız ödeme yapamıyorum", "pay"),
+        ("I can open the door with my hand", "Kapıyı elimle açabiliyorum", "I cannot close the big window", "büyük pencereyi kapatamıyorum", "window"),
+        ("I can wake up fast in the morning", "Sabah hızlı uyanabiliyorum", "my sister likes to sleep more", "kız kardeşim daha fazla uyumayı sever", "wake up"),
+        ("I want to go to the city today", "Bugün şehre gitmek istiyorum", "I do not have free time now", "şimdi boş vaktim yok", "free"),
+        ("My father is busy in the afternoon", "Babam öğleden sonra meşgul", "he is free in the evening", "akşam boş", "afternoon"),
+    ]
+    for en1, tr1, en2, tr2, kw in pref_contrasts:
+        _add(out, seen, f"{en1}, but {en2}.", f"{tr1}, ama {tr2}.", kw)
+
+    # 16B. with + aile/arkadas + etkinlik + zaman (Unit 3-6)
+    companions = [
+        ("with my mother", "annemle", "mother"),
+        ("with my father", "babamla", "father"),
+        ("with my sister", "kız kardeşimle", "sister"),
+        ("with my brother", "erkek kardeşimle", "brother"),
+        ("with my friend", "arkadaşımla", "friend"),
+        ("with my family", "ailemle", "family"),
+    ]
+    group_activities = [
+        ("I walk in the park", "parkta yürüyorum", "park", ("today", "tomorrow", "in the morning", "in the afternoon", "in the evening")),
+        ("We walk in the park", "parkta yürüyoruz", "park", ("today", "tomorrow", "in the morning", "in the afternoon", "in the evening")),
+        ("I go to the market", "markete gidiyorum", "market", ("today", "tomorrow", "in the morning", "in the afternoon")),
+        ("I go to the shop", "dükkana gidiyorum", "shop", ("today", "tomorrow", "in the afternoon", "in the evening")),
+        ("I eat dinner in the kitchen", "mutfakta akşam yemeği yiyorum", "dinner", ("today", "tomorrow", "in the evening")),
+        ("I eat breakfast at home", "evde kahvaltı yapıyorum", "breakfast", ("today", "tomorrow", "in the morning")),
+        ("I study at school", "okulda ders çalışıyorum", "study", ("today", "tomorrow", "in the morning", "in the afternoon")),
+        ("I stay at home", "evde kalıyorum", "stay", ("today", "tomorrow", "in the evening", "at night")),
+        ("I go to the city", "şehre gidiyorum", "city", ("today", "tomorrow", "in the morning", "in the afternoon")),
+        ("I read a book in my room", "odamda kitap okuyorum", "read", ("in the afternoon", "in the evening", "at night")),
+    ]
+    time_tr_map = {
+        "today": ("today", "bugün"),
+        "tomorrow": ("tomorrow", "yarın"),
+        "in the morning": ("morning", "sabah"),
+        "in the afternoon": ("afternoon", "öğleden sonra"),
+        "in the evening": ("evening", "akşam"),
+        "at night": ("night", "gece"),
+    }
+    for comp_en, comp_tr, comp_kw in companions:
+        for act_en, act_tr, act_kw, allowed_times in group_activities:
+            # 'We walk with my family' yerine dogal 'I walk with my family'
+            if act_en.startswith("We ") and comp_kw == "family":
+                continue
+            for t_en in allowed_times:
+                t_kw, t_tr = time_tr_map[t_en]
+                if t_kw == "night" and act_kw in ("park", "market", "shop"):
+                    continue
+                _add(
+                    out,
+                    seen,
+                    f"{act_en} {comp_en} {t_en}.",
+                    f"{_cap(t_tr)} {comp_tr} {act_tr}.",
+                    t_kw,
+                )
+
+    # 16C. want to / need to + alisveris / amac (for + and, Unit 4-6)
+    shop_subjects = [
+        ("I want to buy", "almak istiyorum", "want"),
+        ("I need to buy", "almam gerekiyor", "need"),
+        ("We need to buy", "almamız gerekiyor", "buy"),
+        ("My mother wants to buy", "Annem almak istiyor", "mother"),
+        ("My father wants to buy", "Babam almak istiyor", "father"),
+    ]
+    shop_bundles = [
+        ("bread and milk", "ekmek ve süt", "for breakfast", "kahvaltı için", "at the market", "marketten", "breakfast"),
+        ("eggs and cheese", "yumurta ve peynir", "for breakfast", "kahvaltı için", "at the market", "marketten", "cheese"),
+        ("meat and rice", "et ve pilav", "for dinner", "akşam yemeği için", "at the market", "marketten", "rice"),
+        ("chicken and soup", "tavuk ve çorba", "for dinner", "akşam yemeği için", "at the shop", "dükkandan", "chicken"),
+        ("fish and bread", "balık ve ekmek", "for dinner", "akşam yemeği için", "at the market", "marketten", "fish"),
+        ("apples and bananas", "elma ve muz", "for my friend", "arkadaşım için", "at the market", "marketten", "banana"),
+        ("fruit and juice", "meyve ve meyve suyu", "for my family", "ailem için", "at the shop", "dükkandan", "juice"),
+        ("tea and sugar", "çay ve şeker", "for my mother", "annem için", "at the shop", "dükkandan", "sugar"),
+        ("soap and a towel", "sabun ve havlu", "for the bathroom", "banyo için", "at the market", "marketten", "towel"),
+        ("a notebook and a pen", "bir defter ve tükenmez kalem", "for school", "okul için", "at the shop", "dükkandan", "notebook"),
+        ("a pencil and an eraser", "bir kurşun kalem ve silgi", "for my class", "sınıfım için", "at the shop", "dükkandan", "eraser"),
+        ("a ruler and paper", "bir cetvel ve kağıt", "for the student", "öğrenci için", "at the shop", "dükkandan", "ruler"),
+    ]
+    shop_times = [
+        ("today", "bugün", "today"),
+        ("tomorrow", "yarın", "tomorrow"),
+        ("in the morning", "sabah", "morning"),
+        ("in the afternoon", "öğleden sonra", "afternoon"),
+    ]
+    for s_en, s_tr, _s_kw in shop_subjects:
+        for obj_en, obj_tr, purp_en, purp_tr, place_en, place_tr, kw in shop_bundles:
+            # Sadece 2 zaman sec ki cok fazla tekrara dusmeden cesitli kalsin
+            for t_en, t_tr, t_kw in shop_times[:2]:
+                if s_tr.startswith("Annem") or s_tr.startswith("Babam"):
+                    subj_word, verb_part = s_tr.split(" ", 1)
+                    tr_sent = f"{subj_word} {t_tr} {purp_tr} {place_tr} {obj_tr} {verb_part}."
+                else:
+                    tr_sent = f"{_cap(t_tr)} {purp_tr} {place_tr} {obj_tr} {s_tr}."
+                _add(
+                    out,
+                    seen,
+                    f"{s_en} {obj_en} {purp_en} {place_en} {t_en}.",
+                    tr_sent,
+                    t_kw if t_kw in ("today", "tomorrow") else kw,
+                )
+
+    # 16D. Unit 5-6 gunluk hayat, hikaye ve diyalog cumleleri (9-14 kelime)
+    long_unit_5_6: list[tuple[str, str, str]] = [
+        ("I wake up in the morning, wash my face, and eat breakfast.", "Sabah uyanıyorum, yüzümü yıkıyorum ve kahvaltı yapıyorum.", "wake up"),
+        ("We eat bread, cheese, and eggs with hot tea for breakfast today.", "Bugün kahvaltıda sıcak çayla ekmek, peynir ve yumurta yiyoruz.", "cheese"),
+        ("My mother cooks chicken, rice, and hot soup for dinner in the evening.", "Annem akşam yemeği için tavuk, pilav ve sıcak çorba pişiriyor.", "cook"),
+        ("Can you come to the park with my brother in the afternoon?", "Öğleden sonra erkek kardeşimle parka gelebilir misin?", "afternoon"),
+        ("Excuse me, I am new in this city and cannot find the hospital.", "Affedersiniz, bu şehirde yeniyim ve hastaneyi bulamıyorum.", "hospital"),
+        ("Sorry, I do not understand this word, can you say it again?", "Üzgünüm, bu kelimeyi anlamıyorum, tekrar söyleyebilir misin?", "understand"),
+        ("Please listen to the teacher, read the question, and write your answer.", "Lütfen öğretmeni dinle, soruyu oku ve cevabını yaz.", "question"),
+        ("I need to change my phone, but I do not have enough money.", "Telefonumu değiştirmem gerekiyor ama yeterli param yok.", "change"),
+        ("We leave home in the morning and walk fast to the school bus.", "Sabah evden ayrılıyoruz ve okul otobüsüne hızlı yürüyoruz.", "leave"),
+        ("The teacher says this question is easy, but I think it is hard.", "Öğretmen bu sorunun kolay olduğunu söylüyor ama bence zor.", "think"),
+        ("Can you show me the right road from the market to the park?", "Bana marketten parka giden doğru yolu gösterebilir misin?", "road"),
+        ("I want to call my friend now, but my phone is not here.", "Şimdi arkadaşımı aramak istiyorum ama telefonum burada değil.", "call"),
+        ("Turn on the computer in my room, please, I need to work now.", "Lütfen odamdaki bilgisayarı aç, şimdi çalışmam gerekiyor.", "turn on"),
+        ("Please turn off the computer and close the window in the evening.", "Lütfen akşam bilgisayarı kapat ve pencereyi kapa.", "turn off"),
+        ("I see a small dog and a white cat near the park door.", "Park kapısının yakınında küçük bir köpek ve beyaz bir kedi görüyorum.", "cat"),
+        ("There is a blue bird in the park, and I can hear it.", "Parkta mavi bir kuş var ve onu duyabiliyorum.", "bird"),
+        ("Wait for me near the school street, I am on the bus now.", "Okul sokağının yakınında beni bekle, şimdi otobüsteyim.", "street"),
+        ("My sister and I live in a clean house near the big park.", "Kız kardeşim ve ben büyük parkın yakınında temiz bir evde yaşıyoruz.", "park"),
+        ("I also want a glass of cold juice and some fruit today.", "Bugün ben de bir bardak soğuk meyve suyu ve biraz meyve istiyorum.", "also"),
+        ("Do you want hot tea, cold water, or orange juice in the afternoon?", "Öğleden sonra sıcak çay, soğuk su mu yoksa portakal suyu mu istiyorsun?", "juice"),
+        ("My head and my eye hurt today, and I need some medicine.", "Bugün başım ve gözüm ağrıyor ve biraz ilaca ihtiyacım var.", "medicine"),
+        ("The doctor is very busy at the hospital in the morning today.", "Doktor bugün sabah hastanede çok meşgul.", "doctor"),
+        ("We start our class in the morning and finish in the afternoon.", "Dersimize sabah başlıyoruz ve öğleden sonra bitiriyoruz.", "start"),
+        ("I try to speak with my friend in class, and I learn fast.", "Sınıfta arkadaşımla konuşmaya çalışıyorum ve hızlı öğreniyorum.", "try"),
+        ("We read the same book at school, but our answers are different.", "Okulda aynı kitabı okuyoruz ama cevaplarımız farklı.", "different"),
+        ("Tell me the same answer again, please, I cannot hear you well.", "Lütfen aynı cevabı bana tekrar söyle, seni iyi duyamıyorum.", "tell"),
+        ("Please ask the teacher your question now, she is free for you.", "Lütfen şimdi öğretmenine sorunu sor, senin için boş.", "ask"),
+        ("I know the right answer, and I want to tell the teacher.", "Doğru cevabı biliyorum ve öğretmene söylemek istiyorum.", "know"),
+        ("My father leaves work in the evening and takes the bus home.", "Babam akşam işten ayrılıyor ve otobüsle eve gidiyor.", "leave"),
+        ("We need to clean the kitchen table and wash the dirty plates.", "Mutfak masasını temizlememiz ve kirli tabakları yıkamamız gerekiyor.", "dirty"),
+        ("Put the clean spoon, fork, and knife on the table for dinner.", "Akşam yemeği için temiz kaşık, çatal ve bıçağı masaya koy.", "knife"),
+        ("My friend likes cold milk without sugar, but I want hot tea.", "Arkadaşım şekersiz soğuk sütü sever ama ben sıcak çay istiyorum.", "without"),
+        ("I cannot find my black watch in the park, can you help me?", "Siyah kol saatimi parkta bulamıyorum, bana yardım edebilir misin?", "watch"),
+        ("Hold my bag and my notebook, please, I need to wash my hands.", "Lütfen çantamı ve defterimi tut, ellerimi yıkamam gerekiyor.", "hold"),
+        ("Bring your blue pen, your ruler, and your eraser to class tomorrow.", "Yarın sınıfa mavi tükenmez kalemini, cetvelini ve silgini getir.", "bring"),
+        ("Can I use your phone to call my mother at home now?", "Şimdi evdeki annemi aramak için telefonunu kullanabilir miyim?", "phone"),
+        ("This bag is very old and dirty, but my new bag is clean.", "Bu çanta çok eski ve kirli ama yeni çantam temiz.", "clean"),
+        ("We eat lunch at school and talk with our teacher in the afternoon.", "Öğleden sonra okulda öğle yemeği yiyoruz ve öğretmenimizle konuşuyoruz.", "lunch"),
+        ("Our family stays at home at night and reads a good book.", "Ailemiz gece evde kalıyor ve güzel bir kitap okuyor.", "night"),
+        ("I stay in this big city for one year with my family.", "Ailemle bir yıl boyunca bu büyük şehirde kalıyorum.", "year"),
+        ("We have a free day tomorrow, and we want to walk far.", "Yarın boş günümüz var ve uzağa yürümek istiyoruz.", "tomorrow"),
+        ("Look up at the blue bird and look down at the small cat.", "Yukarıdaki mavi kuşa ve aşağıdaki küçük kediye bak.", "down"),
+        ("Show me your left hand and tell me where the pain is.", "Bana sol elini göster ve ağrının nerede olduğunu söyle.", "left"),
+        ("I feel well today, too, and I am ready to start work.", "Bugün ben de iyi hissediyorum ve işe başlamaya hazırım.", "ready"),
+        ("We need to pay for the fruit, bread, and milk at the market.", "Markette meyve, ekmek ve sütün parasını ödememiz gerekiyor.", "pay"),
+        ("How much money do you need for a new computer and phone?", "Yeni bir bilgisayar ve telefon için ne kadar paraya ihtiyacın var?", "computer"),
+        ("That yellow bus is very slow, but this green car is fast.", "Şu sarı otobüs çok yavaş ama bu yeşil araba hızlı.", "yellow"),
+        ("My brother wants to run in the park with his big dog.", "Erkek kardeşim büyük köpeğiyle parkta koşmak istiyor.", "dog"),
+        ("I can see three green apples and two yellow bananas on the table.", "Masanın üstünde üç yeşil elma ve iki sarı muz görebiliyorum.", "green"),
+        ("We have five boys, four girls, and one teacher in our class.", "Sınıfımızda beş erkek çocuk, dört kız çocuk ve bir öğretmen var.", "five"),
+        ("I need seven plates, eight glasses, and nine spoons for dinner today.", "Bugün akşam yemeği için yedi tabak, sekiz bardak ve dokuz kaşığa ihtiyacım var.", "seven"),
+        ("This month and this week are very busy for my big family.", "Bu ay ve bu hafta büyük ailem için çok meşgul.", "month"),
+        ("Goodbye, my friend, have a good afternoon and see you tomorrow morning.", "Hoşçakal arkadaşım, iyi öğleden sonralar ve yarın sabah görüşürüz.", "goodbye"),
+        ("Thank you for your help today, I can finish my work now.", "Bugünkü yardımın için teşekkür ederim, şimdi işimi bitirebilirim.", "thank you"),
+        ("Come to my room later, please, I want to show you my picture.", "Lütfen daha sonra odama gel, sana resmimi göstermek istiyorum.", "later"),
+        ("I am happy to speak with you today, and I understand you well.", "Bugün seninle konuştuğum için mutluyum ve seni iyi anlıyorum.", "speak"),
+    ]
+    for en, tr, kw in long_unit_5_6:
         _add(out, seen, en, tr, kw)
 
     return out

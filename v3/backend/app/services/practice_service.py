@@ -8,17 +8,19 @@ import re
 import tempfile
 import urllib.parse
 from collections import defaultdict
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Callable, Optional
 
-from sqlalchemy import select
+from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from app.core.config import settings
+from app.core.config import settings, version_asset_url
 from app.models.entities import (
     Sentence,
     TranslationCache,
     UserCourseProgress,
+    UserSentenceProgress,
     UserWordProgress,
     Word,
 )
@@ -234,6 +236,122 @@ def translate_with_cache(
 
 
 MIN_SENTENCE_REPETITION_COUNT = 5
+SENTENCE_MAX_REPS = 4
+SENTENCE_STEP_UNIT = 8
+SENTENCE_MASTERED_OFFSET = 1_000_000
+
+
+def complete_practice_sentences(
+    db: Session,
+    user_id: int,
+    course_id: int,
+    completed_sentence_ids: list[int],
+) -> dict:
+    """
+    Tamamlanan cumleleri sinirli Fibonacci araliklariyla (rep 1->+8, 2->+8, 3->+16, 4+->kalici)
+    atomik olarak kaydeder.
+    """
+    unique_ids = list(dict.fromkeys(sid for sid in completed_sentence_ids if sid > 0))
+    if not unique_ids:
+        return {
+            "status": "success",
+            "updated_count": 0,
+            "sentence_step": 0,
+            "mastered_count": 0,
+        }
+
+    valid_ids = [
+        sid
+        for sid in db.scalars(
+            select(Sentence.id).where(
+                Sentence.course_id == course_id,
+                Sentence.id.in_(unique_ids),
+            )
+        ).all()
+    ]
+    if not valid_ids:
+        return {
+            "status": "success",
+            "updated_count": 0,
+            "sentence_step": int(
+                db.scalar(
+                    select(func.coalesce(func.sum(UserSentenceProgress.seen_count), 0)).where(
+                        UserSentenceProgress.user_id == user_id,
+                        UserSentenceProgress.course_id == course_id,
+                    )
+                )
+                or 0
+            ),
+            "mastered_count": int(
+                db.scalar(
+                    select(func.count(UserSentenceProgress.sentence_id)).where(
+                        UserSentenceProgress.user_id == user_id,
+                        UserSentenceProgress.course_id == course_id,
+                        UserSentenceProgress.seen_count >= SENTENCE_MAX_REPS,
+                    )
+                )
+                or 0
+            ),
+        }
+
+    current_clock = int(
+        db.scalar(
+            select(func.coalesce(func.sum(UserSentenceProgress.seen_count), 0)).where(
+                UserSentenceProgress.user_id == user_id,
+                UserSentenceProgress.course_id == course_id,
+            )
+        )
+        or 0
+    )
+    new_clock = current_clock + len(valid_ids)
+    now = datetime.now(timezone.utc)
+
+    try:
+        for sid in valid_ids:
+            row = db.get(UserSentenceProgress, (user_id, sid))
+            if row is None:
+                seen_count = 1
+                next_step = new_clock + fibonacci(seen_count) * SENTENCE_STEP_UNIT
+                db.add(
+                    UserSentenceProgress(
+                        user_id=user_id,
+                        sentence_id=sid,
+                        course_id=course_id,
+                        seen_count=seen_count,
+                        next_review_step=next_step,
+                        last_seen_at=now,
+                    )
+                )
+            else:
+                seen_count = int(row.seen_count) + 1
+                row.seen_count = seen_count
+                row.last_seen_at = now
+                if seen_count < SENTENCE_MAX_REPS:
+                    row.next_review_step = new_clock + fibonacci(seen_count) * SENTENCE_STEP_UNIT
+                else:
+                    row.next_review_step = new_clock + SENTENCE_MASTERED_OFFSET
+
+        db.flush()
+        mastered_count = int(
+            db.scalar(
+                select(func.count(UserSentenceProgress.sentence_id)).where(
+                    UserSentenceProgress.user_id == user_id,
+                    UserSentenceProgress.course_id == course_id,
+                    UserSentenceProgress.seen_count >= SENTENCE_MAX_REPS,
+                )
+            )
+            or 0
+        )
+        db.commit()
+        return {
+            "status": "success",
+            "updated_count": len(valid_ids),
+            "sentence_step": new_clock,
+            "mastered_count": mastered_count,
+        }
+    except Exception:
+        db.rollback()
+        raise
 
 
 def compute_word_fibonacci_weight(rep: int, next_review_step: int, current_step: int) -> float:
@@ -370,6 +488,7 @@ def _resolve_valid_image_url(url: Optional[str]) -> Optional[str]:
         rel = path_only[len("/assets/"):]
         if not (settings.LEGACY_ASSETS_DIR / rel).is_file():
             return None
+        return version_asset_url(clean)
     return clean
 
 
@@ -472,12 +591,97 @@ def generate_practice_sentences(
             "sentences": [],
         }
 
-    excluded = exclude_ids or set()
-    pool = [s for s in unlocked if s.id not in excluded] if excluded else unlocked
-    if not pool:
-        pool = unlocked
+    progress_rows = list(
+        db.scalars(
+            select(UserSentenceProgress).where(
+                UserSentenceProgress.user_id == user_id,
+                UserSentenceProgress.course_id == course_id,
+            )
+        )
+    )
+    progress_map: dict[int, UserSentenceProgress] = {r.sentence_id: r for r in progress_rows}
+    sentence_step = sum(int(r.seen_count) for r in progress_rows)
 
-    chosen = _select_sentences_fibonacci(pool, req_map, word_stats, limit)
+    seen_sentence_count = 0
+    mastered_sentence_count = 0
+    due_sentence_count = 0
+    for s in unlocked:
+        pr = progress_map.get(s.id)
+        if pr is not None and pr.seen_count > 0:
+            seen_sentence_count += 1
+            if pr.seen_count >= SENTENCE_MAX_REPS:
+                mastered_sentence_count += 1
+            elif pr.next_review_step <= sentence_step:
+                due_sentence_count += 1
+
+    excluded = exclude_ids or set()
+    pool = [s for s in unlocked if s.id not in excluded] if excluded else list(unlocked)
+    if not pool:
+        pool = list(unlocked)
+
+    due_reviews: list[Sentence] = []
+    unseen: list[Sentence] = []
+    upcoming: list[Sentence] = []
+    mastered: list[Sentence] = []
+
+    for s in pool:
+        pr = progress_map.get(s.id)
+        seen_cnt = int(pr.seen_count) if pr is not None else 0
+        if seen_cnt == 0:
+            unseen.append(s)
+        elif seen_cnt >= SENTENCE_MAX_REPS:
+            mastered.append(s)
+        elif pr is not None and pr.next_review_step <= sentence_step:
+            due_reviews.append(s)
+        else:
+            upcoming.append(s)
+
+    upcoming.sort(
+        key=lambda s: (
+            progress_map[s.id].next_review_step,
+            progress_map[s.id].last_seen_at.timestamp() if progress_map[s.id].last_seen_at else 0.0,
+        )
+    )
+    mastered.sort(
+        key=lambda s: progress_map[s.id].last_seen_at.timestamp()
+        if progress_map[s.id].last_seen_at
+        else 0.0
+    )
+
+    chosen: list[Sentence] = []
+    chosen_ids: set[int] = set()
+
+    review_cap = min(len(due_reviews), min(3, max(1, (limit + 1) // 3)))
+    if review_cap > 0:
+        for s in _select_sentences_fibonacci(due_reviews, req_map, word_stats, review_cap):
+            if s.id not in chosen_ids:
+                chosen.append(s)
+                chosen_ids.add(s.id)
+
+    remaining = limit - len(chosen)
+    if remaining > 0 and unseen:
+        for s in _select_sentences_fibonacci(unseen, req_map, word_stats, remaining):
+            if s.id not in chosen_ids:
+                chosen.append(s)
+                chosen_ids.add(s.id)
+
+    if len(chosen) < limit:
+        for s in upcoming:
+            if len(chosen) >= limit:
+                break
+            if s.id not in chosen_ids:
+                chosen.append(s)
+                chosen_ids.add(s.id)
+
+    if len(chosen) < limit:
+        for s in mastered:
+            if len(chosen) >= limit:
+                break
+            if s.id not in chosen_ids:
+                chosen.append(s)
+                chosen_ids.add(s.id)
+
+    random.shuffle(chosen)
 
     # Kurstaki kelime gorsellerini tek sorguda haritala (diskte olmayan yerel /assets/ gorsellerini ele)
     word_images = dict(
@@ -508,8 +712,21 @@ def generate_practice_sentences(
                     image_url = image_map[clean_tok]
                     break
 
-        audio_en = s.audio_en_url or f"/api/audio/tts?lang=en&v=2&text={urllib.parse.quote(s.english)}"
-        audio_tr = s.audio_tr_url or f"/api/audio/tts?lang=tr&v=2&text={urllib.parse.quote(s.turkish)}"
+        audio_en = version_asset_url(
+            s.audio_en_url or f"/api/audio/tts?lang=en&text={urllib.parse.quote(s.english)}"
+        )
+        audio_tr = version_asset_url(
+            s.audio_tr_url or f"/api/audio/tts?lang=tr&text={urllib.parse.quote(s.turkish)}"
+        )
+
+        pr = progress_map.get(s.id)
+        seen_cnt = int(pr.seen_count) if pr is not None else 0
+        if seen_cnt == 0:
+            card_type = "NEW"
+        elif seen_cnt >= SENTENCE_MAX_REPS:
+            card_type = "MASTERED"
+        else:
+            card_type = "REVIEW"
 
         formatted.append(
             {
@@ -521,6 +738,8 @@ def generate_practice_sentences(
                 "audio_en_url": audio_en,
                 "audio_tr_url": audio_tr,
                 "is_sentence": True,
+                "seen_count": seen_cnt,
+                "card_type": card_type,
             }
         )
 
@@ -529,6 +748,9 @@ def generate_practice_sentences(
         "word_count_used": len(known_set),
         "unlocked_sentence_count": unlocked_count,
         "total_sentence_count": total_sentence_count,
+        "seen_sentence_count": seen_sentence_count,
+        "mastered_sentence_count": mastered_sentence_count,
+        "due_sentence_count": due_sentence_count,
         "sentences": formatted,
     }
 
@@ -555,19 +777,91 @@ def _synthesize_edge_tts_bytes(text: str, voice: str, rate: str) -> bytes:
         return pool.submit(lambda: asyncio.run(_run())).result()
 
 
+def _synthesize_elevenlabs_bytes(text: str, lang: str) -> bytes:
+    """ElevenLabs REST API ile MP3 ses byte'lari uretir."""
+    import json
+    import urllib.request
+
+    api_key = settings.ELEVENLABS_API_KEY
+    if not api_key:
+        raise ValueError("ELEVENLABS_API_KEY tanimli degil.")
+
+    voice_id = (
+        settings.ELEVENLABS_VOICE_ID_TR if lang == "tr" else settings.ELEVENLABS_VOICE_ID_EN
+    )
+    model_id = settings.ELEVENLABS_MODEL_ID
+    url = f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}?output_format=mp3_44100_128"
+    payload = {
+        "text": text,
+        "model_id": model_id,
+        "language_code": "tr" if lang == "tr" else "en",
+        "voice_settings": {
+            "stability": 0.60,
+            "similarity_boost": 0.75,
+        },
+    }
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={
+            "xi-api-key": api_key,
+            "Content-Type": "application/json",
+            "Accept": "audio/mpeg",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        return resp.read()
+
+
+def _write_cache_atomic(target_dir: Path, cache_file: Path, audio_bytes: bytes) -> None:
+    fd, tmp_name = tempfile.mkstemp(prefix=".tts_", suffix=".tmp", dir=str(target_dir))
+    try:
+        with os.fdopen(fd, "wb") as tmp_fp:
+            tmp_fp.write(audio_bytes)
+        os.replace(tmp_name, cache_file)
+    except Exception:
+        if os.path.exists(tmp_name):
+            os.unlink(tmp_name)
+        raise
+
+
 def get_or_create_tts_audio(
     text: str,
     lang: str,
     cache_dir: Optional[Path] = None,
 ) -> bytes:
     """
-    TTS ses dosyasini Azure Neural (edge-tts) ile uretir (hata durumunda gTTS yedegine duser),
-    diskte SHA-256 anahtariyla onbellekler ve MP3 byte'lari dondurur.
+    TTS ses dosyasini oncelikle ElevenLabs (tanimliysa), ardindan Azure Neural (edge-tts)
+    ve son olarak gTTS yedegi ile uretir; diskte SHA-256 anahtariyla onbellekler ve MP3 dondurur.
     """
     target_dir = cache_dir or settings.TTS_CACHE_DIR
     target_dir.mkdir(parents=True, exist_ok=True)
 
-    voice = "tr-TR-EmelNeural" if lang == "tr" else "en-GB-SoniaNeural"
+    if settings.ELEVENLABS_API_KEY:
+        el_voice_id = (
+            settings.ELEVENLABS_VOICE_ID_TR
+            if lang == "tr"
+            else settings.ELEVENLABS_VOICE_ID_EN
+        )
+        el_model = settings.ELEVENLABS_MODEL_ID
+        el_digest = hashlib.sha256(
+            f"el_v1:{el_model}:{el_voice_id}:{lang}:{text}".encode("utf-8")
+        ).hexdigest()[:24]
+        el_cache_file = target_dir / f"{lang}_el_{el_digest}.mp3"
+
+        if el_cache_file.exists() and el_cache_file.stat().st_size > 800:
+            return el_cache_file.read_bytes()
+
+        try:
+            el_bytes = _synthesize_elevenlabs_bytes(text, lang)
+            if len(el_bytes) > 800:
+                _write_cache_atomic(target_dir, el_cache_file, el_bytes)
+                return el_bytes
+        except Exception as exc:
+            logger.warning("ElevenLabs TTS basarisiz, fallback kullaniliyor: %s", exc)
+
+    voice = "tr-TR-EmelNeural" if lang == "tr" else "en-US-JennyNeural"
     rate = "-5%" if lang == "tr" else "+0%"
 
     digest = hashlib.sha256(f"edge_v2:{voice}:{rate}:{lang}:{text}".encode("utf-8")).hexdigest()[:24]
@@ -592,13 +886,5 @@ def get_or_create_tts_audio(
         tts.write_to_fp(buf)
         audio_bytes = buf.getvalue()
 
-    fd, tmp_name = tempfile.mkstemp(prefix=".tts_", suffix=".tmp", dir=str(target_dir))
-    try:
-        with os.fdopen(fd, "wb") as tmp_fp:
-            tmp_fp.write(audio_bytes)
-        os.replace(tmp_name, cache_file)
-    except Exception:
-        if os.path.exists(tmp_name):
-            os.unlink(tmp_name)
-        raise
+    _write_cache_atomic(target_dir, cache_file, audio_bytes)
     return audio_bytes

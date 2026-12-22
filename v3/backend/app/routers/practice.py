@@ -8,8 +8,17 @@ from sqlalchemy.orm import Session
 from app.core.database import get_db
 from app.core.security import get_current_user
 from app.models.entities import User
-from app.schemas.practice import PracticeResponse
-from app.services.practice_service import generate_practice_sentences, get_or_create_tts_audio
+from app.schemas.practice import (
+    PracticeCompleteRequest,
+    PracticeCompleteResponse,
+    PracticeResponse,
+    PracticeSentencesRequest,
+)
+from app.services.practice_service import (
+    complete_practice_sentences,
+    generate_practice_sentences,
+    get_or_create_tts_audio,
+)
 from app.services.unit_service import ensure_course_unlocked
 
 router = APIRouter(tags=["practice"])
@@ -49,6 +58,40 @@ def get_practice_sentences(
         course_id=course_id,
         limit=limit,
         exclude_ids=parsed_exclude_ids or None,
+    )
+
+
+@router.post("/api/practice/sentences", response_model=PracticeResponse)
+def post_practice_sentences(
+    payload: PracticeSentencesRequest,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+) -> dict:
+    """Genis exclude_ids listesini (200 siniri olmadan) POST govdesiyle kabul eden cumle pratigi ucu."""
+    ensure_course_unlocked(db, current_user.id, payload.course_id)
+    parsed_exclude_ids = {i for i in payload.exclude_ids if i > 0}
+    return generate_practice_sentences(
+        db=db,
+        user_id=current_user.id,
+        course_id=payload.course_id,
+        limit=payload.limit,
+        exclude_ids=parsed_exclude_ids or None,
+    )
+
+
+@router.post("/api/practice/sentences/complete", response_model=PracticeCompleteResponse)
+def post_complete_practice_sentences(
+    payload: PracticeCompleteRequest,
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+) -> dict:
+    """Tamamlanan cumleleri sinirli Fibonacci tekrar planiyla veritabanina kaydeder."""
+    ensure_course_unlocked(db, current_user.id, payload.course_id)
+    return complete_practice_sentences(
+        db=db,
+        user_id=current_user.id,
+        course_id=payload.course_id,
+        completed_sentence_ids=payload.completed_sentence_ids,
     )
 
 

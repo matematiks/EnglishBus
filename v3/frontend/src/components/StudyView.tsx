@@ -94,13 +94,41 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
   const [tourSeenCount, setTourSeenCount] = useState(0);
 
   const completedInStepRef = useRef<number[]>([]);
+  const completedSentencesInBatchRef = useRef<number[]>([]);
   const seenSentenceIdsRef = useRef<Set<number>>(new Set());
   const lastSentenceIdRef = useRef<number | null>(null);
   const revealTimerRef = useRef<number | null>(null);
   const lastCelebratedDailyRef = useRef<number>(0);
   const celebrationTimerRef = useRef<number | null>(null);
+  const loadSeqRef = useRef<number>(0);
+  const isRevealedRef = useRef<boolean>(false);
+  const submittingRef = useRef<boolean>(false);
+
+  const flushCompletedSentences = useCallback(() => {
+    if (mode !== 'sentences' || completedSentencesInBatchRef.current.length === 0) {
+      return;
+    }
+    const batch = [...completedSentencesInBatchRef.current];
+    completedSentencesInBatchRef.current = [];
+    void api.practice.complete(courseId, batch).catch(() => {});
+  }, [mode, courseId]);
+
+  const handleBack = useCallback(() => {
+    flushCompletedSentences();
+    onBack();
+  }, [flushCompletedSentences, onBack]);
 
   const audioSpeed = userSettings.audio_speed || 1.0;
+
+  const setRevealed = useCallback((next: boolean) => {
+    isRevealedRef.current = next;
+    setIsRevealed(next);
+  }, []);
+
+  const setSubmittingState = useCallback((next: boolean) => {
+    submittingRef.current = next;
+    setSubmitting(next);
+  }, []);
 
   const triggerCelebration = useCallback((msg: string) => {
     setCelebrationMsg(msg);
@@ -121,34 +149,45 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
 
   const loadBatch = useCallback(
     async (isInitial: boolean, overrideExcludeIds?: number[]) => {
+      const reqId = ++loadSeqRef.current;
       if (isInitial) {
         setInitialLoading(true);
         seenSentenceIdsRef.current.clear();
         lastSentenceIdRef.current = null;
         setTourSeenCount(0);
+        setEmptyMessage(null);
+        setSubmitError(null);
+        clearRevealTimer();
+        setRevealed(false);
+        setBrokenImage(false);
+        setCardIndex(0);
+        completedInStepRef.current = [];
+        completedSentencesInBatchRef.current = [];
+      } else {
+        setSubmitError(null);
+        clearRevealTimer();
       }
-      setEmptyMessage(null);
-      setSubmitError(null);
-      clearRevealTimer();
-      setIsRevealed(false);
-      setBrokenImage(false);
-      setCardIndex(0);
-      completedInStepRef.current = [];
 
       try {
         if (mode === 'words') {
           const res = await api.study.start(courseId, unitId);
+          if (reqId !== loadSeqRef.current) return;
+          completedInStepRef.current = [];
+          setEmptyMessage(
+            res.items.length === 0 ? 'Bu durakta çalışılacak kelime bulunamadı.' : null,
+          );
           setCurrentStep(res.current_step);
           setActiveUnitId(res.active_unit_id ?? unitId);
           setUnitProgress(res.unit_progress);
           setWordCards(res.items);
+          setCardIndex(0);
+          setRevealed(false);
+          setBrokenImage(false);
           setBatchVersion((v) => v + 1);
-          if (res.items.length === 0) {
-            setEmptyMessage('Bu durakta çalışılacak kelime bulunamadı.');
-          }
         } else {
           const excludeIds = overrideExcludeIds ?? Array.from(seenSentenceIdsRef.current);
           const res = await api.practice.sentences(courseId, 8, excludeIds);
+          if (reqId !== loadSeqRef.current) return;
           setSentencePoolInfo(
             typeof res.unlocked_sentence_count === 'number'
               ? {
@@ -157,41 +196,51 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
                 }
               : null,
           );
+          if (isInitial && typeof res.seen_sentence_count === 'number') {
+            setTourSeenCount(res.seen_sentence_count);
+          }
+          setCardIndex(0);
+          setRevealed(false);
+          setBrokenImage(false);
           if (res.status === 'insufficient_vocabulary' || res.sentences.length === 0) {
             setSentenceCards([]);
             setEmptyMessage(
               res.message || 'Cümle kurabilmek için önce birkaç kelime çalışmalısınız.',
             );
           } else {
+            setEmptyMessage(null);
             setSentenceCards(res.sentences);
             setBatchVersion((v) => v + 1);
           }
         }
       } catch (err) {
+        if (reqId !== loadSeqRef.current) return;
         if (err instanceof ApiError) {
           setEmptyMessage(err.message);
         } else {
           setEmptyMessage('Oturum başlatılamadı.');
         }
       } finally {
-        if (isInitial) {
+        if (isInitial && reqId === loadSeqRef.current) {
           setInitialLoading(false);
         }
       }
     },
-    [courseId, unitId, mode, clearRevealTimer],
+    [courseId, unitId, mode, clearRevealTimer, setRevealed],
   );
 
   useEffect(() => {
     void loadBatch(true);
     return () => {
+      loadSeqRef.current += 1;
+      flushCompletedSentences();
       clearRevealTimer();
       if (celebrationTimerRef.current !== null) {
         window.clearTimeout(celebrationTimerRef.current);
       }
       stopAudio();
     };
-  }, [loadBatch, clearRevealTimer]);
+  }, [loadBatch, clearRevealTimer, flushCompletedSentences]);
 
   const activeListLength = mode === 'words' ? wordCards.length : sentenceCards.length;
   const activeWordCard = mode === 'words' ? wordCards[cardIndex] : null;
@@ -229,8 +278,8 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
   ]);
 
   const revealAnswer = useCallback(() => {
-    if (initialLoading || submitting || emptyMessage || isRevealed) return;
-    setIsRevealed(true);
+    if (initialLoading || submittingRef.current || emptyMessage || isRevealedRef.current) return;
+    setRevealed(true);
     clearRevealTimer();
     if (userSettings.auto_play) {
       revealTimerRef.current = window.setTimeout(() => {
@@ -239,9 +288,8 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
     }
   }, [
     initialLoading,
-    submitting,
     emptyMessage,
-    isRevealed,
+    setRevealed,
     clearRevealTimer,
     activeTrAudio,
     turkishText,
@@ -250,7 +298,8 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
   ]);
 
   const submitWordsCompletion = useCallback(async () => {
-    setSubmitting(true);
+    if (submittingRef.current) return;
+    setSubmittingState(true);
     setSubmitError(null);
     try {
       const res = await api.study.complete(
@@ -278,12 +327,20 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
         err instanceof Error ? err.message : 'İlerleme kaydedilirken hata oluştu.',
       );
     } finally {
-      setSubmitting(false);
+      setSubmittingState(false);
     }
-  }, [courseId, currentStep, unitId, userSettings.daily_goal, triggerCelebration, loadBatch]);
+  }, [
+    courseId,
+    currentStep,
+    unitId,
+    userSettings.daily_goal,
+    triggerCelebration,
+    loadBatch,
+    setSubmittingState,
+  ]);
 
   const handleComplete = useCallback(async () => {
-    if (initialLoading || submitting || emptyMessage || !isRevealed) return;
+    if (initialLoading || submittingRef.current || emptyMessage || !isRevealedRef.current) return;
     clearRevealTimer();
 
     if (mode === 'words' && activeWordCard) {
@@ -304,7 +361,7 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
 
       if (cardIndex + 1 < wordCards.length) {
         setBrokenImage(false);
-        setIsRevealed(false);
+        setRevealed(false);
         setCardIndex((prev) => prev + 1);
         return;
       }
@@ -314,18 +371,36 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
       if (activeSentenceCard && typeof activeSentenceCard.id === 'number') {
         seenSentenceIdsRef.current.add(activeSentenceCard.id);
         lastSentenceIdRef.current = activeSentenceCard.id;
-        setTourSeenCount(seenSentenceIdsRef.current.size);
+        if (!completedSentencesInBatchRef.current.includes(activeSentenceCard.id)) {
+          completedSentencesInBatchRef.current.push(activeSentenceCard.id);
+        }
+        const isNewSentence =
+          activeSentenceCard.card_type === 'NEW' ||
+          (activeSentenceCard.card_type === undefined &&
+            (activeSentenceCard.seen_count ?? 0) === 0);
+        if (isNewSentence) {
+          setTourSeenCount((prev) => prev + 1);
+        }
       }
 
       if (cardIndex + 1 < sentenceCards.length) {
         setBrokenImage(false);
-        setIsRevealed(false);
+        setRevealed(false);
         setCardIndex((prev) => prev + 1);
         return;
       }
 
-      setSubmitting(true);
+      setSubmittingState(true);
       try {
+        if (completedSentencesInBatchRef.current.length > 0) {
+          const batchToSave = [...completedSentencesInBatchRef.current];
+          completedSentencesInBatchRef.current = [];
+          try {
+            await api.practice.complete(courseId, batchToSave);
+          } catch {
+            // Transient save error should not block advancing to the next batch
+          }
+        }
         const unlocked = sentencePoolInfo?.unlocked ?? 0;
         if (unlocked > 0 && seenSentenceIdsRef.current.size >= unlocked) {
           triggerCelebration(
@@ -337,21 +412,19 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
               : [];
           await loadBatch(false, avoidImmediate);
           seenSentenceIdsRef.current.clear();
-          setTourSeenCount(0);
         } else {
           await loadBatch(false, Array.from(seenSentenceIdsRef.current));
         }
       } finally {
-        setSubmitting(false);
+        setSubmittingState(false);
       }
     }
   }, [
     initialLoading,
-    submitting,
     emptyMessage,
-    isRevealed,
     clearRevealTimer,
     mode,
+    courseId,
     activeWordCard,
     activeSentenceCard,
     unitProgress,
@@ -363,6 +436,8 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
     submitWordsCompletion,
     triggerCelebration,
     loadBatch,
+    setRevealed,
+    setSubmittingState,
   ]);
 
   useEffect(() => {
@@ -373,12 +448,14 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
       }
       if (e.code === 'Space') {
         e.preventDefault();
-        if (!isRevealed) revealAnswer();
+        if (e.repeat) return;
+        if (!isRevealedRef.current) revealAnswer();
       } else if (e.code === 'Enter') {
         e.preventDefault();
+        if (e.repeat) return;
         if (submitError) {
           void submitWordsCompletion();
-        } else if (isRevealed) {
+        } else if (isRevealedRef.current) {
           void handleComplete();
         } else {
           revealAnswer();
@@ -388,7 +465,7 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
           playActiveFaceAudio();
         }
       } else if (e.code === 'Escape') {
-        onBack();
+        handleBack();
       }
     }
     window.addEventListener('keydown', onKeyDown);
@@ -399,28 +476,22 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
     submitWordsCompletion,
     submitError,
     playActiveFaceAudio,
-    isRevealed,
     initialLoading,
     emptyMessage,
-    onBack,
+    handleBack,
   ]);
 
   const unlockedCount = sentencePoolInfo?.unlocked ?? activeListLength;
-  const useFullTourMeter = mode === 'sentences' && unlockedCount > 0 && unlockedCount <= 20;
   const totalMetric =
     mode === 'words'
       ? unitProgress?.total || Math.max(activeListLength, 1)
-      : useFullTourMeter
-        ? unlockedCount
-        : Math.max(activeListLength, 1);
+      : Math.max(unlockedCount, 1);
   const currentMetric =
     mode === 'words'
       ? unitProgress
         ? unitProgress.seen
         : Math.min(cardIndex + 1, totalMetric)
-      : useFullTourMeter
-        ? Math.min(tourSeenCount + 1, unlockedCount)
-        : Math.min(cardIndex + 1, totalMetric);
+      : Math.min(tourSeenCount + 1, totalMetric);
   const progressPct = Math.min(100, Math.round((currentMetric / totalMetric) * 100));
   const busOffsetPct = Math.min(96, Math.max(4, progressPct));
   const activeDisplayText = isRevealed ? turkishText : englishText;
@@ -452,7 +523,7 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
           <button
             type="button"
             data-nav-back="true"
-            onClick={onBack}
+            onClick={handleBack}
             className="text-[var(--ink-muted)] hover:text-[var(--ink)] p-0.5 -ml-0.5 cursor-pointer self-start inline-flex items-center"
             aria-label="Haritaya dön"
           >
@@ -479,10 +550,8 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
               {mode === 'words' && !initialLoading && !emptyMessage && activeListLength > 0
                 ? ` · ${cardIndex + 1}/${activeListLength}`
                 : ''}
-              {mode === 'sentences' && sentencePoolInfo
-                ? useFullTourMeter
-                  ? ` · ${sentencePoolInfo.unlocked} cümle açık`
-                  : ` · ${tourSeenCount}/${sentencePoolInfo.unlocked} cümle`
+              {mode === 'sentences' && !initialLoading && !emptyMessage && unlockedCount > 0
+                ? ' cümle'
                 : ''}
             </span>
           </div>
@@ -521,6 +590,7 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
               >
                 {activeImageUrl && !brokenImage ? (
                   <img
+                    key={`${batchVersion}-${cardIndex}-${activeImageUrl}`}
                     src={activeImageUrl}
                     alt={englishText}
                     className="w-full h-full max-w-full max-h-full object-contain rounded-xl"

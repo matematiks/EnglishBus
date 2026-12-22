@@ -8,6 +8,7 @@ from fastapi import HTTPException, status
 from sqlalchemy import and_, case, func, select
 from sqlalchemy.orm import Session
 
+from app.core.config import version_asset_url
 from app.models.entities import Course, Unit, User, UserCourseProgress, UserWordProgress, Word
 
 logger = logging.getLogger(__name__)
@@ -439,8 +440,8 @@ def get_words_by_tier(db: Session, user_id: int, course_id: int, tier: str) -> l
             "stop_label": r.stop_label or f"Stop {r.unit_order_number:02d}",
             "repetition_count": int(r.repetition_count),
             "next_review_step": int(r.next_review_step),
-            "audio_en_url": r.audio_en_url,
-            "audio_tr_url": r.audio_tr_url,
+            "audio_en_url": version_asset_url(r.audio_en_url),
+            "audio_tr_url": version_asset_url(r.audio_tr_url),
         }
         for r in rows
     ]

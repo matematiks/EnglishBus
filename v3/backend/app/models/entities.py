@@ -276,3 +276,25 @@ class Sentence(Base):
     order_number: Mapped[int] = mapped_column(Integer, default=1, nullable=False)
 
     course: Mapped["Course"] = relationship("Course", back_populates="sentences")
+
+
+class UserSentenceProgress(Base):
+    __tablename__ = "user_sentence_progress"
+    __table_args__ = (
+        Index("ix_usp_user_course_next", "user_id", "course_id", "next_review_step"),
+    )
+
+    user_id: Mapped[int] = mapped_column(
+        Integer, ForeignKey("users.id", ondelete="CASCADE"), primary_key=True
+    )
+    sentence_id: Mapped[int] = mapped_column(
+        Integer, ForeignKey("sentences.id", ondelete="CASCADE"), primary_key=True
+    )
+    course_id: Mapped[int] = mapped_column(
+        Integer, ForeignKey("courses.id", ondelete="CASCADE"), nullable=False, index=True
+    )
+    seen_count: Mapped[int] = mapped_column(Integer, default=0, nullable=False)
+    next_review_step: Mapped[int] = mapped_column(Integer, default=0, nullable=False)
+    last_seen_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=utcnow, nullable=False
+    )
