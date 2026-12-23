@@ -126,14 +126,14 @@ export function SettingsSheet({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50"
+      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-black/50"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
       aria-label="Ayarlar"
     >
       <div
-        className="w-full max-w-[440px] surface-card p-5 space-y-4 max-h-[88vh] overflow-y-auto"
+        className="w-full max-w-[440px] surface-card p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] rounded-t-2xl sm:rounded-2xl space-y-4 max-h-[90dvh] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Başlık & Avatar */}
@@ -291,7 +291,7 @@ export function SettingsSheet({
 
           <div className="space-y-1">
             <div className="flex justify-between text-xs">
-              <span className="font-semibold">Ses Hızı</span>
+              <span className="font-semibold">Kelime Ses Hızı</span>
               <span className="font-mono-num text-[var(--ink-muted)]">
                 {settings.audio_speed.toFixed(2)}x
               </span>
@@ -304,6 +304,24 @@ export function SettingsSheet({
               value={settings.audio_speed}
               onChange={(e) => onUpdateSettings({ audio_speed: Number(e.target.value) })}
               className="w-full accent-[var(--accent)] cursor-pointer"
+            />
+          </div>
+
+          <div className="space-y-1">
+            <div className="flex justify-between text-xs">
+              <span className="font-semibold">Cümle Ses Hızı</span>
+              <span className="font-mono-num text-[var(--ink-muted)]">
+                {(settings.sentence_audio_speed ?? 1.0).toFixed(2)}x
+              </span>
+            </div>
+            <input
+              type="range"
+              min="0.75"
+              max="1.25"
+              step="0.05"
+              value={settings.sentence_audio_speed ?? 1.0}
+              onChange={(e) => onUpdateSettings({ sentence_audio_speed: Number(e.target.value) })}
+              className="w-full accent-[var(--park)] cursor-pointer"
             />
           </div>
 

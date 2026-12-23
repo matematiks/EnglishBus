@@ -508,3 +508,34 @@ def test_practice_complete_endpoint_and_course_reset_clears_sentences(db_session
         .count()
         == 0
     )
+
+
+def test_sentence_audio_speed_setting_persists_and_validates(db_session):
+    user, _course, _unit, _words = _seed_user_course(db_session)
+
+    app.dependency_overrides[get_db] = lambda: db_session
+    app.dependency_overrides[get_current_user] = lambda: user
+    try:
+        client = TestClient(app)
+        g0 = client.get("/api/user/settings")
+        assert g0.status_code == 200
+        assert g0.json()["audio_speed"] == 1.0
+        assert g0.json()["sentence_audio_speed"] == 1.0
+
+        p1 = client.patch(
+            "/api/user/settings",
+            json={"audio_speed": 1.1, "sentence_audio_speed": 0.85},
+        )
+        assert p1.status_code == 200
+        assert p1.json()["audio_speed"] == 1.1
+        assert p1.json()["sentence_audio_speed"] == 0.85
+
+        g1 = client.get("/api/user/settings")
+        assert g1.status_code == 200
+        assert g1.json()["sentence_audio_speed"] == 0.85
+
+        # Out-of-range rejected by schema validation
+        p_bad = client.patch("/api/user/settings", json={"sentence_audio_speed": 2.0})
+        assert p_bad.status_code == 422
+    finally:
+        app.dependency_overrides.clear()

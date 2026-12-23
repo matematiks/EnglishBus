@@ -18,6 +18,7 @@ const DEFAULT_USER_SETTINGS: UserSettings = {
   auto_play: true,
   show_images: true,
   audio_speed: 1.0,
+  sentence_audio_speed: 1.0,
   daily_goal: 10,
   avatar: '🚌',
   active_course_id: null,

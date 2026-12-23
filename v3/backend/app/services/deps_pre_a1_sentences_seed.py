@@ -39,7 +39,7 @@ DEPS_PRE_A1_SENTENCES_POOL: list[tuple[str, str, str]] = [
     ("I have food.", "Yiyeceğim var.", "food"),
     ("You have water.", "Senin suyun var.", "water"),
     ("Hello, I want water.", "Merhaba, su istiyorum.", "hello"),
-    ("Hi, you have food.", "Selam, yiyeceğin var.", "hi"),
+    ("Hi, I want food.", "Selam, yiyecek istiyorum.", "hi"),
     ("Yes, I have water.", "Evet, suyum var.", "yes"),
     ("No, I have food.", "Hayır, yiyeceğim var.", "no"),
     ("Give me water.", "Bana su ver.", "give"),

@@ -58,7 +58,7 @@ DEPS_COURSES: list[CourseSpec] = [
 ]
 
 SPECIAL_TR_TTS: dict[str, str] = {
-    "i am": "ben im",
+    "i am": "ben",
     "you are": "sen sin",
     "he is": "o dur",
     "she is": "o dur",

@@ -118,7 +118,10 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
     onBack();
   }, [flushCompletedSentences, onBack]);
 
-  const audioSpeed = userSettings.audio_speed || 1.0;
+  const audioSpeed =
+    mode === 'sentences'
+      ? userSettings.sentence_audio_speed || userSettings.audio_speed || 1.0
+      : userSettings.audio_speed || 1.0;
 
   const setRevealed = useCallback((next: boolean) => {
     isRevealedRef.current = next;
@@ -497,10 +500,10 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
   const activeDisplayText = isRevealed ? turkishText : englishText;
   const sentenceHeadingClass =
     activeDisplayText.length > 44
-      ? 'text-base md:text-lg'
+      ? 'text-lg md:text-xl'
       : activeDisplayText.length > 26
-        ? 'text-lg md:text-xl'
-        : 'text-xl md:text-2xl';
+        ? 'text-xl md:text-2xl'
+        : 'text-2xl md:text-3xl';
 
   return (
     <div className="study-viewport fixed inset-0 flex flex-col items-center justify-between overflow-hidden">
@@ -524,7 +527,7 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
             type="button"
             data-nav-back="true"
             onClick={handleBack}
-            className="text-[var(--ink-muted)] hover:text-[var(--ink)] p-0.5 -ml-0.5 cursor-pointer self-start inline-flex items-center"
+            className="text-[var(--ink-muted)] hover:text-[var(--ink)] p-2 -ml-2 cursor-pointer self-start inline-flex items-center"
             aria-label="Haritaya dön"
           >
             <ArrowLeft className="w-5 h-5" />
@@ -580,12 +583,12 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
         ) : (
           <div
             style={{ width: 'var(--card-w)', height: 'var(--card-h)' }}
-            className="study-ticket-card rounded-[1.25rem] p-5 flex flex-col justify-between shrink-0 overflow-hidden"
+            className="study-ticket-card rounded-[1.25rem] p-4 sm:p-5 flex flex-col justify-between shrink-0 overflow-hidden"
           >
-            {/* Görsel Alanı: Ön yüzde İngilizce, arka yüzde (cevap açıkken) Türkçe ses çalar */}
+            {/* Görsel Alanı: İç içe iki çerçeve, 1:1 kare ve dört kenarda eşit boşluk */}
             {userSettings.show_images ? (
               <div
-                className="flex-1 min-h-0 w-full flex items-center justify-center rounded-xl bg-[var(--bg-paper)] border border-[var(--line)] overflow-hidden p-4 cursor-pointer"
+                className="aspect-square w-full shrink-0 flex items-center justify-center rounded-xl bg-[var(--bg-paper)] border border-[var(--line)] overflow-hidden p-3 sm:p-4 cursor-pointer"
                 onClick={playActiveFaceAudio}
               >
                 {activeImageUrl && !brokenImage ? (
@@ -593,7 +596,7 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
                     key={`${batchVersion}-${cardIndex}-${activeImageUrl}`}
                     src={activeImageUrl}
                     alt={englishText}
-                    className="w-full h-full max-w-full max-h-full object-contain rounded-xl"
+                    className="w-full h-full object-contain rounded-lg block"
                     onError={() => setBrokenImage(true)}
                   />
                 ) : (
@@ -602,7 +605,7 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
               </div>
             ) : (
               <div
-                className="flex-1 min-h-0 w-full flex flex-col items-center justify-center rounded-xl bg-[var(--bg-paper)] border border-dashed border-[var(--line-strong)] p-4 cursor-pointer text-center gap-2"
+                className="aspect-square w-full shrink-0 flex flex-col items-center justify-center rounded-xl bg-[var(--bg-paper)] border border-dashed border-[var(--line-strong)] p-4 cursor-pointer text-center gap-2"
                 onClick={playActiveFaceAudio}
               >
                 <Volume2 className="w-7 h-7 text-[var(--ink-muted)]" />
@@ -613,13 +616,13 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
             )}
 
             {/* Kesikli Bilet Ayırıcısı + Metin & Aksiyon */}
-            <div className="mt-4 pt-3.5 border-t border-dashed border-[var(--line-strong)] flex flex-col gap-3 shrink-0">
+            <div className="mt-4 pt-4 border-t border-dashed border-[var(--line-strong)] flex-1 min-h-0 flex flex-col justify-between gap-3">
               <div
-                className="text-center cursor-pointer flex flex-col items-center justify-center gap-1 min-h-[4.25rem]"
+                className="text-center cursor-pointer flex-1 flex flex-col items-center justify-center gap-1.5"
                 onClick={playActiveFaceAudio}
               >
                 <p
-                  className={`text-xs font-bold text-[var(--ink-muted)] transition-opacity duration-200 min-h-[1rem] line-clamp-2 break-words ${
+                  className={`text-sm font-bold text-[var(--ink-muted)] transition-opacity duration-200 min-h-[1.25rem] line-clamp-2 break-words ${
                     mode === 'words'
                       ? 'uppercase tracking-[0.18em]'
                       : 'normal-case tracking-normal'
@@ -637,8 +640,8 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
                   className={`animate-text-swap font-extrabold tracking-tight leading-snug break-words max-w-full ${
                     mode === 'words'
                       ? isRevealed
-                        ? 'text-3xl'
-                        : 'text-3xl md:text-4xl'
+                        ? 'text-3xl md:text-4xl'
+                        : 'text-4xl md:text-5xl'
                       : sentenceHeadingClass
                   }`}
                   style={{ color: isRevealed ? 'var(--accent)' : 'var(--ink)' }}
@@ -695,7 +698,8 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
       {/* 3. ALT KISAYOL İPUCU (3.5dvh) */}
       <div className="h-[3.5dvh] flex items-center justify-center px-2">
         <span className="text-[10px] font-mono-num text-[var(--ink-muted)] opacity-75">
-          Space/Enter: Göster·Tamamla · R: Ses · Esc: Harita
+          <span className="sm:hidden">Görsele dokun: Sesi tekrar dinle</span>
+          <span className="hidden sm:inline">Space/Enter: Göster·Tamamla · R: Ses · Esc: Harita</span>
         </span>
       </div>
     </div>

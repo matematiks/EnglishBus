@@ -24,6 +24,7 @@ DEFAULT_SETTINGS: dict[str, Any] = {
     "auto_play": True,
     "show_images": True,
     "audio_speed": 1.0,
+    "sentence_audio_speed": 1.0,
     "daily_goal": 10,
     "avatar": "🚌",
 }
@@ -58,6 +59,12 @@ def _build_response(user: User) -> UserSettingsResponse:
     speed = max(0.75, min(1.25, speed))
 
     try:
+        sentence_speed = float(merged.get("sentence_audio_speed", 1.0))
+    except (TypeError, ValueError):
+        sentence_speed = 1.0
+    sentence_speed = max(0.75, min(1.25, sentence_speed))
+
+    try:
         goal = int(merged["daily_goal"])
     except (TypeError, ValueError):
         goal = 10
@@ -71,6 +78,7 @@ def _build_response(user: User) -> UserSettingsResponse:
         auto_play=bool(merged["auto_play"]),
         show_images=bool(merged["show_images"]),
         audio_speed=speed,
+        sentence_audio_speed=sentence_speed,
         daily_goal=goal,
         avatar=avatar,
         active_course_id=user.active_course_id,
@@ -102,6 +110,8 @@ def update_user_settings(
         merged["show_images"] = payload.show_images
     if payload.audio_speed is not None:
         merged["audio_speed"] = round(float(payload.audio_speed), 2)
+    if payload.sentence_audio_speed is not None:
+        merged["sentence_audio_speed"] = round(float(payload.sentence_audio_speed), 2)
     if payload.daily_goal is not None:
         merged["daily_goal"] = int(payload.daily_goal)
     if payload.avatar is not None:

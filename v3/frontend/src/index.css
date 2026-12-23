@@ -42,6 +42,14 @@ html.theme-night {
   box-sizing: border-box;
 }
 
+button,
+a,
+input,
+select {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
 body {
   margin: 0;
   background-color: var(--bg-paper);
@@ -117,12 +125,24 @@ html.theme-night .study-ticket-card {
   position: relative;
 }
 
-/* Altın Oran Çalışma Kartı Ölçüsü (eski sistem 1:1.618) */
+/* Altın Oran Çalışma Kartı Ölçüsü (uzun dış kart 1:1.618 + iç 1:1 kare görsel) */
 .study-viewport {
-  --max-h: 85dvh;
-  --max-w: 90vw;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  overscroll-behavior-y: none;
+  --max-h: calc(84dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  --max-w: min(92vw, 440px);
   --card-h: min(var(--max-h), calc(var(--max-w) * 1.618));
   --card-w: calc(var(--card-h) / 1.618);
+}
+
+@media (max-width: 640px) {
+  input[type="text"],
+  input[type="password"],
+  select,
+  textarea {
+    font-size: 16px;
+  }
 }
 
 @keyframes textSwap {

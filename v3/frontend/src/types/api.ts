@@ -344,6 +344,7 @@ export interface UserSettings {
   auto_play: boolean;
   show_images: boolean;
   audio_speed: number;
+  sentence_audio_speed: number;
   daily_goal: number;
   avatar: string;
   active_course_id: number | null;

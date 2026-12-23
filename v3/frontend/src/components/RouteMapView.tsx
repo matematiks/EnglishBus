@@ -183,7 +183,7 @@ export function RouteMapView({
   const selectedUnit = units.find((u) => u.unit_id === selectedUnitId) ?? units[0] ?? null;
 
   return (
-    <div className="max-w-[460px] mx-auto px-4 pb-10">
+    <div className="max-w-[460px] mx-auto px-4 pb-[calc(2rem+env(safe-area-inset-bottom))]">
       {/* Başlık */}
       <header className="py-3.5 flex flex-wrap items-center justify-between gap-2 border-b border-[var(--line)]">
         <div className="flex items-center gap-2 min-w-[170px] flex-1">
@@ -210,7 +210,7 @@ export function RouteMapView({
             <button
               type="button"
               onClick={onOpenAdmin}
-              className="btn-secondary p-1.5 sm:p-2 cursor-pointer"
+              className="btn-secondary p-1.5 sm:p-2 min-h-[36px] min-w-[36px] flex items-center justify-center cursor-pointer"
               aria-label="Yönetim Paneli"
               title="Yönetim Paneli"
             >
@@ -221,7 +221,7 @@ export function RouteMapView({
             <button
               type="button"
               onClick={onOpenTeacher}
-              className="btn-secondary p-1.5 sm:p-2 cursor-pointer"
+              className="btn-secondary p-1.5 sm:p-2 min-h-[36px] min-w-[36px] flex items-center justify-center cursor-pointer"
               aria-label="Öğretmen Paneli"
               title="Öğretmen Paneli"
             >
@@ -231,7 +231,7 @@ export function RouteMapView({
           <button
             type="button"
             onClick={() => setInboxOpen(true)}
-            className="btn-secondary p-1.5 sm:p-2 cursor-pointer relative"
+            className="btn-secondary p-1.5 sm:p-2 min-h-[36px] min-w-[36px] flex items-center justify-center cursor-pointer relative"
             aria-label="Gelen Kutusu"
             title="Gelen Kutusu"
           >
@@ -248,7 +248,7 @@ export function RouteMapView({
           <button
             type="button"
             onClick={() => setSettingsOpen(true)}
-            className="btn-secondary p-1.5 sm:p-2 cursor-pointer"
+            className="btn-secondary p-1.5 sm:p-2 min-h-[36px] min-w-[36px] flex items-center justify-center cursor-pointer"
             aria-label="Ayarlar"
           >
             <Settings className="w-4 h-4" />
