@@ -285,9 +285,13 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
     setRevealed(true);
     clearRevealTimer();
     if (userSettings.auto_play) {
-      revealTimerRef.current = window.setTimeout(() => {
+      if (activeTrAudio?.startsWith('/api/audio/tts')) {
         playAudioUrl(activeTrAudio, turkishText, 'tr-TR', audioSpeed);
-      }, 300);
+      } else {
+        revealTimerRef.current = window.setTimeout(() => {
+          playAudioUrl(activeTrAudio, turkishText, 'tr-TR', audioSpeed);
+        }, 300);
+      }
     }
   }, [
     initialLoading,

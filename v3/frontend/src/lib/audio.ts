@@ -1,6 +1,8 @@
 let currentAudio: HTMLAudioElement | null = null;
+let currentUtterance: SpeechSynthesisUtterance | null = null;
 let playGeneration = 0;
 let pendingFallbackTimer: number | null = null;
+let speakTimer: number | null = null;
 let dynamicTtsBrokenUntil = 0;
 
 const DYNAMIC_TTS_COOLDOWN_MS = 5 * 60 * 1000;
@@ -13,9 +15,18 @@ function clearPendingFallbackTimer(): void {
   }
 }
 
+function clearSpeakTimer(): void {
+  if (speakTimer !== null) {
+    window.clearTimeout(speakTimer);
+    speakTimer = null;
+  }
+}
+
 export function stopAudio(): void {
   playGeneration += 1;
   clearPendingFallbackTimer();
+  clearSpeakTimer();
+  currentUtterance = null;
   if (currentAudio) {
     try {
       currentAudio.onended = null;
@@ -31,7 +42,10 @@ export function stopAudio(): void {
   }
   if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
     try {
-      window.speechSynthesis.cancel();
+      const synth = window.speechSynthesis;
+      if (synth.speaking || synth.pending) {
+        synth.cancel();
+      }
     } catch {
       // SpeechSynthesis iptal hatasi yoksayilir
     }
@@ -51,9 +65,9 @@ function pickBestVoice(lang: string): SpeechSynthesisVoice | null {
       if (vLang === target) s += 100;
       else if (vLang.startsWith(prefix)) s += 60;
       else return -1;
-      if (v.localService) s += 10;
+      if (v.localService) s += 30;
       const name = (v.name || '').toLowerCase();
-      if (/natural|neural|samantha|yelda|ava|allison|alex|google/.test(name)) s += 8;
+      if (/natural|neural|samantha|yelda|ava|allison|alex/.test(name)) s += 8;
       if (/novelty|bells|boing|zarvox|whisper|trinoids|albert/.test(name)) s -= 40;
       return s;
     };
@@ -75,13 +89,41 @@ function pickBestVoice(lang: string): SpeechSynthesisVoice | null {
 export function speakTTS(text: string, lang: string = 'en-US', rate: number = 1.0): void {
   if (typeof window === 'undefined' || !('speechSynthesis' in window) || !text) return;
   try {
-    window.speechSynthesis.cancel();
+    const synth = window.speechSynthesis;
+    clearSpeakTimer();
+    const gen = playGeneration;
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.lang = lang;
     const voice = pickBestVoice(lang);
     if (voice) utterance.voice = voice;
     utterance.rate = Math.max(0.5, Math.min(2.0, rate * 0.95));
-    window.speechSynthesis.speak(utterance);
+    utterance.onend = () => {
+      if (currentUtterance === utterance) currentUtterance = null;
+    };
+    utterance.onerror = () => {
+      if (currentUtterance === utterance) currentUtterance = null;
+    };
+    currentUtterance = utterance;
+
+    if (synth.paused) {
+      synth.resume();
+    }
+
+    if (synth.speaking || synth.pending) {
+      synth.cancel();
+      speakTimer = window.setTimeout(() => {
+        speakTimer = null;
+        if (gen !== playGeneration) return;
+        try {
+          if (synth.paused) synth.resume();
+          synth.speak(utterance);
+        } catch {
+          // TTS fallback hatasi akisi bozmaz
+        }
+      }, 60);
+    } else {
+      synth.speak(utterance);
+    }
   } catch {
     // TTS fallback hatasi akisi bozmaz
   }
