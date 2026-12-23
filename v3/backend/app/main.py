@@ -72,14 +72,22 @@ def create_app() -> FastAPI:
             if full_path.startswith(("api/", "assets/", "app-assets/")) or full_path in ("api", "assets", "app-assets"):
                 raise HTTPException(status_code=404, detail="Not found")
 
+            index_file = dist_dir / "index.html"
             if full_path:
                 candidate = (dist_dir / full_path).resolve()
                 if dist_dir in candidate.parents and candidate.is_file():
+                    if candidate == index_file.resolve():
+                        return FileResponse(
+                            candidate,
+                            headers={"Cache-Control": "no-cache, no-store, must-revalidate"},
+                        )
                     return FileResponse(candidate)
 
-            index_file = dist_dir / "index.html"
             if index_file.is_file():
-                return FileResponse(index_file)
+                return FileResponse(
+                    index_file,
+                    headers={"Cache-Control": "no-cache, no-store, must-revalidate"},
+                )
             raise HTTPException(status_code=404, detail="Frontend build bulunamadi.")
 
     return app
