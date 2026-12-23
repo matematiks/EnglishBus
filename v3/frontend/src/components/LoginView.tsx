@@ -262,22 +262,6 @@ export function LoginView({ onAuthenticated }: LoginViewProps) {
           <button type="submit" disabled={loading} className="btn-primary w-full py-2.5 text-sm font-semibold cursor-pointer">
             {loading ? 'Bekleniyor...' : mode === 'login' ? 'Bileti Okut, Başla →' : 'Hesap Oluştur →'}
           </button>
-
-          {mode === 'login' && (
-            <p className="text-xs text-center text-[var(--ink-muted)]">
-              Hızlı deneme hesabı:{' '}
-              <button
-                type="button"
-                onClick={() => {
-                  setUsername('demo');
-                  setPassword('demo123');
-                }}
-                className="underline font-mono-num font-semibold text-[var(--ink)] cursor-pointer"
-              >
-                demo / demo123
-              </button>
-            </p>
-          )}
         </form>
       </div>
     </div>
