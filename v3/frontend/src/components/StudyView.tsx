@@ -554,9 +554,6 @@ export function StudyView({ courseId, unitId, mode, userSettings, onBack }: Stud
             </div>
             <span className="text-xs font-mono-num text-[var(--ink-muted)] shrink-0">
               {currentMetric}/{totalMetric}
-              {mode === 'words' && !initialLoading && !emptyMessage && activeListLength > 0
-                ? ` · ${cardIndex + 1}/${activeListLength}`
-                : ''}
               {mode === 'sentences' && !initialLoading && !emptyMessage && unlockedCount > 0
                 ? ' cümle'
                 : ''}
