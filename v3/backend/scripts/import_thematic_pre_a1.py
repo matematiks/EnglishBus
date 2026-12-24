@@ -23,7 +23,7 @@ COURSE_DESCRIPTION = (
     "(Selamlaşma, Aile, Yiyecek, Hayvanlar, Vücut, Ev, Okul, Şehir, Renkler, Sayılar, Zaman, Duygular, Sıfatlar, Fiiller, Zamirler, Bağlaçlar) "
     "ayrılmış serbest çalışma kursu"
 )
-CSV_PATH = REPO_ROOT / "kurslar" / "Pre_A1" / "tematik_pre_a1.csv"
+CSV_PATH = REPO_ROOT / "kurslar" / "Tematik_Pre_A1" / "tematik_pre_a1.csv"
 
 
 def import_thematic_pre_a1() -> None:
