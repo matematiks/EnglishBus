@@ -50,11 +50,10 @@ EnglishBus/
 !data.json
 !kurslar/**/media_manifest.json
 !v3/frontend/*.json
-!deps_master/*.json
-# Allow Scripts and Course Data for DB Reconstruction
-!scripts/
-!kurslar/**/*.text
-!kurslar/**/*.md
+# Local-only raw corpus, legacy scripts & build cache
+deps_master/
+/scripts/
+*.tsbuildinfo
 tests/
 !v3/backend/tests/
 englishbus-settings/
