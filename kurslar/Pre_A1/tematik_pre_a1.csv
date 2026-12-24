@@ -1,0 +1,301 @@
+﻿id,unit_no,unit_name,word,turkish
+1,1,Selamlaşma ve Nezaket,hello,merhaba
+2,1,Selamlaşma ve Nezaket,hi,selam
+3,1,Selamlaşma ve Nezaket,goodbye,hoşçakal
+4,1,Selamlaşma ve Nezaket,please,lütfen
+5,1,Selamlaşma ve Nezaket,thanks,teşekkürler
+6,1,Selamlaşma ve Nezaket,thank you,teşekkür ederim
+7,1,Selamlaşma ve Nezaket,sorry,özür dilerim
+8,1,Selamlaşma ve Nezaket,excuse me,affedersiniz
+9,1,Selamlaşma ve Nezaket,yes,evet
+10,1,Selamlaşma ve Nezaket,no,hayır
+11,1,Selamlaşma ve Nezaket,ok,tamam
+12,1,Selamlaşma ve Nezaket,name,isim / ad
+13,2,Aile ve İnsanlar,mother,anne
+14,2,Aile ve İnsanlar,father,baba
+15,2,Aile ve İnsanlar,son,oğul
+16,2,Aile ve İnsanlar,daughter,kız evlat
+17,2,Aile ve İnsanlar,sister,kız kardeş
+18,2,Aile ve İnsanlar,brother,erkek kardeş
+19,2,Aile ve İnsanlar,family,aile
+20,2,Aile ve İnsanlar,friend,arkadaş
+21,2,Aile ve İnsanlar,man,adam
+22,2,Aile ve İnsanlar,woman,kadın
+23,2,Aile ve İnsanlar,boy,erkek çocuk
+24,2,Aile ve İnsanlar,girl,kız çocuk
+25,2,Aile ve İnsanlar,teacher,öğretmen
+26,2,Aile ve İnsanlar,student,öğrenci
+27,2,Aile ve İnsanlar,doctor,doktor
+28,3,Yiyecek ve İçecekler,food,yiyecek
+29,3,Yiyecek ve İçecekler,water,su
+30,3,Yiyecek ve İçecekler,bread,ekmek
+31,3,Yiyecek ve İçecekler,apple,elma
+32,3,Yiyecek ve İçecekler,banana,muz
+33,3,Yiyecek ve İçecekler,meat,et
+34,3,Yiyecek ve İçecekler,egg,yumurta
+35,3,Yiyecek ve İçecekler,cheese,peynir
+36,3,Yiyecek ve İçecekler,rice,pirinç
+37,3,Yiyecek ve İçecekler,soup,çorba
+38,3,Yiyecek ve İçecekler,fruit,meyve
+39,3,Yiyecek ve İçecekler,sugar,şeker
+40,3,Yiyecek ve İçecekler,salt,tuz
+41,3,Yiyecek ve İçecekler,tea,çay
+42,3,Yiyecek ve İçecekler,coffee,kahve
+43,3,Yiyecek ve İçecekler,milk,süt
+44,3,Yiyecek ve İçecekler,juice,meyve suyu
+45,3,Yiyecek ve İçecekler,breakfast,kahvaltı
+46,3,Yiyecek ve İçecekler,lunch,öğle yemeği
+47,3,Yiyecek ve İçecekler,dinner,akşam yemeği
+48,4,Hayvanlar,dog,köpek
+49,4,Hayvanlar,cat,kedi
+50,4,Hayvanlar,bird,kuş
+51,4,Hayvanlar,fish,balık
+52,4,Hayvanlar,chicken,tavuk
+53,5,Vücut ve Sağlık,body,vücut
+54,5,Vücut ve Sağlık,head,baş
+55,5,Vücut ve Sağlık,eye,göz
+56,5,Vücut ve Sağlık,face,yüz
+57,5,Vücut ve Sağlık,hand,el
+58,5,Vücut ve Sağlık,sick,hasta
+59,5,Vücut ve Sağlık,well,iyi / sağlıklı
+60,5,Vücut ve Sağlık,hurt,acımak
+61,5,Vücut ve Sağlık,pain,ağrı
+62,5,Vücut ve Sağlık,medicine,ilaç
+63,5,Vücut ve Sağlık,soap,sabun
+64,5,Vücut ve Sağlık,towel,havlu
+65,6,Ev ve Eşyaları,home,ev (yuva)
+66,6,Ev ve Eşyaları,house,ev (bina)
+67,6,Ev ve Eşyaları,room,oda
+68,6,Ev ve Eşyaları,kitchen,mutfak
+69,6,Ev ve Eşyaları,bathroom,banyo
+70,6,Ev ve Eşyaları,toilet,tuvalet
+71,6,Ev ve Eşyaları,bed,yatak
+72,6,Ev ve Eşyaları,door,kapı
+73,6,Ev ve Eşyaları,window,pencere
+74,6,Ev ve Eşyaları,table,masa
+75,6,Ev ve Eşyaları,chair,sandalye
+76,6,Ev ve Eşyaları,box,kutu
+77,6,Ev ve Eşyaları,plate,tabak
+78,6,Ev ve Eşyaları,spoon,kaşık
+79,6,Ev ve Eşyaları,fork,çatal
+80,6,Ev ve Eşyaları,cup,fincan
+81,6,Ev ve Eşyaları,glass,bardak
+82,6,Ev ve Eşyaları,knife,bıçak
+83,6,Ev ve Eşyaları,picture,resim
+84,6,Ev ve Eşyaları,watch,kol saati
+85,7,Okul ve Teknoloji,school,okul
+86,7,Okul ve Teknoloji,class,sınıf / ders
+87,7,Okul ve Teknoloji,desk,sıra
+88,7,Okul ve Teknoloji,board,tahta
+89,7,Okul ve Teknoloji,book,kitap
+90,7,Okul ve Teknoloji,notebook,defter
+91,7,Okul ve Teknoloji,paper,kağıt
+92,7,Okul ve Teknoloji,pen,tükenmez kalem
+93,7,Okul ve Teknoloji,pencil,kurşun kalem
+94,7,Okul ve Teknoloji,eraser,silgi
+95,7,Okul ve Teknoloji,ruler,cetvel
+96,7,Okul ve Teknoloji,bag,çanta
+97,7,Okul ve Teknoloji,phone,telefon
+98,7,Okul ve Teknoloji,computer,bilgisayar
+99,7,Okul ve Teknoloji,word,kelime
+100,7,Okul ve Teknoloji,question,soru
+101,7,Okul ve Teknoloji,answer,cevaplamak
+102,8,"Şehir, Mekânlar ve Ulaşım",city,şehir
+103,8,"Şehir, Mekânlar ve Ulaşım",street,cadde
+104,8,"Şehir, Mekânlar ve Ulaşım",road,yol
+105,8,"Şehir, Mekânlar ve Ulaşım",park,park
+106,8,"Şehir, Mekânlar ve Ulaşım",market,market
+107,8,"Şehir, Mekânlar ve Ulaşım",shop,dükkan
+108,8,"Şehir, Mekânlar ve Ulaşım",hospital,hastane
+109,8,"Şehir, Mekânlar ve Ulaşım",car,araba
+110,8,"Şehir, Mekânlar ve Ulaşım",bus,otobüs
+111,8,"Şehir, Mekânlar ve Ulaşım",money,para
+112,9,Renkler,red,kırmızı
+113,9,Renkler,blue,mavi
+114,9,Renkler,green,yeşil
+115,9,Renkler,yellow,sarı
+116,9,Renkler,white,beyaz
+117,9,Renkler,black,siyah
+118,9,Renkler,orange,turuncu
+119,10,Sayılar,one,bir
+120,10,Sayılar,two,iki
+121,10,Sayılar,three,üç
+122,10,Sayılar,four,dört
+123,10,Sayılar,five,beş
+124,10,Sayılar,six,altı
+125,10,Sayılar,seven,yedi
+126,10,Sayılar,eight,sekiz
+127,10,Sayılar,nine,dokuz
+128,10,Sayılar,ten,on
+129,11,Zaman,time,zaman
+130,11,Zaman,now,şimdi
+131,11,Zaman,today,bugün
+132,11,Zaman,tomorrow,yarın
+133,11,Zaman,morning,sabah
+134,11,Zaman,afternoon,öğleden sonra
+135,11,Zaman,evening,akşam
+136,11,Zaman,night,gece
+137,11,Zaman,day,gün
+138,11,Zaman,week,hafta
+139,11,Zaman,month,ay
+140,11,Zaman,year,yıl
+141,11,Zaman,later,sonra
+142,12,Duygular ve Durumlar,happy,mutlu
+143,12,Duygular ve Durumlar,sad,üzgün
+144,12,Duygular ve Durumlar,tired,yorgun
+145,12,Duygular ve Durumlar,hungry,aç
+146,12,Duygular ve Durumlar,thirsty,susamış
+147,12,Duygular ve Durumlar,busy,meşgul
+148,12,Duygular ve Durumlar,ready,hazır
+149,12,Duygular ve Durumlar,free,boş / ücretsiz
+150,12,Duygular ve Durumlar,good,iyi
+151,12,Duygular ve Durumlar,bad,kötü
+152,12,Duygular ve Durumlar,nice,hoş / güzel
+153,13,Sıfatlar ve Zıtlıklar,big,büyük
+154,13,Sıfatlar ve Zıtlıklar,small,küçük
+155,13,Sıfatlar ve Zıtlıklar,hot,sıcak
+156,13,Sıfatlar ve Zıtlıklar,cold,soğuk
+157,13,Sıfatlar ve Zıtlıklar,new,yeni
+158,13,Sıfatlar ve Zıtlıklar,old,eski
+159,13,Sıfatlar ve Zıtlıklar,clean,temiz
+160,13,Sıfatlar ve Zıtlıklar,dirty,kirli
+161,13,Sıfatlar ve Zıtlıklar,fast,hızlı
+162,13,Sıfatlar ve Zıtlıklar,slow,yavaş
+163,13,Sıfatlar ve Zıtlıklar,easy,kolay
+164,13,Sıfatlar ve Zıtlıklar,hard,zor / sert
+165,13,Sıfatlar ve Zıtlıklar,long,uzun
+166,13,Sıfatlar ve Zıtlıklar,short,kısa
+167,13,Sıfatlar ve Zıtlıklar,same,aynı
+168,13,Sıfatlar ve Zıtlıklar,different,farklı
+169,13,Sıfatlar ve Zıtlıklar,right,doğru / sağ
+170,13,Sıfatlar ve Zıtlıklar,wrong,yanlış
+171,13,Sıfatlar ve Zıtlıklar,near,yakın
+172,13,Sıfatlar ve Zıtlıklar,far,uzak
+173,14,Günlük Hareket Fiilleri,go,gitmek
+174,14,Günlük Hareket Fiilleri,come,gelmek
+175,14,Günlük Hareket Fiilleri,walk,yürümek
+176,14,Günlük Hareket Fiilleri,run,koşmak
+177,14,Günlük Hareket Fiilleri,sit,oturmak
+178,14,Günlük Hareket Fiilleri,stand,ayakta durmak
+179,14,Günlük Hareket Fiilleri,stay,kalmak
+180,14,Günlük Hareket Fiilleri,sleep,uyumak
+181,14,Günlük Hareket Fiilleri,wake up,uyanmak
+182,14,Günlük Hareket Fiilleri,leave,ayrılmak
+183,14,Günlük Hareket Fiilleri,stop,durmak / durdurmak
+184,14,Günlük Hareket Fiilleri,open,açmak
+185,14,Günlük Hareket Fiilleri,close,kapatmak
+186,14,Günlük Hareket Fiilleri,turn on,açmak (elektronik)
+187,14,Günlük Hareket Fiilleri,turn off,kapatmak (elektronik)
+188,14,Günlük Hareket Fiilleri,put,koymak
+189,14,Günlük Hareket Fiilleri,take,almak (götürmek)
+190,14,Günlük Hareket Fiilleri,give,vermek
+191,14,Günlük Hareket Fiilleri,bring,getirmek
+192,14,Günlük Hareket Fiilleri,hold,tutmak
+193,14,Günlük Hareket Fiilleri,find,bulmak
+194,14,Günlük Hareket Fiilleri,lose,kaybetmek
+195,14,Günlük Hareket Fiilleri,wash,yıkamak
+196,14,Günlük Hareket Fiilleri,cook,aşçı
+197,14,Günlük Hareket Fiilleri,eat,yemek
+198,14,Günlük Hareket Fiilleri,drink,içmek
+199,14,Günlük Hareket Fiilleri,play,oynamak
+200,15,"İletişim, Zihin ve Yaşam Fiilleri",want,istemek
+201,15,"İletişim, Zihin ve Yaşam Fiilleri",need,ihtiyaç duymak
+202,15,"İletişim, Zihin ve Yaşam Fiilleri",like,sevmek / hoşlanmak
+203,15,"İletişim, Zihin ve Yaşam Fiilleri",love,sevmek
+204,15,"İletişim, Zihin ve Yaşam Fiilleri",have,sahip olmak
+205,15,"İletişim, Zihin ve Yaşam Fiilleri",do,yapmak
+206,15,"İletişim, Zihin ve Yaşam Fiilleri",make,yapmak
+207,15,"İletişim, Zihin ve Yaşam Fiilleri",use,kullanmak
+208,15,"İletişim, Zihin ve Yaşam Fiilleri",work,iş
+209,15,"İletişim, Zihin ve Yaşam Fiilleri",study,ders çalışmak
+210,15,"İletişim, Zihin ve Yaşam Fiilleri",learn,öğrenmek
+211,15,"İletişim, Zihin ve Yaşam Fiilleri",read,okumak
+212,15,"İletişim, Zihin ve Yaşam Fiilleri",write,yazmak
+213,15,"İletişim, Zihin ve Yaşam Fiilleri",look,bakmak
+214,15,"İletişim, Zihin ve Yaşam Fiilleri",see,görmek
+215,15,"İletişim, Zihin ve Yaşam Fiilleri",hear,duymak
+216,15,"İletişim, Zihin ve Yaşam Fiilleri",listen,dinlemek
+217,15,"İletişim, Zihin ve Yaşam Fiilleri",speak,konuşmak
+218,15,"İletişim, Zihin ve Yaşam Fiilleri",talk,konuşmak
+219,15,"İletişim, Zihin ve Yaşam Fiilleri",say,söylemek
+220,15,"İletişim, Zihin ve Yaşam Fiilleri",tell,anlatmak
+221,15,"İletişim, Zihin ve Yaşam Fiilleri",ask,sormak
+222,15,"İletişim, Zihin ve Yaşam Fiilleri",know,bilmek
+223,15,"İletişim, Zihin ve Yaşam Fiilleri",think,düşünmek
+224,15,"İletişim, Zihin ve Yaşam Fiilleri",understand,anlamak
+225,15,"İletişim, Zihin ve Yaşam Fiilleri",try,denemek
+226,15,"İletişim, Zihin ve Yaşam Fiilleri",help,yardım etmek
+227,15,"İletişim, Zihin ve Yaşam Fiilleri",call,aramak
+228,15,"İletişim, Zihin ve Yaşam Fiilleri",wait,bekle
+229,15,"İletişim, Zihin ve Yaşam Fiilleri",buy,satın almak
+230,15,"İletişim, Zihin ve Yaşam Fiilleri",pay,ödemek
+231,15,"İletişim, Zihin ve Yaşam Fiilleri",get,almak / elde etmek
+232,15,"İletişim, Zihin ve Yaşam Fiilleri",live,yaşamak
+233,15,"İletişim, Zihin ve Yaşam Fiilleri",show,göstermek
+234,15,"İletişim, Zihin ve Yaşam Fiilleri",change,değiştirmek
+235,15,"İletişim, Zihin ve Yaşam Fiilleri",start,başlamak
+236,15,"İletişim, Zihin ve Yaşam Fiilleri",finish,bitirmek
+237,15,"İletişim, Zihin ve Yaşam Fiilleri",be,olmak
+238,15,"İletişim, Zihin ve Yaşam Fiilleri",can,yapabilmek
+239,15,"İletişim, Zihin ve Yaşam Fiilleri",feel,hissetmek
+240,16,Zamirler,I,ben
+241,16,Zamirler,you,sen
+242,16,Zamirler,he,o (erkek)
+243,16,Zamirler,she,o (kadın)
+244,16,Zamirler,it,o (cansız/hayvan)
+245,16,Zamirler,we,biz
+246,16,Zamirler,they,onlar
+247,16,Zamirler,me,bana
+248,16,Zamirler,my,benim
+249,16,Zamirler,your,senin
+250,16,Zamirler,his,onun (erkek)
+251,16,Zamirler,her,onun (kadın)
+252,16,Zamirler,our,bizim
+253,16,Zamirler,their,onların
+254,16,Zamirler,mine,benimki
+255,16,Zamirler,yours,seninki
+256,16,Zamirler,hers,onunki (kadın)
+257,16,Zamirler,I am,ben ...
+258,16,Zamirler,you are,sen ...-sin / ...-sın
+259,16,Zamirler,he is,o ...-dir (erkek)
+260,16,Zamirler,she is,o ...-dir (kadın)
+261,16,Zamirler,it is,o ...-dir (nesne/hayvan)
+262,16,Zamirler,we are,biz ...-iz / ...-ız
+263,16,Zamirler,they are,onlar ...-lar / ...-ler
+264,16,Zamirler,is,...-dir / -dır (tekil isim / what / this ile)
+265,16,Zamirler,are,...-dirler / soru yardımcısı (çoğul / are you?)
+266,16,Zamirler,this,bu
+267,16,Zamirler,that,şu / ki
+268,16,Zamirler,who,kim
+269,16,Zamirler,what,ne
+270,16,Zamirler,where,nerede
+271,16,Zamirler,how,nasıl
+272,17,"Yer, Yön ve Bağlaçlar",in,içinde
+273,17,"Yer, Yön ve Bağlaçlar",on,üstünde
+274,17,"Yer, Yön ve Bağlaçlar",at,-de / -da (yer/saat)
+275,17,"Yer, Yön ve Bağlaçlar",to,ye/ya (yönelme)
+276,17,"Yer, Yön ve Bağlaçlar",from,den/dan
+277,17,"Yer, Yön ve Bağlaçlar",with,ile
+278,17,"Yer, Yön ve Bağlaçlar",without,-sız / -siz
+279,17,"Yer, Yön ve Bağlaçlar",for,için
+280,17,"Yer, Yön ve Bağlaçlar",of,-ın / -in
+281,17,"Yer, Yön ve Bağlaçlar",here,burada
+282,17,"Yer, Yön ve Bağlaçlar",there,orada
+283,17,"Yer, Yön ve Bağlaçlar",up,yukarı
+284,17,"Yer, Yön ve Bağlaçlar",down,aşağı
+285,17,"Yer, Yön ve Bağlaçlar",left,sol
+286,17,"Yer, Yön ve Bağlaçlar",and,ve
+287,17,"Yer, Yön ve Bağlaçlar",or,veya
+288,17,"Yer, Yön ve Bağlaçlar",but,ama
+289,17,"Yer, Yön ve Bağlaçlar",not,değil
+290,17,"Yer, Yön ve Bağlaçlar",a,bir
+291,17,"Yer, Yön ve Bağlaçlar",the,bilinen (tanımlık)
+292,17,"Yer, Yön ve Bağlaçlar",very,çok
+293,17,"Yer, Yön ve Bağlaçlar",some,biraz
+294,17,"Yer, Yön ve Bağlaçlar",more,daha fazla
+295,17,"Yer, Yön ve Bağlaçlar",enough,yeterli
+296,17,"Yer, Yön ve Bağlaçlar",all,hepsi
+297,17,"Yer, Yön ve Bağlaçlar",much,çok (miktar)
+298,17,"Yer, Yön ve Bağlaçlar",too,de / da / fazla
+299,17,"Yer, Yön ve Bağlaçlar",also,ayrıca / de / da
+300,17,"Yer, Yön ve Bağlaçlar",again,tekrar

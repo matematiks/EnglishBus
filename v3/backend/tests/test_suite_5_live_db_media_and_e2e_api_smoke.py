@@ -23,12 +23,20 @@ def test_live_sqlite_db_media_and_deps_courses_integrity():
             ("deps-pre-a1", 1),
             ("deps-a1", 1),
             ("deps-a2", 1),
+            ("tematik-pre-a1", 1),
         ]
 
         word_counts = dict(
-            cur.execute("SELECT course_id, COUNT(*) FROM words GROUP BY course_id").fetchall()
+            cur.execute(
+                "SELECT c.slug, COUNT(*) FROM words w JOIN courses c ON c.id = w.course_id GROUP BY c.slug"
+            ).fetchall()
         )
-        assert word_counts == {2: 300, 3: 450, 4: 857}
+        assert word_counts == {
+            "deps-pre-a1": 300,
+            "deps-a1": 450,
+            "deps-a2": 857,
+            "tematik-pre-a1": 300,
+        }
 
         sent_count = cur.execute("SELECT COUNT(*) FROM sentences WHERE course_id = 2").fetchone()[0]
         assert sent_count >= 5344
@@ -54,6 +62,20 @@ def test_live_sqlite_db_media_and_deps_courses_integrity():
                         broken_media.append(("sentences", sid, url))
 
         assert broken_media == []
+
+        # Hicbir kelime veya cumle eski /assets/Pre_A1/media/ yoluna isaret etmemeli
+        legacy_words = cur.execute(
+            "SELECT COUNT(*) FROM words WHERE image_url LIKE '%/assets/Pre_A1/media/%' "
+            "OR audio_en_url LIKE '%/assets/Pre_A1/media/%' "
+            "OR audio_tr_url LIKE '%/assets/Pre_A1/media/%'"
+        ).fetchone()[0]
+        legacy_sentences = cur.execute(
+            "SELECT COUNT(*) FROM sentences WHERE image_url LIKE '%/assets/Pre_A1/media/%' "
+            "OR audio_en_url LIKE '%/assets/Pre_A1/media/%' "
+            "OR audio_tr_url LIKE '%/assets/Pre_A1/media/%'"
+        ).fetchone()[0]
+        assert legacy_words == 0
+        assert legacy_sentences == 0
 
         # Hicbir cumlede bos veya OOV required_words olmamali
         pre_a1_vocab = {

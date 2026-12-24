@@ -76,9 +76,9 @@ def _seed_user_course(db):
             english=en,
             turkish=f"tr_{en}",
             order_number=idx,
-            image_url=f"/assets/Pre_A1/media/images/{en}.webp",
-            audio_en_url=f"/assets/Pre_A1/media/ing_audio/en_{idx:03d}_{en}.mp3",
-            audio_tr_url=f"/assets/Pre_A1/media/tr_audio/tr_{idx:03d}_{en}.mp3",
+            image_url=f"/assets/media/images/{en}.webp",
+            audio_en_url=f"/assets/media/audio_en/{en}.mp3",
+            audio_tr_url=f"/assets/media/audio_tr/{en}.mp3",
         )
         words.append(w)
     db.add_all(words)
@@ -275,7 +275,7 @@ def test_practice_post_endpoint_supports_over_250_exclude_ids(db_session):
 
 
 def test_version_asset_url_behavior(tmp_path, monkeypatch):
-    asset_file = tmp_path / "Pre_A1" / "media" / "images" / "hello.webp"
+    asset_file = tmp_path / "media" / "images" / "hello.webp"
     asset_file.parent.mkdir(parents=True)
     asset_file.write_bytes(b"0" * 1234)
 
@@ -287,8 +287,8 @@ def test_version_asset_url_behavior(tmp_path, monkeypatch):
     )
     monkeypatch.setattr(config_mod, "settings", patched_with_el)
 
-    img_url = config_mod.version_asset_url("/assets/Pre_A1/media/images/hello.webp")
-    assert img_url is not None and img_url.startswith("/assets/Pre_A1/media/images/hello.webp?v=")
+    img_url = config_mod.version_asset_url("/assets/media/images/hello.webp")
+    assert img_url is not None and img_url.startswith("/assets/media/images/hello.webp?v=")
     assert img_url.endswith("-1234")
 
     tts_el = config_mod.version_asset_url("/api/audio/tts?lang=en&text=hello")
@@ -539,3 +539,38 @@ def test_sentence_audio_speed_setting_persists_and_validates(db_session):
         assert p_bad.status_code == 422
     finally:
         app.dependency_overrides.clear()
+
+
+def test_open_thematic_course_unlocked_without_breaking_sequential_track(db_session):
+    from fastapi import HTTPException
+    from app.services.unit_service import ensure_course_unlocked, get_courses_with_lock_status
+
+    user = User(
+        username="thematic_student",
+        password_hash="hashed",
+        role="student",
+        approval_status="approved",
+    )
+    c1 = Course(name="DEPS Pre-A1", slug="t-deps-1", level="Pre-A1", order_number=1, lock_units=True, is_published=True)
+    c2 = Course(name="DEPS A1", slug="t-deps-2", level="A1", order_number=2, lock_units=True, is_published=True)
+    c_free = Course(name="Tematik Pre-A1", slug="t-thematic", level="Pre-A1", order_number=3, lock_units=False, is_published=True)
+    db_session.add_all([user, c1, c2, c_free])
+    db_session.flush()
+
+    for c, w_en in ((c1, "hello"), (c2, "street"), (c_free, "apple")):
+        u = Unit(course_id=c.id, name="U1", stop_label="Stop 01", order_number=1)
+        db_session.add(u)
+        db_session.flush()
+        db_session.add(Word(course_id=c.id, unit_id=u.id, english=w_en, turkish="tr", order_number=1))
+    db_session.commit()
+
+    listed = {item["slug"]: item for item in get_courses_with_lock_status(db_session, user)}
+    assert listed["t-deps-1"]["is_locked"] is False
+    assert listed["t-deps-2"]["is_locked"] is True
+    assert listed["t-thematic"]["is_locked"] is False
+
+    # Direct access check: free thematic course allowed, sequential c2 blocked
+    ensure_course_unlocked(db_session, user.id, c_free.id)
+    with pytest.raises(HTTPException) as exc_info:
+        ensure_course_unlocked(db_session, user.id, c2.id)
+    assert exc_info.value.status_code == 403

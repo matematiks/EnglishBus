@@ -22,7 +22,7 @@ for p in (str(SCRIPT_DIR), str(BACKEND_DIR)):
     if p not in sys.path:
         sys.path.insert(0, p)
 
-from import_deps_courses import clean_tr_for_tts  # noqa: E402
+from media_resolver import MEDIA_DIR, clean_tr_for_tts, word_slug  # noqa: E402
 
 DEFAULT_VOICE_ID = "EXAVITQu4vr4xnSDxMaL"  # Sarah (American English, multilingual v2/turbo v2.5)
 DEFAULT_MODEL_ID = "eleven_turbo_v2_5"
@@ -32,7 +32,12 @@ VALID_MP3_SYNC_PREFIXES = (b"\xff\xfb", b"\xff\xf3", b"\xff\xf2")
 COURSE_CONFIGS = {
     "pre_a1": {
         "csv": REPO_ROOT / "kurslar" / "Pre_A1" / "deps_pre_a1.csv",
-        "media_dir": REPO_ROOT / "kurslar" / "Pre_A1" / "media",
+    },
+    "a1": {
+        "csv": REPO_ROOT / "kurslar" / "A1" / "deps_a1.csv",
+    },
+    "a2": {
+        "csv": REPO_ROOT / "kurslar" / "A2" / "deps_a2.csv",
     },
 }
 
@@ -141,45 +146,32 @@ def synthesize_elevenlabs(
     raise RuntimeError(f"TTS basarisiz ({lang} '{text}'): {last_err}")
 
 
-def build_jobs(course: str, force: bool) -> list[dict]:
-    cfg = COURSE_CONFIGS[course]
-    csv_path: Path = cfg["csv"]
-    media_dir: Path = cfg["media_dir"]
-    manifest_path = media_dir / "media_manifest.json"
-
+def build_jobs(csv_path: Path, force: bool) -> list[dict]:
     if not csv_path.is_file():
         raise FileNotFoundError(f"CSV bulunamadi: {csv_path}")
-    if not manifest_path.is_file():
-        raise FileNotFoundError(f"media_manifest.json bulunamadi: {manifest_path}")
-
-    manifest_raw = json.loads(manifest_path.read_text(encoding="utf-8"))
-    manifest = {k.strip().lower(): v for k, v in manifest_raw.items()}
 
     with csv_path.open("r", encoding="utf-8-sig", newline="") as fp:
         rows = list(csv.DictReader(fp))
 
     jobs: list[dict] = []
-    missing_manifest: list[str] = []
+    seen_targets: set[Path] = set()
 
     for row in rows:
-        word = row["word"].strip()
-        turkish = row["turkish"].strip()
-        entry = manifest.get(word.lower())
-        if not entry:
-            missing_manifest.append(word)
+        word = (row.get("word") or row.get("english") or "").strip()
+        turkish = (row.get("turkish") or "").strip()
+        media_key = (row.get("media_key") or "").strip()
+        if not word:
             continue
 
-        en_file = (entry.get("audio_en_file") or "").strip()
-        tr_file = (entry.get("audio_tr_file") or "").strip()
-        if not en_file or not tr_file:
-            missing_manifest.append(f"{word} (bos dosya adi)")
+        slug = word_slug(media_key) if media_key else word_slug(word)
+        if not slug:
             continue
 
-        en_path = media_dir / "ing_audio" / en_file
-        tr_path = media_dir / "tr_audio" / tr_file
-        tr_text = clean_tr_for_tts(word, turkish)
+        en_path = MEDIA_DIR / "audio_en" / f"{slug}.mp3"
+        tr_path = MEDIA_DIR / "audio_tr" / f"{slug}.mp3"
+        tr_text = clean_tr_for_tts(word, turkish) if turkish else word
 
-        if force or not (en_path.is_file() and en_path.stat().st_size > 1000):
+        if en_path not in seen_targets and (force or not (en_path.is_file() and en_path.stat().st_size > 1000)):
             jobs.append(
                 {
                     "lang": "en",
@@ -188,7 +180,8 @@ def build_jobs(course: str, force: bool) -> list[dict]:
                     "target": en_path,
                 }
             )
-        if force or not (tr_path.is_file() and tr_path.stat().st_size > 1000):
+            seen_targets.add(en_path)
+        if tr_path not in seen_targets and (force or not (tr_path.is_file() and tr_path.stat().st_size > 1000)):
             jobs.append(
                 {
                     "lang": "tr",
@@ -197,21 +190,17 @@ def build_jobs(course: str, force: bool) -> list[dict]:
                     "target": tr_path,
                 }
             )
-
-    if missing_manifest:
-        raise RuntimeError(
-            f"media_manifest.json icinde eksik kayitlar ({len(missing_manifest)}): "
-            + ", ".join(missing_manifest[:10])
-        )
+            seen_targets.add(tr_path)
 
     return jobs
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Generate English (US) and Turkish word audio files via ElevenLabs."
+        description="Generate English (US) and Turkish word audio files in central kurslar/media/ via ElevenLabs."
     )
     parser.add_argument("--course", default="pre_a1", choices=sorted(COURSE_CONFIGS.keys()))
+    parser.add_argument("--csv", default="", help="Optional custom CSV path (overrides --course).")
     parser.add_argument("--concurrency", type=int, default=4)
     parser.add_argument("--force", action="store_true", help="Overwrite existing MP3 files.")
     args = parser.parse_args()
@@ -228,11 +217,20 @@ def main() -> int:
     voice_en = os.getenv("ELEVENLABS_VOICE_ID_EN", DEFAULT_VOICE_ID).strip() or DEFAULT_VOICE_ID
     voice_tr = os.getenv("ELEVENLABS_VOICE_ID_TR", DEFAULT_VOICE_ID).strip() or DEFAULT_VOICE_ID
 
-    jobs = build_jobs(args.course, force=args.force)
+    if args.csv:
+        csv_path = Path(args.csv)
+        if not csv_path.is_absolute():
+            csv_path = (REPO_ROOT / csv_path).resolve()
+        source_label = str(csv_path)
+    else:
+        csv_path = COURSE_CONFIGS[args.course]["csv"]
+        source_label = args.course
+
+    jobs = build_jobs(csv_path, force=args.force)
     en_total = sum(1 for j in jobs if j["lang"] == "en")
     tr_total = sum(1 for j in jobs if j["lang"] == "tr")
     print(
-        f"Kurs={args.course} | model={model_id} | voice_en={voice_en} | voice_tr={voice_tr} | "
+        f"Kaynak={source_label} | hedef={MEDIA_DIR} | model={model_id} | voice_en={voice_en} | voice_tr={voice_tr} | "
         f"toplam_is={len(jobs)} (EN={en_total}, TR={tr_total}) | concurrency={args.concurrency}"
     )
 

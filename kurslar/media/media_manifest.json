@@ -1,0 +1,2102 @@
+{
+  "hello": {
+    "slug": "hello",
+    "turkish": "merhaba",
+    "image_file": "hello.webp",
+    "audio_en_file": "hello.mp3",
+    "audio_tr_file": "hello.mp3"
+  },
+  "hi": {
+    "slug": "hi",
+    "turkish": "selam",
+    "image_file": "hi.webp",
+    "audio_en_file": "hi.mp3",
+    "audio_tr_file": "hi.mp3"
+  },
+  "i": {
+    "slug": "i",
+    "turkish": "ben",
+    "image_file": "i.webp",
+    "audio_en_file": "i.mp3",
+    "audio_tr_file": "i.mp3"
+  },
+  "you": {
+    "slug": "you",
+    "turkish": "sen",
+    "image_file": "you.webp",
+    "audio_en_file": "you.mp3",
+    "audio_tr_file": "you.mp3"
+  },
+  "want": {
+    "slug": "want",
+    "turkish": "istemek",
+    "image_file": "want.webp",
+    "audio_en_file": "want.mp3",
+    "audio_tr_file": "want.mp3"
+  },
+  "water": {
+    "slug": "water",
+    "turkish": "su",
+    "image_file": "water.webp",
+    "audio_en_file": "water.mp3",
+    "audio_tr_file": "water.mp3"
+  },
+  "food": {
+    "slug": "food",
+    "turkish": "yiyecek",
+    "image_file": "food.webp",
+    "audio_en_file": "food.mp3",
+    "audio_tr_file": "food.mp3"
+  },
+  "have": {
+    "slug": "have",
+    "turkish": "sahip olmak",
+    "image_file": "have.webp",
+    "audio_en_file": "have.mp3",
+    "audio_tr_file": "have.mp3"
+  },
+  "yes": {
+    "slug": "yes",
+    "turkish": "evet",
+    "image_file": "yes.webp",
+    "audio_en_file": "yes.mp3",
+    "audio_tr_file": "yes.mp3"
+  },
+  "no": {
+    "slug": "no",
+    "turkish": "hayır",
+    "image_file": "no.webp",
+    "audio_en_file": "no.mp3",
+    "audio_tr_file": "no.mp3"
+  },
+  "give": {
+    "slug": "give",
+    "turkish": "vermek",
+    "image_file": "give.webp",
+    "audio_en_file": "give.mp3",
+    "audio_tr_file": "give.mp3"
+  },
+  "take": {
+    "slug": "take",
+    "turkish": "almak (götürmek)",
+    "image_file": "take.webp",
+    "audio_en_file": "take.mp3",
+    "audio_tr_file": "take.mp3"
+  },
+  "do": {
+    "slug": "do",
+    "turkish": "yapmak",
+    "image_file": "do.webp",
+    "audio_en_file": "do.mp3",
+    "audio_tr_file": "do.mp3"
+  },
+  "not": {
+    "slug": "not",
+    "turkish": "değil",
+    "image_file": "not.webp",
+    "audio_en_file": "not.mp3",
+    "audio_tr_file": "not.mp3"
+  },
+  "me": {
+    "slug": "me",
+    "turkish": "bana",
+    "image_file": "me.webp",
+    "audio_en_file": "me.mp3",
+    "audio_tr_file": "me.mp3"
+  },
+  "this": {
+    "slug": "this",
+    "turkish": "bu",
+    "image_file": "this.webp",
+    "audio_en_file": "this.mp3",
+    "audio_tr_file": "this.mp3"
+  },
+  "what": {
+    "slug": "what",
+    "turkish": "ne",
+    "image_file": "what.webp",
+    "audio_en_file": "what.mp3",
+    "audio_tr_file": "what.mp3"
+  },
+  "i am": {
+    "slug": "i_am",
+    "turkish": "ben ...-im / ...-ım",
+    "image_file": "i_am.webp",
+    "audio_en_file": "i_am.mp3",
+    "audio_tr_file": "i_am.mp3"
+  },
+  "good": {
+    "slug": "good",
+    "turkish": "iyi",
+    "image_file": "good.webp",
+    "audio_en_file": "good.mp3",
+    "audio_tr_file": "good.mp3"
+  },
+  "bad": {
+    "slug": "bad",
+    "turkish": "kötü",
+    "image_file": "bad.webp",
+    "audio_en_file": "bad.mp3",
+    "audio_tr_file": "bad.mp3"
+  },
+  "go": {
+    "slug": "go",
+    "turkish": "gitmek",
+    "image_file": "go.webp",
+    "audio_en_file": "go.mp3",
+    "audio_tr_file": "go.mp3"
+  },
+  "home": {
+    "slug": "home",
+    "turkish": "ev (yuva)",
+    "image_file": "home.webp",
+    "audio_en_file": "home.mp3",
+    "audio_tr_file": "home.mp3"
+  },
+  "come": {
+    "slug": "come",
+    "turkish": "gelmek",
+    "image_file": "come.webp",
+    "audio_en_file": "come.mp3",
+    "audio_tr_file": "come.mp3"
+  },
+  "here": {
+    "slug": "here",
+    "turkish": "burada",
+    "image_file": "here.webp",
+    "audio_en_file": "here.mp3",
+    "audio_tr_file": "here.mp3"
+  },
+  "where": {
+    "slug": "where",
+    "turkish": "nerede",
+    "image_file": "where.webp",
+    "audio_en_file": "where.mp3",
+    "audio_tr_file": "where.mp3"
+  },
+  "there": {
+    "slug": "there",
+    "turkish": "orada",
+    "image_file": "there.webp",
+    "audio_en_file": "there.mp3",
+    "audio_tr_file": "there.mp3"
+  },
+  "stay": {
+    "slug": "stay",
+    "turkish": "kalmak",
+    "image_file": "stay.webp",
+    "audio_en_file": "stay.mp3",
+    "audio_tr_file": "stay.mp3"
+  },
+  "sleep": {
+    "slug": "sleep",
+    "turkish": "uyumak",
+    "image_file": "sleep.webp",
+    "audio_en_file": "sleep.mp3",
+    "audio_tr_file": "sleep.mp3"
+  },
+  "to": {
+    "slug": "to",
+    "turkish": "ye/ya (yönelme)",
+    "image_file": "to.webp",
+    "audio_en_file": "to.mp3",
+    "audio_tr_file": "to.mp3"
+  },
+  "bed": {
+    "slug": "bed",
+    "turkish": "yatak",
+    "image_file": "bed.webp",
+    "audio_en_file": "bed.mp3",
+    "audio_tr_file": "bed.mp3"
+  },
+  "you are": {
+    "slug": "you_are",
+    "turkish": "sen ...-sin / ...-sın",
+    "image_file": "you_are.webp",
+    "audio_en_file": "you_are.mp3",
+    "audio_tr_file": "you_are.mp3"
+  },
+  "tired": {
+    "slug": "tired",
+    "turkish": "yorgun",
+    "image_file": "tired.webp",
+    "audio_en_file": "tired.mp3",
+    "audio_tr_file": "tired.mp3"
+  },
+  "house": {
+    "slug": "house",
+    "turkish": "ev (bina)",
+    "image_file": "house.webp",
+    "audio_en_file": "house.mp3",
+    "audio_tr_file": "house.mp3"
+  },
+  "my": {
+    "slug": "my",
+    "turkish": "benim",
+    "image_file": "my.webp",
+    "audio_en_file": "my.mp3",
+    "audio_tr_file": "my.mp3"
+  },
+  "bag": {
+    "slug": "bag",
+    "turkish": "çanta",
+    "image_file": "bag.webp",
+    "audio_en_file": "bag.mp3",
+    "audio_tr_file": "bag.mp3"
+  },
+  "write": {
+    "slug": "write",
+    "turkish": "yazmak",
+    "image_file": "write.webp",
+    "audio_en_file": "write.mp3",
+    "audio_tr_file": "write.mp3"
+  },
+  "pen": {
+    "slug": "pen",
+    "turkish": "tükenmez kalem",
+    "image_file": "pen.webp",
+    "audio_en_file": "pen.mp3",
+    "audio_tr_file": "pen.mp3"
+  },
+  "pencil": {
+    "slug": "pencil",
+    "turkish": "kurşun kalem",
+    "image_file": "pencil.webp",
+    "audio_en_file": "pencil.mp3",
+    "audio_tr_file": "pencil.mp3"
+  },
+  "notebook": {
+    "slug": "notebook",
+    "turkish": "defter",
+    "image_file": "notebook.webp",
+    "audio_en_file": "notebook.mp3",
+    "audio_tr_file": "notebook.mp3"
+  },
+  "paper": {
+    "slug": "paper",
+    "turkish": "kağıt",
+    "image_file": "paper.webp",
+    "audio_en_file": "paper.mp3",
+    "audio_tr_file": "paper.mp3"
+  },
+  "open": {
+    "slug": "open",
+    "turkish": "açmak",
+    "image_file": "open.webp",
+    "audio_en_file": "open.mp3",
+    "audio_tr_file": "open.mp3"
+  },
+  "the": {
+    "slug": "the",
+    "turkish": "bilinen (tanımlık)",
+    "image_file": "the.webp",
+    "audio_en_file": "the.mp3",
+    "audio_tr_file": "the.mp3"
+  },
+  "door": {
+    "slug": "door",
+    "turkish": "kapı",
+    "image_file": "door.webp",
+    "audio_en_file": "door.mp3",
+    "audio_tr_file": "door.mp3"
+  },
+  "close": {
+    "slug": "close",
+    "turkish": "kapatmak",
+    "image_file": "close.webp",
+    "audio_en_file": "close.mp3",
+    "audio_tr_file": "close.mp3"
+  },
+  "window": {
+    "slug": "window",
+    "turkish": "pencere",
+    "image_file": "window.webp",
+    "audio_en_file": "window.mp3",
+    "audio_tr_file": "window.mp3"
+  },
+  "like": {
+    "slug": "like",
+    "turkish": "sevmek / hoşlanmak",
+    "image_file": "like.webp",
+    "audio_en_file": "like.mp3",
+    "audio_tr_file": "like.mp3"
+  },
+  "a": {
+    "slug": "a",
+    "turkish": "bir",
+    "image_file": "a.webp",
+    "audio_en_file": "a.mp3",
+    "audio_tr_file": "a.mp3"
+  },
+  "read": {
+    "slug": "read",
+    "turkish": "okumak",
+    "image_file": "read.webp",
+    "audio_en_file": "read.mp3",
+    "audio_tr_file": "read.mp3"
+  },
+  "book": {
+    "slug": "book",
+    "turkish": "kitap",
+    "image_file": "book.webp",
+    "audio_en_file": "book.mp3",
+    "audio_tr_file": "book.mp3"
+  },
+  "please": {
+    "slug": "please",
+    "turkish": "lütfen",
+    "image_file": "please.webp",
+    "audio_en_file": "please.mp3",
+    "audio_tr_file": "please.mp3"
+  },
+  "thanks": {
+    "slug": "thanks",
+    "turkish": "teşekkürler",
+    "image_file": "thanks.webp",
+    "audio_en_file": "thanks.mp3",
+    "audio_tr_file": "thanks.mp3"
+  },
+  "thank you": {
+    "slug": "thank_you",
+    "turkish": "teşekkür ederim",
+    "image_file": "thank_you.webp",
+    "audio_en_file": "thank_you.mp3",
+    "audio_tr_file": "thank_you.mp3"
+  },
+  "name": {
+    "slug": "name",
+    "turkish": "isim / ad",
+    "image_file": "name.webp",
+    "audio_en_file": "name.mp3",
+    "audio_tr_file": "name.mp3"
+  },
+  "man": {
+    "slug": "man",
+    "turkish": "adam",
+    "image_file": "man.webp",
+    "audio_en_file": "man.mp3",
+    "audio_tr_file": "man.mp3"
+  },
+  "woman": {
+    "slug": "woman",
+    "turkish": "kadın",
+    "image_file": "woman.webp",
+    "audio_en_file": "woman.mp3",
+    "audio_tr_file": "woman.mp3"
+  },
+  "who": {
+    "slug": "who",
+    "turkish": "kim",
+    "image_file": "who.webp",
+    "audio_en_file": "who.mp3",
+    "audio_tr_file": "who.mp3"
+  },
+  "boy": {
+    "slug": "boy",
+    "turkish": "erkek çocuk",
+    "image_file": "boy.webp",
+    "audio_en_file": "boy.mp3",
+    "audio_tr_file": "boy.mp3"
+  },
+  "girl": {
+    "slug": "girl",
+    "turkish": "kız çocuk",
+    "image_file": "girl.webp",
+    "audio_en_file": "girl.mp3",
+    "audio_tr_file": "girl.mp3"
+  },
+  "he": {
+    "slug": "he",
+    "turkish": "o (erkek)",
+    "image_file": "he.webp",
+    "audio_en_file": "he.mp3",
+    "audio_tr_file": "he.mp3"
+  },
+  "he is": {
+    "slug": "he_is",
+    "turkish": "o ...-dir (erkek)",
+    "image_file": "he_is.webp",
+    "audio_en_file": "he_is.mp3",
+    "audio_tr_file": "he_is.mp3"
+  },
+  "big": {
+    "slug": "big",
+    "turkish": "büyük",
+    "image_file": "big.webp",
+    "audio_en_file": "big.mp3",
+    "audio_tr_file": "big.mp3"
+  },
+  "small": {
+    "slug": "small",
+    "turkish": "küçük",
+    "image_file": "small.webp",
+    "audio_en_file": "small.mp3",
+    "audio_tr_file": "small.mp3"
+  },
+  "she": {
+    "slug": "she",
+    "turkish": "o (kadın)",
+    "image_file": "she.webp",
+    "audio_en_file": "she.mp3",
+    "audio_tr_file": "she.mp3"
+  },
+  "she is": {
+    "slug": "she_is",
+    "turkish": "o ...-dir (kadın)",
+    "image_file": "she_is.webp",
+    "audio_en_file": "she_is.mp3",
+    "audio_tr_file": "she_is.mp3"
+  },
+  "nice": {
+    "slug": "nice",
+    "turkish": "hoş / güzel",
+    "image_file": "nice.webp",
+    "audio_en_file": "nice.mp3",
+    "audio_tr_file": "nice.mp3"
+  },
+  "it": {
+    "slug": "it",
+    "turkish": "o (cansız/hayvan)",
+    "image_file": "it.webp",
+    "audio_en_file": "it.mp3",
+    "audio_tr_file": "it.mp3"
+  },
+  "it is": {
+    "slug": "it_is",
+    "turkish": "o ...-dir (nesne/hayvan)",
+    "image_file": "it_is.webp",
+    "audio_en_file": "it_is.mp3",
+    "audio_tr_file": "it_is.mp3"
+  },
+  "mine": {
+    "slug": "mine",
+    "turkish": "benimki",
+    "image_file": "mine.webp",
+    "audio_en_file": "mine.mp3",
+    "audio_tr_file": "mine.mp3"
+  },
+  "is": {
+    "slug": "is",
+    "turkish": "...-dir / -dır (tekil isim / what / this ile)",
+    "image_file": "is.webp",
+    "audio_en_file": "is.mp3",
+    "audio_tr_file": "is.mp3"
+  },
+  "red": {
+    "slug": "red",
+    "turkish": "kırmızı",
+    "image_file": "red.webp",
+    "audio_en_file": "red.mp3",
+    "audio_tr_file": "red.mp3"
+  },
+  "blue": {
+    "slug": "blue",
+    "turkish": "mavi",
+    "image_file": "blue.webp",
+    "audio_en_file": "blue.mp3",
+    "audio_tr_file": "blue.mp3"
+  },
+  "very": {
+    "slug": "very",
+    "turkish": "çok",
+    "image_file": "very.webp",
+    "audio_en_file": "very.mp3",
+    "audio_tr_file": "very.mp3"
+  },
+  "look": {
+    "slug": "look",
+    "turkish": "bakmak",
+    "image_file": "look.webp",
+    "audio_en_file": "look.mp3",
+    "audio_tr_file": "look.mp3"
+  },
+  "see": {
+    "slug": "see",
+    "turkish": "görmek",
+    "image_file": "see.webp",
+    "audio_en_file": "see.mp3",
+    "audio_tr_file": "see.mp3"
+  },
+  "need": {
+    "slug": "need",
+    "turkish": "ihtiyaç duymak",
+    "image_file": "need.webp",
+    "audio_en_file": "need.mp3",
+    "audio_tr_file": "need.mp3"
+  },
+  "help": {
+    "slug": "help",
+    "turkish": "yardım etmek",
+    "image_file": "help.webp",
+    "audio_en_file": "help.mp3",
+    "audio_tr_file": "help.mp3"
+  },
+  "stop": {
+    "slug": "stop",
+    "turkish": "durmak / durdurmak",
+    "image_file": "stop.webp",
+    "audio_en_file": "stop.mp3",
+    "audio_tr_file": "stop.mp3"
+  },
+  "one": {
+    "slug": "one",
+    "turkish": "bir",
+    "image_file": "one.webp",
+    "audio_en_file": "one.mp3",
+    "audio_tr_file": "one.mp3"
+  },
+  "two": {
+    "slug": "two",
+    "turkish": "iki",
+    "image_file": "two.webp",
+    "audio_en_file": "two.mp3",
+    "audio_tr_file": "two.mp3"
+  },
+  "three": {
+    "slug": "three",
+    "turkish": "üç",
+    "image_file": "three.webp",
+    "audio_en_file": "three.mp3",
+    "audio_tr_file": "three.mp3"
+  },
+  "eat": {
+    "slug": "eat",
+    "turkish": "yemek",
+    "image_file": "eat.webp",
+    "audio_en_file": "eat.mp3",
+    "audio_tr_file": "eat.mp3"
+  },
+  "bread": {
+    "slug": "bread",
+    "turkish": "ekmek",
+    "image_file": "bread.webp",
+    "audio_en_file": "bread.mp3",
+    "audio_tr_file": "bread.mp3"
+  },
+  "and": {
+    "slug": "and",
+    "turkish": "ve",
+    "image_file": "and.webp",
+    "audio_en_file": "and.mp3",
+    "audio_tr_file": "and.mp3"
+  },
+  "apple": {
+    "slug": "apple",
+    "turkish": "elma",
+    "image_file": "apple.webp",
+    "audio_en_file": "apple.mp3",
+    "audio_tr_file": "apple.mp3"
+  },
+  "banana": {
+    "slug": "banana",
+    "turkish": "muz",
+    "image_file": "banana.webp",
+    "audio_en_file": "banana.mp3",
+    "audio_tr_file": "banana.mp3"
+  },
+  "hungry": {
+    "slug": "hungry",
+    "turkish": "aç",
+    "image_file": "hungry.webp",
+    "audio_en_file": "hungry.mp3",
+    "audio_tr_file": "hungry.mp3"
+  },
+  "drink": {
+    "slug": "drink",
+    "turkish": "içmek",
+    "image_file": "drink.webp",
+    "audio_en_file": "drink.mp3",
+    "audio_tr_file": "drink.mp3"
+  },
+  "tea": {
+    "slug": "tea",
+    "turkish": "çay",
+    "image_file": "tea.webp",
+    "audio_en_file": "tea.mp3",
+    "audio_tr_file": "tea.mp3"
+  },
+  "or": {
+    "slug": "or",
+    "turkish": "veya",
+    "image_file": "or.webp",
+    "audio_en_file": "or.mp3",
+    "audio_tr_file": "or.mp3"
+  },
+  "coffee": {
+    "slug": "coffee",
+    "turkish": "kahve",
+    "image_file": "coffee.webp",
+    "audio_en_file": "coffee.mp3",
+    "audio_tr_file": "coffee.mp3"
+  },
+  "milk": {
+    "slug": "milk",
+    "turkish": "süt",
+    "image_file": "milk.webp",
+    "audio_en_file": "milk.mp3",
+    "audio_tr_file": "milk.mp3"
+  },
+  "thirsty": {
+    "slug": "thirsty",
+    "turkish": "susamış",
+    "image_file": "thirsty.webp",
+    "audio_en_file": "thirsty.mp3",
+    "audio_tr_file": "thirsty.mp3"
+  },
+  "hot": {
+    "slug": "hot",
+    "turkish": "sıcak",
+    "image_file": "hot.webp",
+    "audio_en_file": "hot.mp3",
+    "audio_tr_file": "hot.mp3"
+  },
+  "cold": {
+    "slug": "cold",
+    "turkish": "soğuk",
+    "image_file": "cold.webp",
+    "audio_en_file": "cold.mp3",
+    "audio_tr_file": "cold.mp3"
+  },
+  "ok": {
+    "slug": "ok",
+    "turkish": "tamam",
+    "image_file": "ok.webp",
+    "audio_en_file": "ok.mp3",
+    "audio_tr_file": "ok.mp3"
+  },
+  "put": {
+    "slug": "put",
+    "turkish": "koymak",
+    "image_file": "put.webp",
+    "audio_en_file": "put.mp3",
+    "audio_tr_file": "put.mp3"
+  },
+  "on": {
+    "slug": "on",
+    "turkish": "üstünde",
+    "image_file": "on.webp",
+    "audio_en_file": "on.mp3",
+    "audio_tr_file": "on.mp3"
+  },
+  "table": {
+    "slug": "table",
+    "turkish": "masa",
+    "image_file": "table.webp",
+    "audio_en_file": "table.mp3",
+    "audio_tr_file": "table.mp3"
+  },
+  "chair": {
+    "slug": "chair",
+    "turkish": "sandalye",
+    "image_file": "chair.webp",
+    "audio_en_file": "chair.mp3",
+    "audio_tr_file": "chair.mp3"
+  },
+  "sit": {
+    "slug": "sit",
+    "turkish": "oturmak",
+    "image_file": "sit.webp",
+    "audio_en_file": "sit.mp3",
+    "audio_tr_file": "sit.mp3"
+  },
+  "stand": {
+    "slug": "stand",
+    "turkish": "ayakta durmak",
+    "image_file": "stand.webp",
+    "audio_en_file": "stand.mp3",
+    "audio_tr_file": "stand.mp3"
+  },
+  "make": {
+    "slug": "make",
+    "turkish": "yapmak",
+    "image_file": "make.webp",
+    "audio_en_file": "make.mp3",
+    "audio_tr_file": "make.mp3"
+  },
+  "kitchen": {
+    "slug": "kitchen",
+    "turkish": "mutfak",
+    "image_file": "kitchen.webp",
+    "audio_en_file": "kitchen.mp3",
+    "audio_tr_file": "kitchen.mp3"
+  },
+  "breakfast": {
+    "slug": "breakfast",
+    "turkish": "kahvaltı",
+    "image_file": "breakfast.webp",
+    "audio_en_file": "breakfast.mp3",
+    "audio_tr_file": "breakfast.mp3"
+  },
+  "lunch": {
+    "slug": "lunch",
+    "turkish": "öğle yemeği",
+    "image_file": "lunch.webp",
+    "audio_en_file": "lunch.mp3",
+    "audio_tr_file": "lunch.mp3"
+  },
+  "dinner": {
+    "slug": "dinner",
+    "turkish": "akşam yemeği",
+    "image_file": "dinner.webp",
+    "audio_en_file": "dinner.mp3",
+    "audio_tr_file": "dinner.mp3"
+  },
+  "in": {
+    "slug": "in",
+    "turkish": "içinde",
+    "image_file": "in.webp",
+    "audio_en_file": "in.mp3",
+    "audio_tr_file": "in.mp3"
+  },
+  "your": {
+    "slug": "your",
+    "turkish": "senin",
+    "image_file": "your.webp",
+    "audio_en_file": "your.mp3",
+    "audio_tr_file": "your.mp3"
+  },
+  "room": {
+    "slug": "room",
+    "turkish": "oda",
+    "image_file": "room.webp",
+    "audio_en_file": "room.mp3",
+    "audio_tr_file": "room.mp3"
+  },
+  "box": {
+    "slug": "box",
+    "turkish": "kutu",
+    "image_file": "box.webp",
+    "audio_en_file": "box.mp3",
+    "audio_tr_file": "box.mp3"
+  },
+  "now": {
+    "slug": "now",
+    "turkish": "şimdi",
+    "image_file": "now.webp",
+    "audio_en_file": "now.mp3",
+    "audio_tr_file": "now.mp3"
+  },
+  "yours": {
+    "slug": "yours",
+    "turkish": "seninki",
+    "image_file": "yours.webp",
+    "audio_en_file": "yours.mp3",
+    "audio_tr_file": "yours.mp3"
+  },
+  "wait": {
+    "slug": "wait",
+    "turkish": "bekle",
+    "image_file": "wait.webp",
+    "audio_en_file": "wait.mp3",
+    "audio_tr_file": "wait.mp3"
+  },
+  "time": {
+    "slug": "time",
+    "turkish": "zaman",
+    "image_file": "time.webp",
+    "audio_en_file": "time.mp3",
+    "audio_tr_file": "time.mp3"
+  },
+  "that": {
+    "slug": "that",
+    "turkish": "şu / ki",
+    "image_file": "that.webp",
+    "audio_en_file": "that.mp3",
+    "audio_tr_file": "that.mp3"
+  },
+  "use": {
+    "slug": "use",
+    "turkish": "kullanmak",
+    "image_file": "use.webp",
+    "audio_en_file": "use.mp3",
+    "audio_tr_file": "use.mp3"
+  },
+  "plate": {
+    "slug": "plate",
+    "turkish": "tabak",
+    "image_file": "plate.webp",
+    "audio_en_file": "plate.mp3",
+    "audio_tr_file": "plate.mp3"
+  },
+  "spoon": {
+    "slug": "spoon",
+    "turkish": "kaşık",
+    "image_file": "spoon.webp",
+    "audio_en_file": "spoon.mp3",
+    "audio_tr_file": "spoon.mp3"
+  },
+  "fork": {
+    "slug": "fork",
+    "turkish": "çatal",
+    "image_file": "fork.webp",
+    "audio_en_file": "fork.mp3",
+    "audio_tr_file": "fork.mp3"
+  },
+  "cup": {
+    "slug": "cup",
+    "turkish": "fincan",
+    "image_file": "cup.webp",
+    "audio_en_file": "cup.mp3",
+    "audio_tr_file": "cup.mp3"
+  },
+  "of": {
+    "slug": "of",
+    "turkish": "-ın / -in",
+    "image_file": "of.webp",
+    "audio_en_file": "of.mp3",
+    "audio_tr_file": "of.mp3"
+  },
+  "glass": {
+    "slug": "glass",
+    "turkish": "bardak",
+    "image_file": "glass.webp",
+    "audio_en_file": "glass.mp3",
+    "audio_tr_file": "glass.mp3"
+  },
+  "knife": {
+    "slug": "knife",
+    "turkish": "bıçak",
+    "image_file": "knife.webp",
+    "audio_en_file": "knife.mp3",
+    "audio_tr_file": "knife.mp3"
+  },
+  "sugar": {
+    "slug": "sugar",
+    "turkish": "şeker",
+    "image_file": "sugar.webp",
+    "audio_en_file": "sugar.mp3",
+    "audio_tr_file": "sugar.mp3"
+  },
+  "salt": {
+    "slug": "salt",
+    "turkish": "tuz",
+    "image_file": "salt.webp",
+    "audio_en_file": "salt.mp3",
+    "audio_tr_file": "salt.mp3"
+  },
+  "love": {
+    "slug": "love",
+    "turkish": "sevmek",
+    "image_file": "love.webp",
+    "audio_en_file": "love.mp3",
+    "audio_tr_file": "love.mp3"
+  },
+  "mother": {
+    "slug": "mother",
+    "turkish": "anne",
+    "image_file": "mother.webp",
+    "audio_en_file": "mother.mp3",
+    "audio_tr_file": "mother.mp3"
+  },
+  "father": {
+    "slug": "father",
+    "turkish": "baba",
+    "image_file": "father.webp",
+    "audio_en_file": "father.mp3",
+    "audio_tr_file": "father.mp3"
+  },
+  "son": {
+    "slug": "son",
+    "turkish": "oğul",
+    "image_file": "son.webp",
+    "audio_en_file": "son.mp3",
+    "audio_tr_file": "son.mp3"
+  },
+  "daughter": {
+    "slug": "daughter",
+    "turkish": "kız evlat",
+    "image_file": "daughter.webp",
+    "audio_en_file": "daughter.mp3",
+    "audio_tr_file": "daughter.mp3"
+  },
+  "sister": {
+    "slug": "sister",
+    "turkish": "kız kardeş",
+    "image_file": "sister.webp",
+    "audio_en_file": "sister.mp3",
+    "audio_tr_file": "sister.mp3"
+  },
+  "brother": {
+    "slug": "brother",
+    "turkish": "erkek kardeş",
+    "image_file": "brother.webp",
+    "audio_en_file": "brother.mp3",
+    "audio_tr_file": "brother.mp3"
+  },
+  "his": {
+    "slug": "his",
+    "turkish": "onun (erkek)",
+    "image_file": "his.webp",
+    "audio_en_file": "his.mp3",
+    "audio_tr_file": "his.mp3"
+  },
+  "her": {
+    "slug": "her",
+    "turkish": "onun (kadın)",
+    "image_file": "her.webp",
+    "audio_en_file": "her.mp3",
+    "audio_tr_file": "her.mp3"
+  },
+  "hers": {
+    "slug": "hers",
+    "turkish": "onunki (kadın)",
+    "image_file": "hers.webp",
+    "audio_en_file": "hers.mp3",
+    "audio_tr_file": "hers.mp3"
+  },
+  "we": {
+    "slug": "we",
+    "turkish": "biz",
+    "image_file": "we.webp",
+    "audio_en_file": "we.mp3",
+    "audio_tr_file": "we.mp3"
+  },
+  "our": {
+    "slug": "our",
+    "turkish": "bizim",
+    "image_file": "our.webp",
+    "audio_en_file": "our.mp3",
+    "audio_tr_file": "our.mp3"
+  },
+  "we are": {
+    "slug": "we_are",
+    "turkish": "biz ...-iz / ...-ız",
+    "image_file": "we_are.webp",
+    "audio_en_file": "we_are.mp3",
+    "audio_tr_file": "we_are.mp3"
+  },
+  "happy": {
+    "slug": "happy",
+    "turkish": "mutlu",
+    "image_file": "happy.webp",
+    "audio_en_file": "happy.mp3",
+    "audio_tr_file": "happy.mp3"
+  },
+  "but": {
+    "slug": "but",
+    "turkish": "ama",
+    "image_file": "but.webp",
+    "audio_en_file": "but.mp3",
+    "audio_tr_file": "but.mp3"
+  },
+  "sad": {
+    "slug": "sad",
+    "turkish": "üzgün",
+    "image_file": "sad.webp",
+    "audio_en_file": "sad.mp3",
+    "audio_tr_file": "sad.mp3"
+  },
+  "family": {
+    "slug": "family",
+    "turkish": "aile",
+    "image_file": "family.webp",
+    "audio_en_file": "family.mp3",
+    "audio_tr_file": "family.mp3"
+  },
+  "they": {
+    "slug": "they",
+    "turkish": "onlar",
+    "image_file": "they.webp",
+    "audio_en_file": "they.mp3",
+    "audio_tr_file": "they.mp3"
+  },
+  "their": {
+    "slug": "their",
+    "turkish": "onların",
+    "image_file": "their.webp",
+    "audio_en_file": "their.mp3",
+    "audio_tr_file": "their.mp3"
+  },
+  "friend": {
+    "slug": "friend",
+    "turkish": "arkadaş",
+    "image_file": "friend.webp",
+    "audio_en_file": "friend.mp3",
+    "audio_tr_file": "friend.mp3"
+  },
+  "play": {
+    "slug": "play",
+    "turkish": "oynamak",
+    "image_file": "play.webp",
+    "audio_en_file": "play.mp3",
+    "audio_tr_file": "play.mp3"
+  },
+  "with": {
+    "slug": "with",
+    "turkish": "ile",
+    "image_file": "with.webp",
+    "audio_en_file": "with.mp3",
+    "audio_tr_file": "with.mp3"
+  },
+  "they are": {
+    "slug": "they_are",
+    "turkish": "onlar ...-lar / ...-ler",
+    "image_file": "they_are.webp",
+    "audio_en_file": "they_are.mp3",
+    "audio_tr_file": "they_are.mp3"
+  },
+  "at": {
+    "slug": "at",
+    "turkish": "-de / -da (yer/saat)",
+    "image_file": "at.webp",
+    "audio_en_file": "at.mp3",
+    "audio_tr_file": "at.mp3"
+  },
+  "school": {
+    "slug": "school",
+    "turkish": "okul",
+    "image_file": "school.webp",
+    "audio_en_file": "school.mp3",
+    "audio_tr_file": "school.mp3"
+  },
+  "are": {
+    "slug": "are",
+    "turkish": "...-dirler / soru yardımcısı (çoğul / are you?)",
+    "image_file": "are.webp",
+    "audio_en_file": "are.mp3",
+    "audio_tr_file": "are.mp3"
+  },
+  "class": {
+    "slug": "class",
+    "turkish": "sınıf / ders",
+    "image_file": "class.webp",
+    "audio_en_file": "class.mp3",
+    "audio_tr_file": "class.mp3"
+  },
+  "teacher": {
+    "slug": "teacher",
+    "turkish": "öğretmen",
+    "image_file": "teacher.webp",
+    "audio_en_file": "teacher.mp3",
+    "audio_tr_file": "teacher.mp3"
+  },
+  "student": {
+    "slug": "student",
+    "turkish": "öğrenci",
+    "image_file": "student.webp",
+    "audio_en_file": "student.mp3",
+    "audio_tr_file": "student.mp3"
+  },
+  "learn": {
+    "slug": "learn",
+    "turkish": "öğrenmek",
+    "image_file": "learn.webp",
+    "audio_en_file": "learn.mp3",
+    "audio_tr_file": "learn.mp3"
+  },
+  "study": {
+    "slug": "study",
+    "turkish": "ders çalışmak",
+    "image_file": "study.webp",
+    "audio_en_file": "study.mp3",
+    "audio_tr_file": "study.mp3"
+  },
+  "desk": {
+    "slug": "desk",
+    "turkish": "sıra",
+    "image_file": "desk.webp",
+    "audio_en_file": "desk.mp3",
+    "audio_tr_file": "desk.mp3"
+  },
+  "board": {
+    "slug": "board",
+    "turkish": "tahta",
+    "image_file": "board.webp",
+    "audio_en_file": "board.mp3",
+    "audio_tr_file": "board.mp3"
+  },
+  "eraser": {
+    "slug": "eraser",
+    "turkish": "silgi",
+    "image_file": "eraser.webp",
+    "audio_en_file": "eraser.mp3",
+    "audio_tr_file": "eraser.mp3"
+  },
+  "ruler": {
+    "slug": "ruler",
+    "turkish": "cetvel",
+    "image_file": "ruler.webp",
+    "audio_en_file": "ruler.mp3",
+    "audio_tr_file": "ruler.mp3"
+  },
+  "call": {
+    "slug": "call",
+    "turkish": "aramak",
+    "image_file": "call.webp",
+    "audio_en_file": "call.mp3",
+    "audio_tr_file": "call.mp3"
+  },
+  "phone": {
+    "slug": "phone",
+    "turkish": "telefon",
+    "image_file": "phone.webp",
+    "audio_en_file": "phone.mp3",
+    "audio_tr_file": "phone.mp3"
+  },
+  "computer": {
+    "slug": "computer",
+    "turkish": "bilgisayar",
+    "image_file": "computer.webp",
+    "audio_en_file": "computer.mp3",
+    "audio_tr_file": "computer.mp3"
+  },
+  "picture": {
+    "slug": "picture",
+    "turkish": "resim",
+    "image_file": "picture.webp",
+    "audio_en_file": "picture.mp3",
+    "audio_tr_file": "picture.mp3"
+  },
+  "work": {
+    "slug": "work",
+    "turkish": "iş",
+    "image_file": "work.webp",
+    "audio_en_file": "work.mp3",
+    "audio_tr_file": "work.mp3"
+  },
+  "busy": {
+    "slug": "busy",
+    "turkish": "meşgul",
+    "image_file": "busy.webp",
+    "audio_en_file": "busy.mp3",
+    "audio_tr_file": "busy.mp3"
+  },
+  "for": {
+    "slug": "for",
+    "turkish": "için",
+    "image_file": "for.webp",
+    "audio_en_file": "for.mp3",
+    "audio_tr_file": "for.mp3"
+  },
+  "live": {
+    "slug": "live",
+    "turkish": "yaşamak",
+    "image_file": "live.webp",
+    "audio_en_file": "live.mp3",
+    "audio_tr_file": "live.mp3"
+  },
+  "can": {
+    "slug": "can",
+    "turkish": "yapabilmek",
+    "image_file": "can.webp",
+    "audio_en_file": "can.mp3",
+    "audio_tr_file": "can.mp3"
+  },
+  "how": {
+    "slug": "how",
+    "turkish": "nasıl",
+    "image_file": "how.webp",
+    "audio_en_file": "how.mp3",
+    "audio_tr_file": "how.mp3"
+  },
+  "much": {
+    "slug": "much",
+    "turkish": "çok (miktar)",
+    "image_file": "much.webp",
+    "audio_en_file": "much.mp3",
+    "audio_tr_file": "much.mp3"
+  },
+  "without": {
+    "slug": "without",
+    "turkish": "-sız / -siz",
+    "image_file": "without.webp",
+    "audio_en_file": "without.mp3",
+    "audio_tr_file": "without.mp3"
+  },
+  "money": {
+    "slug": "money",
+    "turkish": "para",
+    "image_file": "money.webp",
+    "audio_en_file": "money.mp3",
+    "audio_tr_file": "money.mp3"
+  },
+  "buy": {
+    "slug": "buy",
+    "turkish": "satın almak",
+    "image_file": "buy.webp",
+    "audio_en_file": "buy.mp3",
+    "audio_tr_file": "buy.mp3"
+  },
+  "pay": {
+    "slug": "pay",
+    "turkish": "ödemek",
+    "image_file": "pay.webp",
+    "audio_en_file": "pay.mp3",
+    "audio_tr_file": "pay.mp3"
+  },
+  "market": {
+    "slug": "market",
+    "turkish": "market",
+    "image_file": "market.webp",
+    "audio_en_file": "market.mp3",
+    "audio_tr_file": "market.mp3"
+  },
+  "shop": {
+    "slug": "shop",
+    "turkish": "dükkan",
+    "image_file": "shop.webp",
+    "audio_en_file": "shop.mp3",
+    "audio_tr_file": "shop.mp3"
+  },
+  "get": {
+    "slug": "get",
+    "turkish": "almak / elde etmek",
+    "image_file": "get.webp",
+    "audio_en_file": "get.mp3",
+    "audio_tr_file": "get.mp3"
+  },
+  "four": {
+    "slug": "four",
+    "turkish": "dört",
+    "image_file": "four.webp",
+    "audio_en_file": "four.mp3",
+    "audio_tr_file": "four.mp3"
+  },
+  "five": {
+    "slug": "five",
+    "turkish": "beş",
+    "image_file": "five.webp",
+    "audio_en_file": "five.mp3",
+    "audio_tr_file": "five.mp3"
+  },
+  "six": {
+    "slug": "six",
+    "turkish": "altı",
+    "image_file": "six.webp",
+    "audio_en_file": "six.mp3",
+    "audio_tr_file": "six.mp3"
+  },
+  "feel": {
+    "slug": "feel",
+    "turkish": "hissetmek",
+    "image_file": "feel.webp",
+    "audio_en_file": "feel.mp3",
+    "audio_tr_file": "feel.mp3"
+  },
+  "sick": {
+    "slug": "sick",
+    "turkish": "hasta",
+    "image_file": "sick.webp",
+    "audio_en_file": "sick.mp3",
+    "audio_tr_file": "sick.mp3"
+  },
+  "doctor": {
+    "slug": "doctor",
+    "turkish": "doktor",
+    "image_file": "doctor.webp",
+    "audio_en_file": "doctor.mp3",
+    "audio_tr_file": "doctor.mp3"
+  },
+  "medicine": {
+    "slug": "medicine",
+    "turkish": "ilaç",
+    "image_file": "medicine.webp",
+    "audio_en_file": "medicine.mp3",
+    "audio_tr_file": "medicine.mp3"
+  },
+  "hospital": {
+    "slug": "hospital",
+    "turkish": "hastane",
+    "image_file": "hospital.webp",
+    "audio_en_file": "hospital.mp3",
+    "audio_tr_file": "hospital.mp3"
+  },
+  "hurt": {
+    "slug": "hurt",
+    "turkish": "acımak",
+    "image_file": "hurt.webp",
+    "audio_en_file": "hurt.mp3",
+    "audio_tr_file": "hurt.mp3"
+  },
+  "pain": {
+    "slug": "pain",
+    "turkish": "ağrı",
+    "image_file": "pain.webp",
+    "audio_en_file": "pain.mp3",
+    "audio_tr_file": "pain.mp3"
+  },
+  "well": {
+    "slug": "well",
+    "turkish": "iyi / sağlıklı",
+    "image_file": "well.webp",
+    "audio_en_file": "well.mp3",
+    "audio_tr_file": "well.mp3"
+  },
+  "wash": {
+    "slug": "wash",
+    "turkish": "yıkamak",
+    "image_file": "wash.webp",
+    "audio_en_file": "wash.mp3",
+    "audio_tr_file": "wash.mp3"
+  },
+  "clean": {
+    "slug": "clean",
+    "turkish": "temiz",
+    "image_file": "clean.webp",
+    "audio_en_file": "clean.mp3",
+    "audio_tr_file": "clean.mp3"
+  },
+  "dirty": {
+    "slug": "dirty",
+    "turkish": "kirli",
+    "image_file": "dirty.webp",
+    "audio_en_file": "dirty.mp3",
+    "audio_tr_file": "dirty.mp3"
+  },
+  "hand": {
+    "slug": "hand",
+    "turkish": "el",
+    "image_file": "hand.webp",
+    "audio_en_file": "hand.mp3",
+    "audio_tr_file": "hand.mp3"
+  },
+  "face": {
+    "slug": "face",
+    "turkish": "yüz",
+    "image_file": "face.webp",
+    "audio_en_file": "face.mp3",
+    "audio_tr_file": "face.mp3"
+  },
+  "soap": {
+    "slug": "soap",
+    "turkish": "sabun",
+    "image_file": "soap.webp",
+    "audio_en_file": "soap.mp3",
+    "audio_tr_file": "soap.mp3"
+  },
+  "towel": {
+    "slug": "towel",
+    "turkish": "havlu",
+    "image_file": "towel.webp",
+    "audio_en_file": "towel.mp3",
+    "audio_tr_file": "towel.mp3"
+  },
+  "bathroom": {
+    "slug": "bathroom",
+    "turkish": "banyo",
+    "image_file": "bathroom.webp",
+    "audio_en_file": "bathroom.mp3",
+    "audio_tr_file": "bathroom.mp3"
+  },
+  "toilet": {
+    "slug": "toilet",
+    "turkish": "tuvalet",
+    "image_file": "toilet.webp",
+    "audio_en_file": "toilet.mp3",
+    "audio_tr_file": "toilet.mp3"
+  },
+  "new": {
+    "slug": "new",
+    "turkish": "yeni",
+    "image_file": "new.webp",
+    "audio_en_file": "new.mp3",
+    "audio_tr_file": "new.mp3"
+  },
+  "old": {
+    "slug": "old",
+    "turkish": "eski",
+    "image_file": "old.webp",
+    "audio_en_file": "old.mp3",
+    "audio_tr_file": "old.mp3"
+  },
+  "green": {
+    "slug": "green",
+    "turkish": "yeşil",
+    "image_file": "green.webp",
+    "audio_en_file": "green.mp3",
+    "audio_tr_file": "green.mp3"
+  },
+  "yellow": {
+    "slug": "yellow",
+    "turkish": "sarı",
+    "image_file": "yellow.webp",
+    "audio_en_file": "yellow.mp3",
+    "audio_tr_file": "yellow.mp3"
+  },
+  "walk": {
+    "slug": "walk",
+    "turkish": "yürümek",
+    "image_file": "walk.webp",
+    "audio_en_file": "walk.mp3",
+    "audio_tr_file": "walk.mp3"
+  },
+  "run": {
+    "slug": "run",
+    "turkish": "koşmak",
+    "image_file": "run.webp",
+    "audio_en_file": "run.mp3",
+    "audio_tr_file": "run.mp3"
+  },
+  "fast": {
+    "slug": "fast",
+    "turkish": "hızlı",
+    "image_file": "fast.webp",
+    "audio_en_file": "fast.mp3",
+    "audio_tr_file": "fast.mp3"
+  },
+  "slow": {
+    "slug": "slow",
+    "turkish": "yavaş",
+    "image_file": "slow.webp",
+    "audio_en_file": "slow.mp3",
+    "audio_tr_file": "slow.mp3"
+  },
+  "car": {
+    "slug": "car",
+    "turkish": "araba",
+    "image_file": "car.webp",
+    "audio_en_file": "car.mp3",
+    "audio_tr_file": "car.mp3"
+  },
+  "bus": {
+    "slug": "bus",
+    "turkish": "otobüs",
+    "image_file": "bus.webp",
+    "audio_en_file": "bus.mp3",
+    "audio_tr_file": "bus.mp3"
+  },
+  "road": {
+    "slug": "road",
+    "turkish": "yol",
+    "image_file": "road.webp",
+    "audio_en_file": "road.mp3",
+    "audio_tr_file": "road.mp3"
+  },
+  "street": {
+    "slug": "street",
+    "turkish": "cadde",
+    "image_file": "street.webp",
+    "audio_en_file": "street.mp3",
+    "audio_tr_file": "street.mp3"
+  },
+  "from": {
+    "slug": "from",
+    "turkish": "den/dan",
+    "image_file": "from.webp",
+    "audio_en_file": "from.mp3",
+    "audio_tr_file": "from.mp3"
+  },
+  "city": {
+    "slug": "city",
+    "turkish": "şehir",
+    "image_file": "city.webp",
+    "audio_en_file": "city.mp3",
+    "audio_tr_file": "city.mp3"
+  },
+  "park": {
+    "slug": "park",
+    "turkish": "park",
+    "image_file": "park.webp",
+    "audio_en_file": "park.mp3",
+    "audio_tr_file": "park.mp3"
+  },
+  "near": {
+    "slug": "near",
+    "turkish": "yakın",
+    "image_file": "near.webp",
+    "audio_en_file": "near.mp3",
+    "audio_tr_file": "near.mp3"
+  },
+  "far": {
+    "slug": "far",
+    "turkish": "uzak",
+    "image_file": "far.webp",
+    "audio_en_file": "far.mp3",
+    "audio_tr_file": "far.mp3"
+  },
+  "find": {
+    "slug": "find",
+    "turkish": "bulmak",
+    "image_file": "find.webp",
+    "audio_en_file": "find.mp3",
+    "audio_tr_file": "find.mp3"
+  },
+  "lose": {
+    "slug": "lose",
+    "turkish": "kaybetmek",
+    "image_file": "lose.webp",
+    "audio_en_file": "lose.mp3",
+    "audio_tr_file": "lose.mp3"
+  },
+  "bring": {
+    "slug": "bring",
+    "turkish": "getirmek",
+    "image_file": "bring.webp",
+    "audio_en_file": "bring.mp3",
+    "audio_tr_file": "bring.mp3"
+  },
+  "hold": {
+    "slug": "hold",
+    "turkish": "tutmak",
+    "image_file": "hold.webp",
+    "audio_en_file": "hold.mp3",
+    "audio_tr_file": "hold.mp3"
+  },
+  "seven": {
+    "slug": "seven",
+    "turkish": "yedi",
+    "image_file": "seven.webp",
+    "audio_en_file": "seven.mp3",
+    "audio_tr_file": "seven.mp3"
+  },
+  "eight": {
+    "slug": "eight",
+    "turkish": "sekiz",
+    "image_file": "eight.webp",
+    "audio_en_file": "eight.mp3",
+    "audio_tr_file": "eight.mp3"
+  },
+  "nine": {
+    "slug": "nine",
+    "turkish": "dokuz",
+    "image_file": "nine.webp",
+    "audio_en_file": "nine.mp3",
+    "audio_tr_file": "nine.mp3"
+  },
+  "ten": {
+    "slug": "ten",
+    "turkish": "on",
+    "image_file": "ten.webp",
+    "audio_en_file": "ten.mp3",
+    "audio_tr_file": "ten.mp3"
+  },
+  "change": {
+    "slug": "change",
+    "turkish": "değiştirmek",
+    "image_file": "change.webp",
+    "audio_en_file": "change.mp3",
+    "audio_tr_file": "change.mp3"
+  },
+  "same": {
+    "slug": "same",
+    "turkish": "aynı",
+    "image_file": "same.webp",
+    "audio_en_file": "same.mp3",
+    "audio_tr_file": "same.mp3"
+  },
+  "different": {
+    "slug": "different",
+    "turkish": "farklı",
+    "image_file": "different.webp",
+    "audio_en_file": "different.mp3",
+    "audio_tr_file": "different.mp3"
+  },
+  "easy": {
+    "slug": "easy",
+    "turkish": "kolay",
+    "image_file": "easy.webp",
+    "audio_en_file": "easy.mp3",
+    "audio_tr_file": "easy.mp3"
+  },
+  "hard": {
+    "slug": "hard",
+    "turkish": "zor / sert",
+    "image_file": "hard.webp",
+    "audio_en_file": "hard.mp3",
+    "audio_tr_file": "hard.mp3"
+  },
+  "white": {
+    "slug": "white",
+    "turkish": "beyaz",
+    "image_file": "white.webp",
+    "audio_en_file": "white.mp3",
+    "audio_tr_file": "white.mp3"
+  },
+  "black": {
+    "slug": "black",
+    "turkish": "siyah",
+    "image_file": "black.webp",
+    "audio_en_file": "black.mp3",
+    "audio_tr_file": "black.mp3"
+  },
+  "orange": {
+    "slug": "orange",
+    "turkish": "turuncu",
+    "image_file": "orange.webp",
+    "audio_en_file": "orange.mp3",
+    "audio_tr_file": "orange.mp3"
+  },
+  "free": {
+    "slug": "free",
+    "turkish": "boş / ücretsiz",
+    "image_file": "free.webp",
+    "audio_en_file": "free.mp3",
+    "audio_tr_file": "free.mp3"
+  },
+  "right": {
+    "slug": "right",
+    "turkish": "doğru / sağ",
+    "image_file": "right.webp",
+    "audio_en_file": "right.mp3",
+    "audio_tr_file": "right.mp3"
+  },
+  "wrong": {
+    "slug": "wrong",
+    "turkish": "yanlış",
+    "image_file": "wrong.webp",
+    "audio_en_file": "wrong.mp3",
+    "audio_tr_file": "wrong.mp3"
+  },
+  "long": {
+    "slug": "long",
+    "turkish": "uzun",
+    "image_file": "long.webp",
+    "audio_en_file": "long.mp3",
+    "audio_tr_file": "long.mp3"
+  },
+  "short": {
+    "slug": "short",
+    "turkish": "kısa",
+    "image_file": "short.webp",
+    "audio_en_file": "short.mp3",
+    "audio_tr_file": "short.mp3"
+  },
+  "start": {
+    "slug": "start",
+    "turkish": "başlamak",
+    "image_file": "start.webp",
+    "audio_en_file": "start.mp3",
+    "audio_tr_file": "start.mp3"
+  },
+  "finish": {
+    "slug": "finish",
+    "turkish": "bitirmek",
+    "image_file": "finish.webp",
+    "audio_en_file": "finish.mp3",
+    "audio_tr_file": "finish.mp3"
+  },
+  "ready": {
+    "slug": "ready",
+    "turkish": "hazır",
+    "image_file": "ready.webp",
+    "audio_en_file": "ready.mp3",
+    "audio_tr_file": "ready.mp3"
+  },
+  "today": {
+    "slug": "today",
+    "turkish": "bugün",
+    "image_file": "today.webp",
+    "audio_en_file": "today.mp3",
+    "audio_tr_file": "today.mp3"
+  },
+  "tomorrow": {
+    "slug": "tomorrow",
+    "turkish": "yarın",
+    "image_file": "tomorrow.webp",
+    "audio_en_file": "tomorrow.mp3",
+    "audio_tr_file": "tomorrow.mp3"
+  },
+  "morning": {
+    "slug": "morning",
+    "turkish": "sabah",
+    "image_file": "morning.webp",
+    "audio_en_file": "morning.mp3",
+    "audio_tr_file": "morning.mp3"
+  },
+  "night": {
+    "slug": "night",
+    "turkish": "gece",
+    "image_file": "night.webp",
+    "audio_en_file": "night.mp3",
+    "audio_tr_file": "night.mp3"
+  },
+  "try": {
+    "slug": "try",
+    "turkish": "denemek",
+    "image_file": "try.webp",
+    "audio_en_file": "try.mp3",
+    "audio_tr_file": "try.mp3"
+  },
+  "again": {
+    "slug": "again",
+    "turkish": "tekrar",
+    "image_file": "again.webp",
+    "audio_en_file": "again.mp3",
+    "audio_tr_file": "again.mp3"
+  },
+  "some": {
+    "slug": "some",
+    "turkish": "biraz",
+    "image_file": "some.webp",
+    "audio_en_file": "some.mp3",
+    "audio_tr_file": "some.mp3"
+  },
+  "more": {
+    "slug": "more",
+    "turkish": "daha fazla",
+    "image_file": "more.webp",
+    "audio_en_file": "more.mp3",
+    "audio_tr_file": "more.mp3"
+  },
+  "enough": {
+    "slug": "enough",
+    "turkish": "yeterli",
+    "image_file": "enough.webp",
+    "audio_en_file": "enough.mp3",
+    "audio_tr_file": "enough.mp3"
+  },
+  "all": {
+    "slug": "all",
+    "turkish": "hepsi",
+    "image_file": "all.webp",
+    "audio_en_file": "all.mp3",
+    "audio_tr_file": "all.mp3"
+  },
+  "wake up": {
+    "slug": "wake_up",
+    "turkish": "uyanmak",
+    "image_file": "wake_up.webp",
+    "audio_en_file": "wake_up.mp3",
+    "audio_tr_file": "wake_up.mp3"
+  },
+  "day": {
+    "slug": "day",
+    "turkish": "gün",
+    "image_file": "day.webp",
+    "audio_en_file": "day.mp3",
+    "audio_tr_file": "day.mp3"
+  },
+  "week": {
+    "slug": "week",
+    "turkish": "hafta",
+    "image_file": "week.webp",
+    "audio_en_file": "week.mp3",
+    "audio_tr_file": "week.mp3"
+  },
+  "afternoon": {
+    "slug": "afternoon",
+    "turkish": "öğleden sonra",
+    "image_file": "afternoon.webp",
+    "audio_en_file": "afternoon.mp3",
+    "audio_tr_file": "afternoon.mp3"
+  },
+  "turn on": {
+    "slug": "turn_on",
+    "turkish": "açmak (elektronik)",
+    "image_file": "turn_on.webp",
+    "audio_en_file": "turn_on.mp3",
+    "audio_tr_file": "turn_on.mp3"
+  },
+  "turn off": {
+    "slug": "turn_off",
+    "turkish": "kapatmak (elektronik)",
+    "image_file": "turn_off.webp",
+    "audio_en_file": "turn_off.mp3",
+    "audio_tr_file": "turn_off.mp3"
+  },
+  "leave": {
+    "slug": "leave",
+    "turkish": "ayrılmak",
+    "image_file": "leave.webp",
+    "audio_en_file": "leave.mp3",
+    "audio_tr_file": "leave.mp3"
+  },
+  "evening": {
+    "slug": "evening",
+    "turkish": "akşam",
+    "image_file": "evening.webp",
+    "audio_en_file": "evening.mp3",
+    "audio_tr_file": "evening.mp3"
+  },
+  "month": {
+    "slug": "month",
+    "turkish": "ay",
+    "image_file": "month.webp",
+    "audio_en_file": "month.mp3",
+    "audio_tr_file": "month.mp3"
+  },
+  "year": {
+    "slug": "year",
+    "turkish": "yıl",
+    "image_file": "year.webp",
+    "audio_en_file": "year.mp3",
+    "audio_tr_file": "year.mp3"
+  },
+  "hear": {
+    "slug": "hear",
+    "turkish": "duymak",
+    "image_file": "hear.webp",
+    "audio_en_file": "hear.mp3",
+    "audio_tr_file": "hear.mp3"
+  },
+  "listen": {
+    "slug": "listen",
+    "turkish": "dinlemek",
+    "image_file": "listen.webp",
+    "audio_en_file": "listen.mp3",
+    "audio_tr_file": "listen.mp3"
+  },
+  "speak": {
+    "slug": "speak",
+    "turkish": "konuşmak",
+    "image_file": "speak.webp",
+    "audio_en_file": "speak.mp3",
+    "audio_tr_file": "speak.mp3"
+  },
+  "talk": {
+    "slug": "talk",
+    "turkish": "konuşmak",
+    "image_file": "talk.webp",
+    "audio_en_file": "talk.mp3",
+    "audio_tr_file": "talk.mp3"
+  },
+  "say": {
+    "slug": "say",
+    "turkish": "söylemek",
+    "image_file": "say.webp",
+    "audio_en_file": "say.mp3",
+    "audio_tr_file": "say.mp3"
+  },
+  "tell": {
+    "slug": "tell",
+    "turkish": "anlatmak",
+    "image_file": "tell.webp",
+    "audio_en_file": "tell.mp3",
+    "audio_tr_file": "tell.mp3"
+  },
+  "ask": {
+    "slug": "ask",
+    "turkish": "sormak",
+    "image_file": "ask.webp",
+    "audio_en_file": "ask.mp3",
+    "audio_tr_file": "ask.mp3"
+  },
+  "answer": {
+    "slug": "answer",
+    "turkish": "cevaplamak",
+    "image_file": "answer.webp",
+    "audio_en_file": "answer.mp3",
+    "audio_tr_file": "answer.mp3"
+  },
+  "question": {
+    "slug": "question",
+    "turkish": "soru",
+    "image_file": "question.webp",
+    "audio_en_file": "question.mp3",
+    "audio_tr_file": "question.mp3"
+  },
+  "word": {
+    "slug": "word",
+    "turkish": "kelime",
+    "image_file": "word.webp",
+    "audio_en_file": "word.mp3",
+    "audio_tr_file": "word.mp3"
+  },
+  "know": {
+    "slug": "know",
+    "turkish": "bilmek",
+    "image_file": "know.webp",
+    "audio_en_file": "know.mp3",
+    "audio_tr_file": "know.mp3"
+  },
+  "think": {
+    "slug": "think",
+    "turkish": "düşünmek",
+    "image_file": "think.webp",
+    "audio_en_file": "think.mp3",
+    "audio_tr_file": "think.mp3"
+  },
+  "show": {
+    "slug": "show",
+    "turkish": "göstermek",
+    "image_file": "show.webp",
+    "audio_en_file": "show.mp3",
+    "audio_tr_file": "show.mp3"
+  },
+  "watch": {
+    "slug": "watch",
+    "turkish": "kol saati",
+    "image_file": "watch.webp",
+    "audio_en_file": "watch.mp3",
+    "audio_tr_file": "watch.mp3"
+  },
+  "cook": {
+    "slug": "cook",
+    "turkish": "aşçı",
+    "image_file": "cook.webp",
+    "audio_en_file": "cook.mp3",
+    "audio_tr_file": "cook.mp3"
+  },
+  "meat": {
+    "slug": "meat",
+    "turkish": "et",
+    "image_file": "meat.webp",
+    "audio_en_file": "meat.mp3",
+    "audio_tr_file": "meat.mp3"
+  },
+  "chicken": {
+    "slug": "chicken",
+    "turkish": "tavuk",
+    "image_file": "chicken.webp",
+    "audio_en_file": "chicken.mp3",
+    "audio_tr_file": "chicken.mp3"
+  },
+  "fish": {
+    "slug": "fish",
+    "turkish": "balık",
+    "image_file": "fish.webp",
+    "audio_en_file": "fish.mp3",
+    "audio_tr_file": "fish.mp3"
+  },
+  "egg": {
+    "slug": "egg",
+    "turkish": "yumurta",
+    "image_file": "egg.webp",
+    "audio_en_file": "egg.mp3",
+    "audio_tr_file": "egg.mp3"
+  },
+  "cheese": {
+    "slug": "cheese",
+    "turkish": "peynir",
+    "image_file": "cheese.webp",
+    "audio_en_file": "cheese.mp3",
+    "audio_tr_file": "cheese.mp3"
+  },
+  "rice": {
+    "slug": "rice",
+    "turkish": "pirinç",
+    "image_file": "rice.webp",
+    "audio_en_file": "rice.mp3",
+    "audio_tr_file": "rice.mp3"
+  },
+  "soup": {
+    "slug": "soup",
+    "turkish": "çorba",
+    "image_file": "soup.webp",
+    "audio_en_file": "soup.mp3",
+    "audio_tr_file": "soup.mp3"
+  },
+  "be": {
+    "slug": "be",
+    "turkish": "olmak",
+    "image_file": "be.webp",
+    "audio_en_file": "be.mp3",
+    "audio_tr_file": "be.mp3"
+  },
+  "too": {
+    "slug": "too",
+    "turkish": "de / da / fazla",
+    "image_file": "too.webp",
+    "audio_en_file": "too.mp3",
+    "audio_tr_file": "too.mp3"
+  },
+  "fruit": {
+    "slug": "fruit",
+    "turkish": "meyve",
+    "image_file": "fruit.webp",
+    "audio_en_file": "fruit.mp3",
+    "audio_tr_file": "fruit.mp3"
+  },
+  "juice": {
+    "slug": "juice",
+    "turkish": "meyve suyu",
+    "image_file": "juice.webp",
+    "audio_en_file": "juice.mp3",
+    "audio_tr_file": "juice.mp3"
+  },
+  "dog": {
+    "slug": "dog",
+    "turkish": "köpek",
+    "image_file": "dog.webp",
+    "audio_en_file": "dog.mp3",
+    "audio_tr_file": "dog.mp3"
+  },
+  "cat": {
+    "slug": "cat",
+    "turkish": "kedi",
+    "image_file": "cat.webp",
+    "audio_en_file": "cat.mp3",
+    "audio_tr_file": "cat.mp3"
+  },
+  "bird": {
+    "slug": "bird",
+    "turkish": "kuş",
+    "image_file": "bird.webp",
+    "audio_en_file": "bird.mp3",
+    "audio_tr_file": "bird.mp3"
+  },
+  "body": {
+    "slug": "body",
+    "turkish": "vücut",
+    "image_file": "body.webp",
+    "audio_en_file": "body.mp3",
+    "audio_tr_file": "body.mp3"
+  },
+  "head": {
+    "slug": "head",
+    "turkish": "baş",
+    "image_file": "head.webp",
+    "audio_en_file": "head.mp3",
+    "audio_tr_file": "head.mp3"
+  },
+  "eye": {
+    "slug": "eye",
+    "turkish": "göz",
+    "image_file": "eye.webp",
+    "audio_en_file": "eye.mp3",
+    "audio_tr_file": "eye.mp3"
+  },
+  "left": {
+    "slug": "left",
+    "turkish": "sol",
+    "image_file": "left.webp",
+    "audio_en_file": "left.mp3",
+    "audio_tr_file": "left.mp3"
+  },
+  "up": {
+    "slug": "up",
+    "turkish": "yukarı",
+    "image_file": "up.webp",
+    "audio_en_file": "up.mp3",
+    "audio_tr_file": "up.mp3"
+  },
+  "down": {
+    "slug": "down",
+    "turkish": "aşağı",
+    "image_file": "down.webp",
+    "audio_en_file": "down.mp3",
+    "audio_tr_file": "down.mp3"
+  },
+  "also": {
+    "slug": "also",
+    "turkish": "ayrıca / de / da",
+    "image_file": "also.webp",
+    "audio_en_file": "also.mp3",
+    "audio_tr_file": "also.mp3"
+  },
+  "understand": {
+    "slug": "understand",
+    "turkish": "anlamak",
+    "image_file": "understand.webp",
+    "audio_en_file": "understand.mp3",
+    "audio_tr_file": "understand.mp3"
+  },
+  "sorry": {
+    "slug": "sorry",
+    "turkish": "özür dilerim",
+    "image_file": "sorry.webp",
+    "audio_en_file": "sorry.mp3",
+    "audio_tr_file": "sorry.mp3"
+  },
+  "excuse me": {
+    "slug": "excuse_me",
+    "turkish": "affedersiniz",
+    "image_file": "excuse_me.webp",
+    "audio_en_file": "excuse_me.mp3",
+    "audio_tr_file": "excuse_me.mp3"
+  },
+  "goodbye": {
+    "slug": "goodbye",
+    "turkish": "hoşçakal",
+    "image_file": "goodbye.webp",
+    "audio_en_file": "goodbye.mp3",
+    "audio_tr_file": "goodbye.mp3"
+  },
+  "later": {
+    "slug": "later",
+    "turkish": "sonra",
+    "image_file": "later.webp",
+    "audio_en_file": "later.mp3",
+    "audio_tr_file": "later.mp3"
+  }
+}

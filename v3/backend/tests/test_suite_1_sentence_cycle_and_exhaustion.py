@@ -135,8 +135,8 @@ def test_sentence_broken_asset_image_falls_back_to_valid_image(
     # 'water' kirik dosya yoluna sahip, 'apple' gercekten diskte var olan bir dosya
     w_water = db_session.get(Word, words[0].id)
     w_apple = db_session.get(Word, words[1].id)
-    w_water.image_url = "/assets/Pre_A1/media/images/nonexistent_99999.webp"
-    w_apple.image_url = "/assets/Pre_A1/media/images/apple.webp"
+    w_water.image_url = "/assets/media/images/nonexistent_99999.webp"
+    w_apple.image_url = "/assets/media/images/apple.webp"
 
     for w in (w_water, w_apple):
         db_session.add(
@@ -156,7 +156,7 @@ def test_sentence_broken_asset_image_falls_back_to_valid_image(
             turkish="Su ve elma.",
             key_word="water",
             required_words="water,apple",
-            image_url="/assets/Pre_A1/media/images/missing_sentence_img.webp",
+            image_url="/assets/media/images/missing_sentence_img.webp",
             order_number=1,
         )
     )
@@ -165,7 +165,7 @@ def test_sentence_broken_asset_image_falls_back_to_valid_image(
     res = generate_practice_sentences(db_session, user.id, course.id, limit=8)
     assert res["status"] == "success"
     assert len(res["sentences"]) == 1
-    assert res["sentences"][0]["image_url"].split("?", 1)[0] == "/assets/Pre_A1/media/images/apple.webp"
+    assert res["sentences"][0]["image_url"].split("?", 1)[0] == "/assets/media/images/apple.webp"
     assert "?v=" in res["sentences"][0]["image_url"]
 
 

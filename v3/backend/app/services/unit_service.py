@@ -188,7 +188,8 @@ def get_courses_with_lock_status(db: Session, user: Optional[User]) -> list[dict
         perm_pct = 100.0 if total_words == 0 else round(perm_count / total_words * 100.0, 1)
         is_completed = (total_words == 0) or (perm_count >= total_words)
 
-        if idx == 0 or admin:
+        is_free_course = not bool(r.lock_units)
+        if is_free_course or idx == 0 or admin:
             is_locked = False
             lock_reason = None
         else:
@@ -216,9 +217,10 @@ def get_courses_with_lock_status(db: Session, user: Optional[User]) -> list[dict
             "is_completed": is_completed,
         })
 
-        prev_unlocked = not is_locked
-        prev_completed = is_completed
-        prev_name = r.name
+        if not is_free_course:
+            prev_unlocked = not is_locked
+            prev_completed = is_completed
+            prev_name = r.name
 
     return courses
 
@@ -238,15 +240,19 @@ def ensure_course_unlocked(db: Session, user_id: int, course_id: int) -> None:
     if not course.is_published:
         raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail="Bu kurs yayında değil.")
 
+    if not bool(course.lock_units):
+        return
+
     published_rows = db.execute(
         select(
             Course.id,
             Course.name,
+            Course.lock_units,
             func.count(Word.id).label("total_words"),
         )
         .outerjoin(Word, Word.course_id == Course.id)
         .where(Course.is_published.is_(True))
-        .group_by(Course.id, Course.name, Course.order_number)
+        .group_by(Course.id, Course.name, Course.lock_units, Course.order_number)
         .order_by(Course.order_number.asc(), Course.id.asc())
     ).all()
 
@@ -255,6 +261,8 @@ def ensure_course_unlocked(db: Session, user_id: int, course_id: int) -> None:
     for prev in published_rows:
         if prev.id == course_id:
             return
+        if not bool(prev.lock_units):
+            continue
         prev_total = int(prev.total_words or 0)
         prev_perm = int(perm_map.get(prev.id, 0))
         if prev_total > 0 and prev_perm < prev_total:
